@@ -56,20 +56,20 @@ CATEGORIES = [
 ]
 
 NAV = [
-    ("/", "Home"), ("/resources/", "Resources"), ("/articles/", "Articles"),
-    ("/clinical-notes/", "Clinical Notes"), ("/study-resources/", "Study Resources"),
+    ("/", "Home"), ("/resources/", "Resources"), ("/library/", "Library"),
+    ("/study-resources/", "Study Resources"),
     ("/examinations/", "Examinations"), ("/research/", "Research"),
-    ("/news/", "News"), ("/opportunities/", "Opportunities"), ("/about/", "About"),
+    ("/opportunities/", "Opportunities"), ("/about/", "About"),
 ]
 
 DEMO_NOTE = ("Demonstration content prepared to show the site structure. "
              "Replace or remove it after editorial review before launch.")
 
 CRUMB_LABELS = {
-    "examinations": "Examinations", "research": "Research", "articles": "Articles",
-    "clinical-notes": "Clinical Notes", "news": "News", "opportunities": "Opportunities", "resources": "Resources",
+    "examinations": "Examinations", "research": "Research", "library": "Library",
+    "opportunities": "Opportunities", "resources": "Resources",
     "study-resources": "Study Resources", "about": "About", "contact": "Contact",
-    "privacy": "Privacy", "disclaimer": "Disclaimer", "category": "Categories",
+    "privacy": "Privacy", "disclaimer": "Disclaimer",
 }
 
 
@@ -256,9 +256,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <a href="{link("/about/", path)}">About</a>
         <a href="{link("/editorial-policy/", path)}">Editorial policy</a>
         <a href="{link("/contact/", path)}">Contact</a>
-        <a href="{link("/articles/", path)}">Articles</a>
-        <a href="{link("/clinical-notes/", path)}">Clinical notes</a>
-        <a href="{link("/news/", path)}">News</a>
+        <a href="{link("/library/", path)}">Library</a>
         <a href="{link("/study-resources/", path)}">Study resources</a>
         <a href="{link("/privacy/", path)}">Privacy</a>
         <a href="{link("/disclaimer/", path)}">Disclaimer</a>
@@ -295,48 +293,173 @@ def crumbs(path, title):
 
 # ---------- page builders ----------
 
-def article_page(item, all_items, base_list, base_label):
+TYPE_LABEL = {"article": "Article", "clinical-note": "Note", "news": "News"}
+TYPE_PARAM = {"article": "article", "clinical-note": "note", "news": "news"}
+
+
+def read_minutes(item):
+    text = re.sub(r"<[^>]+>", " ", item.get("body_html", ""))
+    return max(1, round(len(text.split()) / 200.0))
+
+
+def library_row(it, current):
+    """One content row per DESIGN.md 5.5: title link, excerpt, meta line."""
+    kind = it["type"]
+    topic = it.get("category", "")
+    topic_slug = slugify(topic) if topic else ""
+    meta = '<a class="tag" href="%s">%s</a>' % (
+        link("/library/?type=%s" % TYPE_PARAM[kind], current), esc_text(TYPE_LABEL[kind]))
+    if topic:
+        meta += ' <a href="%s">%s</a>' % (
+            link("/library/?topic=%s" % topic_slug, current), esc_text(topic))
+    meta += ' <span>%d min read</span> <span>Reviewed %s</span>' % (
+        read_minutes(it), esc_text(it.get("reviewed", it.get("date", TODAY))))
+    return ('<li class="library-row" data-type="%s"%s>'
+            '<a class="library-title" href="%s">%s</a>'
+            '<p class="library-excerpt">%s</p>'
+            '<p class="library-meta">%s</p></li>') % (
+        TYPE_PARAM[kind],
+        (' data-topic="%s"' % topic_slug) if topic_slug else "",
+        link(it["path"], current), esc_text(it["title"]),
+        esc_text(it.get("excerpt", "")), meta)
+
+
+def article_page(item, all_items, base_label):
     path = item["path"]
     cat = item.get("category", "")
     related = [a for a in all_items if a.get("category") == cat and a["path"] != path][:2]
     related_html = ""
     if related:
-        related_html = '<section class="related"><h2>Related reading</h2><ul>' + "".join(
-            '<li><a href="%s">%s</a></li>' % (link(a["path"], path), esc_text(a["title"])) for a in related) + "</ul></section>"
+        related_html = ('<section class="related"><h2>Related reading</h2>'
+                        '<ul class="library-list">'
+                        + "".join(library_row(a, path) for a in related)
+                        + "</ul></section>")
     ld = jsonld([{"@context": "https://schema.org", "@type": "Article",
                   "headline": item["title"], "datePublished": item.get("date", TODAY),
                   "author": {"@type": "Person", "name": item.get("author", "anaesthesia.ng editorial")},
                   "publisher": {"@type": "Organization", "name": SITE_NAME},
                   "mainEntityOfPage": SITE_URL + path}])
+    if cat:
+        tag_href = link("/library/?topic=%s" % slugify(cat), path)
+    else:
+        tag_href = link("/library/?type=%s" % TYPE_PARAM[item["type"]], path)
     byline = ('<div class="byline"><span class="byline-item">%s</span>'
               '<span class="byline-item">Published %s</span>'
               '<span class="byline-item">Last reviewed %s</span>'
               '<a class="tag" href="%s">%s</a></div>') % (
         esc_text(item.get("author", "Editorial team")), esc_text(item.get("date", TODAY)),
         esc_text(item.get("reviewed", item.get("date", TODAY))),
-        link("/articles/category/%s/" % slugify(cat), path) if cat else link(base_list, path),
-        esc_text(cat or base_label))
-    body = (crumbs(path, item["title"]) + '<article class="prose" data-slug="' + item["path"].strip("/").split("/")[-1] + '"><h1>' + esc_text(item["title"]) + "</h1>"
-            + byline + item["body_html"] + "</article>" + related_html)
+        tag_href, esc_text(cat or base_label))
+    body = (crumbs(path, item["title"]) + '<article class="prose" data-slug="'
+            + item["path"].strip("/").split("/")[-1] + '"><h1>'
+            + esc_text(item["title"]) + "</h1>" + byline + item["body_html"])
+    if item["type"] in ("article", "clinical-note"):
+        body += ('<p class="endmatter">Educational use only, not clinical advice. '
+                 '<a href="%s">Read the full disclaimer</a>.</p>' % link("/disclaimer/", path))
+    body += "</article>" + related_html
     return shell(path, item["title"] + " | " + SITE_NAME, item.get("excerpt", DESCRIPTION),
-                 body, active=base_list, demo=item.get("demo") == "true", extra_head=ld)
+                 body, active="/library/", demo=item.get("demo") == "true", extra_head=ld)
 
 
-def listing_page(path, title, intro_html, groups, active):
-    sections = []
-    for label, items in groups:
-        if not items:
-            continue
-        rows = "".join(
-            '<li class="post-row"><a href="%s">%s</a>'
-            '<span class="post-meta">%s%s</span><p>%s</p></li>' % (
-                link(i["path"], path), esc_text(i["title"]),
-                esc_text(i.get("date", "")), (" &middot; " + esc_text(i.get("category"))) if i.get("category") else "",
-                esc_text(i.get("excerpt", ""))) for i in items)
-        sections.append('<section class="post-group"><h2>%s</h2><ul class="post-list">%s</ul></section>'
-                        % (esc_text(label), rows))
-    body = crumbs(path, title) + '<article class="prose"><h1>' + esc_text(title) + "</h1>" + intro_html + "</article>" + "".join(sections)
-    return shell(path, title + " | " + SITE_NAME, DESCRIPTION, body, active=active)
+def stub_page(new_url):
+    """Meta-refresh stub for a retired URL; GitHub Pages has no server redirects."""
+    e = esc(new_url)
+    return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            "<title>Page moved | %s</title>\n"
+            '<link rel="canonical" href="%s">\n'
+            '<meta http-equiv="refresh" content="0; url=%s">\n'
+            "</head>\n<body>\n"
+            '<p>This page has moved. <a href="%s">Continue</a>.</p>\n'
+            "</body>\n</html>\n") % (SITE_NAME, e, e, e)
+
+
+LIBRARY_JS = """
+(function () {
+  var input = document.getElementById('lib-q');
+  var typeSel = document.getElementById('lib-type');
+  var topicSel = document.getElementById('lib-topic');
+  var list = document.getElementById('library-list');
+  var empty = document.getElementById('library-empty');
+  if (!list) { return; }
+  var rows = Array.prototype.slice.call(list.querySelectorAll('.library-row'));
+
+  function apply() {
+    var q = (input.value || '').trim().toLowerCase();
+    var t = typeSel.value;
+    var topic = topicSel.value;
+    var shown = 0;
+    rows.forEach(function (li) {
+      var ok = true;
+      if (ok && t && li.getAttribute('data-type') !== t) { ok = false; }
+      if (ok && topic && li.getAttribute('data-topic') !== topic) { ok = false; }
+      if (ok && q && li.textContent.toLowerCase().indexOf(q) === -1) { ok = false; }
+      li.hidden = !ok;
+      if (ok) { shown++; }
+    });
+    empty.hidden = shown !== 0;
+    if (window.Analytics && (q || t || topic)) {
+      window.Analytics.track('library_filter', { results: shown, type: t || 'all', topic: topic || 'all' });
+    }
+  }
+
+  function clear() {
+    input.value = '';
+    typeSel.value = '';
+    topicSel.value = '';
+    if (window.history && history.replaceState) {
+      history.replaceState(null, '', location.pathname);
+    }
+    apply();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.lib-clear'), function (b) {
+    b.addEventListener('click', clear);
+  });
+  input.addEventListener('input', apply);
+  typeSel.addEventListener('change', apply);
+  topicSel.addEventListener('change', apply);
+
+  var params = new URLSearchParams(location.search);
+  var pq = params.get('q') || '';
+  var pt = params.get('type') || '';
+  var ptopic = params.get('topic') || '';
+  if (pq) { input.value = pq; }
+  if (pt) { typeSel.value = pt; }
+  if (ptopic) { topicSel.value = ptopic; }
+  if (pq || pt || ptopic) { apply(); }
+})();
+"""
+
+
+def library_page(articles, notes, news):
+    """Unified /library/ index per DESIGN.md: server-rendered rows, client-side filters."""
+    path = "/library/"
+    items = articles + notes + news
+    rows = "".join(library_row(it, path) for it in items)
+    type_opts = [("article", "Articles", len(articles)), ("note", "Notes", len(notes)),
+                 ("deck", "Decks", 0), ("book", "Book", 0), ("news", "News", len(news))]
+    type_html = "".join('<option value="%s">%s (%d)</option>' % (v, l, c) for v, l, c in type_opts)
+    topic_html = "".join('<option value="%s">%s</option>' % (slugify(c), esc_text(c)) for c in CATEGORIES)
+    body = (crumbs(path, "Library")
+            + '<section class="section"><h1>Library</h1>'
+            + '<p>Every article, clinical note and update on this site, in one place. '
+            'Filter by type or topic, or search the titles and summaries.</p>'
+            + '<div class="library-filters">'
+            + '<input id="lib-q" type="search" placeholder="Search the library" aria-label="Search the library">'
+            + '<label>Type<select id="lib-type"><option value="">All types</option>'
+            + type_html + '</select></label>'
+            + '<label>Topic<select id="lib-topic"><option value="">All topics</option>'
+            + topic_html + '</select></label>'
+            + '<button id="lib-clear" type="button" class="lib-clear">Clear filters</button>'
+            + '</div>'
+            + '<ul id="library-list" class="library-list">' + rows + '</ul>'
+            + '<div id="library-empty" class="library-empty" hidden>'
+            + '<p>No items match. <button type="button" class="lib-clear">Clear filters.</button></p>'
+            + '</div></section>'
+            + '<script>' + LIBRARY_JS + '</script>')
+    return shell(path, "Library | " + SITE_NAME,
+                 "Every article, clinical note and update on anaesthesia.ng in one searchable, filterable place.",
+                 body, active="/library/")
 
 
 def home_html(articles, notes, news):
@@ -346,7 +469,7 @@ def home_html(articles, notes, news):
         ("/resources/", "Academic Resources", "A directory of learning materials across twelve anaesthesia categories."),
         ("/examinations/", "Examinations", "Structured starting points for WACS, NPMCN and Diploma preparation."),
         ("/research/", "Research", "Methodology, writing skills, grants and opportunities for African researchers."),
-        ("/news/", "Latest Updates", "Academic and professional updates, announced as they are verified."),
+        ("/library/?type=news", "Latest Updates", "Academic and professional updates, announced as they are verified."),
     ]
     cards_html = "".join(
         '<a class="card entry-card" href="%s"><h3>%s</h3><p>%s</p></a>' % (link(t, path), esc_text(h), esc_text(p))
@@ -379,7 +502,7 @@ def home_html(articles, notes, news):
 <section class="section section-alt"><div class="wrap">
   <h2>Featured articles</h2>
   <div class="card-grid">""" + feat_html + """</div>
-  <p class="more-link"><a href="./articles/">Browse all articles</a></p>
+  <p class="more-link"><a href="./library/">Browse the library</a></p>
 </div></section>
 <section class="section"><div class="wrap split">
   <div>
@@ -405,7 +528,7 @@ def home_html(articles, notes, news):
 def search_page(idx_rel, prefix):
     js = SEARCH_JS.replace("__IDX__", idx_rel).replace("__PREFIX__", prefix)
     noscript = ('<noscript><p>Search needs JavaScript. You can also browse the '
-                '<a href="%s">article index</a>.</p></noscript>' % link("/articles/", "/search/"))
+                '<a href="%s">library index</a>.</p></noscript>' % link("/library/", "/search/"))
     return ('<section class="section"><div class="wrap search-wrap">'
             '<h1>Search</h1>'
             '<form class="search-form" action="./" method="get" role="search">'
@@ -1334,6 +1457,10 @@ def write(path, content):
         f.write(content)
 
 
+def stub(old_path, new_url):
+    write(old_path, stub_page(new_url))
+
+
 def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -1349,16 +1476,24 @@ def main():
                 shutil.copyfile(src_file, os.path.join(OUT, "assets", fn))
 
     items = load_content()
+    # fail the build on title-slug collisions inside /library/
+    seen_slugs = {}
+    for it in items:
+        if it.get("type", "page") in ("article", "clinical-note", "news"):
+            s = slugify(it["title"])
+            if s in seen_slugs:
+                raise SystemExit("slug collision: /library/%s/ claimed by %s and %s"
+                                 % (s, seen_slugs[s], it["file"]))
+            seen_slugs[s] = it["file"]
     for it in items:
         t = it.get("type", "page")
-        if t == "article":
-            it["path"] = "/articles/%s/" % slugify(it["title"])
-        elif t == "clinical-note":
-            it["path"] = "/clinical-notes/%s/" % slugify(it["title"])
-        elif t == "news":
-            it["path"] = "/news/%s/" % slugify(it["title"])
+        slug = slugify(it["title"])
+        if t in ("article", "clinical-note", "news"):
+            it["old_path"] = {"article": "/articles/", "clinical-note": "/clinical-notes/",
+                              "news": "/news/"}[t] + slug + "/"
+            it["path"] = "/library/%s/" % slug
         elif t == "page":
-            it["path"] = it.get("path", "/%s/" % slugify(it["title"]))
+            it["path"] = it.get("path", "/%s/" % slug)
     articles = sorted([i for i in items if i["type"] == "article"], key=lambda x: x.get("date", ""), reverse=True)
     notes = sorted([i for i in items if i["type"] == "clinical-note"], key=lambda x: x.get("date", ""), reverse=True)
     news = sorted([i for i in items if i["type"] == "news"], key=lambda x: x.get("date", ""), reverse=True)
@@ -1372,26 +1507,26 @@ def main():
     else:
         write("/", home_html(articles, notes, news))
 
-    # article + note + news pages
+    # article + note + news pages, all under /library/<slug>/
     for it in articles:
-        write(it["path"], article_page(it, articles, "/articles/", "Articles"))
+        write(it["path"], article_page(it, articles, "Article"))
     for it in notes:
-        write(it["path"], article_page(it, notes, "/clinical-notes/", "Clinical Notes"))
+        write(it["path"], article_page(it, notes, "Note"))
     for it in news:
-        write(it["path"], article_page(it, news, "/news/", "News"))
+        write(it["path"], article_page(it, news, "News"))
 
-    # category listings under /articles/category/<slug>/
+    # unified library index
+    write("/library/", library_page(articles, notes, news))
+
+    # redirect stubs at every retired URL (GitHub Pages has no server redirects)
+    stub("/articles/", SITE_URL + "/library/")
+    stub("/clinical-notes/", SITE_URL + "/library/?type=note")
+    stub("/news/", SITE_URL + "/library/?type=news")
     for cat in CATEGORIES:
-        members = [a for a in articles if a.get("category") == cat]
-        cpath = "/articles/category/%s/" % slugify(cat)
-        write(cpath, listing_page(cpath, cat, "<p>Articles filed under %s.</p>" % esc_text(cat),
-                                  [(cat, members)], "/articles/"))
-
-    # top-level listings
-    write("/articles/", listing_page("/articles/", "Articles", "", [
-        (c, [a for a in articles if a.get("category") == c]) for c in CATEGORIES], "/articles/"))
-    write("/clinical-notes/", listing_page("/clinical-notes/", "Clinical Notes", "", [("Recent notes", notes)], "/clinical-notes/"))
-    write("/news/", listing_page("/news/", "News and Updates", "", [("Updates", news)], "/news/"))
+        stub("/articles/category/%s/" % slugify(cat),
+             SITE_URL + "/library/?topic=%s" % slugify(cat))
+    for it in articles + notes + news:
+        write(it["old_path"], stub_page(SITE_URL + it["path"]))
 
     # md-driven pages
     for p in pages:
@@ -1400,7 +1535,7 @@ def main():
         if p.get("categories_grid") == "true":
             body += '<div class="card-grid cat-grid">' + "".join(
                 '<a class="card" href="%s"><h3>%s</h3></a>' % (
-                    link("/articles/category/%s/" % slugify(c), path), esc_text(c)) for c in CATEGORIES) + "</div>"
+                    link("/library/?topic=%s" % slugify(c), path), esc_text(c)) for c in CATEGORIES) + "</div>"
         body += "</article>"
         active = "/" + path.strip("/").split("/")[0] + "/" if path.count("/") > 2 else path
         write(path, shell(path, p["title"] + " | " + SITE_NAME, p.get("excerpt", DESCRIPTION), body, active=active, demo=p.get("demo") == "true"))
@@ -1416,6 +1551,7 @@ def main():
     # search
     idx_entries = [{"title": a["title"], "url": a["path"].lstrip("/"), "category": a.get("category", "Article"), "excerpt": a.get("excerpt", "")} for a in articles]
     idx_entries += [{"title": n["title"], "url": n["path"].lstrip("/"), "category": "Clinical note", "excerpt": n.get("excerpt", "")} for n in notes]
+    idx_entries += [{"title": n["title"], "url": n["path"].lstrip("/"), "category": "News", "excerpt": n.get("excerpt", "")} for n in news]
     idx_entries += [{"title": p["title"], "url": p["path"].lstrip("/"), "category": "Page", "excerpt": p.get("excerpt", "")} for p in pages if p["path"] != "/"]
     write("/search-index.json", json.dumps(idx_entries))
     write("/search/", shell("/search/", "Search | " + SITE_NAME, "Search anaesthesia.ng.", search_page(link("/search-index.json", "/search/"), (link("/", "/search/") or "") + ("" if link("/", "/search/").endswith("/") else "/")), active="/"))
@@ -1429,7 +1565,7 @@ def main():
                '<section class="section"><div class="wrap prose"><h1>Page not found</h1>'
                '<p>The page you asked for does not exist. Try the '
                '<a data-target="" href="/">homepage</a> or the '
-               '<a data-target="articles/" href="articles/">article index</a>.</p></div></section>'
+               '<a data-target="library/" href="/library/">library</a>.</p></div></section>'
                + fix404)
     write("/404/", nf)
 
@@ -1437,7 +1573,7 @@ def main():
     write("/styleguide/", styleguide_html())
 
     # sitemap + robots
-    urls = ["/"] + [a["path"] for a in articles] + [n["path"] for n in notes] + [n["path"] for n in news] + [p["path"] for p in pages] + ["/articles/category/%s/" % slugify(c) for c in CATEGORIES] + ["/search/"] \
+    urls = ["/", "/library/"] + [a["path"] for a in articles] + [n["path"] for n in notes] + [n["path"] for n in news] + [p["path"] for p in pages] + ["/search/"] \
           + [OPP_BOARD_PATH, OPP_FORM_PATH, OPP_THANKS_PATH] + ["/opportunities/%s/" % o["slug"] for o in opps]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
