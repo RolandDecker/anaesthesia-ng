@@ -24,8 +24,9 @@ Hosted free on GitHub Pages; pushes to `main` rebuild and deploy automatically.
    `categories_grid: true`.
 3. Commit and push. GitHub Actions runs `build.py` and deploys within a minute or two.
 
-Types map to URLs: article -> /articles/<title-slug>/, clinical-note ->
-/clinical-notes/<slug>/, news -> /news/<slug>/, page -> its `path`.
+Types map to URLs: article, clinical-note and news all publish at
+/library/<title-slug>/; page -> its `path`. Retired /articles/, /clinical-notes/
+and /news/ URLs get meta-refresh stubs pointing at the new /library/ location.
 
 ## Build locally
 
