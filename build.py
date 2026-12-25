@@ -214,6 +214,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
 <link rel="stylesheet" href="{base_link}">
 <link rel="stylesheet" href="{css_link}">
 <script src="{analytics_link}"></script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="6om6aGyIf+2IB1wG0IwmAA" async></script>
 {site_jsonld()}{extra_head}
 </head>
 <body>
