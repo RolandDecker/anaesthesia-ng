@@ -262,6 +262,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <a href="{link("/privacy/", path)}">Privacy</a>
         <a href="{link("/disclaimer/", path)}">Disclaimer</a>
         <a href="https://github.com/RolandDecker/anaesthesia-ng">Source on GitHub</a>
+        <a href="https://whatsapp.com/channel/0029VbEfrqxBPzjZqICMA73c" rel="noopener">WhatsApp channel</a>
       </nav>
     </div>
 
