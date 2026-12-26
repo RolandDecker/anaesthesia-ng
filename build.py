@@ -1524,6 +1524,7 @@ def main():
     stub("/articles/", SITE_URL + "/library/")
     stub("/clinical-notes/", SITE_URL + "/library/?type=note")
     stub("/news/", SITE_URL + "/library/?type=news")
+    stub("/whatsapp/", "https://whatsapp.com/channel/0029VbEfrqxBPzjZqICMA73c")
     for cat in CATEGORIES:
         stub("/articles/category/%s/" % slugify(cat),
              SITE_URL + "/library/?topic=%s" % slugify(cat))
