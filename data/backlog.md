@@ -22,7 +22,7 @@ place if unused.
 - [ ] Tue exam craft: SBA technique: how to answer anaesthesia multiple-choice questions
 - [ ] Wed research and publication: Choosing a journal: where African anaesthesia work fits
 - [ ] Wed research and publication: The audit cycle: turning a department problem into a publishable audit
-- [ ] Sat long read: Pulmonary physiology for the anaesthetist: a long-read tour
+- [x] Sat long read: Pulmonary physiology for the anaesthetist: a long-read tour <- PUBLISHED Sat 26 Dec 2026
 - [ ] Sat long read: Regional anaesthesia: the block-planning method, a long read
 - [ ] Sun demand-driven (fallback evergreen): Post-dural puncture headache: an evidence-led guide
 - [ ] Sun demand-driven (fallback evergreen): Day-case anaesthesia: patient selection and discharge criteria
