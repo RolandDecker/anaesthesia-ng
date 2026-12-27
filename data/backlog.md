@@ -24,5 +24,5 @@ place if unused.
 - [ ] Wed research and publication: The audit cycle: turning a department problem into a publishable audit
 - [x] Sat long read: Pulmonary physiology for the anaesthetist: a long-read tour <- PUBLISHED Sat 26 Dec 2026
 - [ ] Sat long read: Regional anaesthesia: the block-planning method, a long read
-- [ ] Sun demand-driven (fallback evergreen): Post-dural puncture headache: an evidence-led guide
+- [x] Sun demand-driven (fallback evergreen): Post-dural puncture headache: an evidence-led guide <- PUBLISHED Sun 27 Dec 2026
 - [ ] Sun demand-driven (fallback evergreen): Day-case anaesthesia: patient selection and discharge criteria
