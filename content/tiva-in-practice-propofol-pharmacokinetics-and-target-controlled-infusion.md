@@ -41,6 +41,10 @@ Two adult models dominate commercial pumps, and understanding their difference i
 
 The honest summary, which the comparative literature supports: there is no single best model. Choose the model that matches your pump and your patient population, know its traps, and titrate to effect.
 
+The models also disagree about which weight to feed them: Marsh scales with total body weight, Schnider uses lean body mass. For a sense of how much those two numbers differ for one frame, the calculator below works them out.
+
+[[calc:adult-metrics]]
+
 ## Effect-site targeting in practice
 
 When you select effect-site targeting, the pump performs the overpressure-and-pause dance described above, so the induction feels like a fast bolus with a brake. Two practical notes. A higher initial target during induction is a legitimate technique: because effect-site concentration lags plasma, setting a target above the level you expect to need for maintenance accelerates loss of consciousness, and the target is then reduced once induction is complete. And during rapid sequence induction, a TCI pump delivers the induction dose more slowly than a hand-push bolus, a real consideration when speed matters, which the guidelines flag explicitly; many anaesthetists induce with a bolus agent in that setting and use TCI for maintenance.

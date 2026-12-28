@@ -13,3 +13,7 @@ This section will hold reading lists, structured study guides and downloadable a
 - Downloadable one-page summaries, each dated and attributed.
 
 Nothing is published in this section yet. When guides appear they will carry a last-reviewed date and, where clinical, the name of the reviewer.
+
+## Interactive tools
+
+Quick numbers without opening a textbook: the [clinical calculators](/calculators/) page has the 4-2-1 maintenance fluid rule, paediatric endotracheal tube size and depth, APLS weight estimates, and the body-size metrics behind the propofol models. Everything runs offline in your browser.

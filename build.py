@@ -273,6 +273,11 @@ def md(text):
             flush_p(); flush_l()
             quote.append(s[2:].strip()); continue
         flush_q()
+        m_calc = re.match(r"^\[\[calc:([a-z0-9-]+)\]\]$", s)
+        if m_calc:
+            flush_all()
+            out.append(calc_embed(m_calc.group(1)))
+            continue
         if s.startswith("### "):
             flush_all(); out.append("<h3>" + _inline(s[4:]) + "</h3>"); continue
         if s.startswith("## "):
@@ -360,7 +365,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     demo_html = ('<div class="demo-banner" role="note"><strong>Demonstration content.</strong> '
                  + esc_text(DEMO_NOTE) + "</div>") if demo else ""
     favicon = link("/assets/favicon.svg", path)
-    css_link = link("/assets/style.css", path) + "?v=7"
+    css_link = link("/assets/style.css", path) + "?v=8"
     tokens_link = link("/assets/tokens.css", path) + "?v=1"
     base_link = link("/assets/base.css", path) + "?v=1"
     analytics_link = link("/assets/analytics.js", path)
@@ -430,6 +435,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <a href="{link("/contact/", path)}">Contact</a>
         <a href="{link("/library/", path)}">Library</a>
         <a href="{link("/study-resources/", path)}">Study resources</a>
+        <a href="{link("/calculators/", path)}">Calculators</a>
         <a href="{link("/privacy/", path)}">Privacy</a>
         <a href="{link("/disclaimer/", path)}">Disclaimer</a>
         <a href="https://github.com/RolandDecker/anaesthesia-ng">Source on GitHub</a>
@@ -542,9 +548,192 @@ def article_page(item, all_items, base_label):
     body += "</article>" + related_html
     body += ('<div class="readbar" id="readbar" aria-hidden="true"></div>'
              '<button class="to-top" id="totop" type="button" hidden>Back to top</button>'
-             "<script>" + ARTICLE_JS + "</script>")
+             "<script>" + ARTICLE_JS
+             + (CALC_JS if 'data-calc="' in item["body_html"] else "") + "</script>")
     return shell(path, item["title"] + " | " + SITE_NAME, item.get("excerpt", DESCRIPTION),
                  body, active="/library/", demo=item.get("demo") == "true", extra_head=ld)
+
+
+# ---------- clinical calculators ----------
+
+def calc_box(cid, title, fields, err, rows, note):
+    body = "".join(
+        '<div class="calc-row%s"><dt>%s</dt><dd>&mdash;</dd></div>' % (" total" if t else "", d)
+        for d, t in rows)
+    return ('<div class="calc" data-calc="%s"><h3>%s</h3>'
+            '<div class="calc-fields">%s</div>'
+            '<p class="calc-err" hidden>%s</p>'
+            '<dl class="calc-out" hidden>%s</dl>'
+            '<p class="calc-note">%s</p></div>') % (cid, title, fields, err, body, note)
+
+
+CALCULATORS = {
+    "fluid-421": {
+        "title": "Paediatric maintenance fluids (4-2-1 rule)",
+        "html": calc_box(
+            "fluid-421", "Paediatric maintenance fluids (4-2-1 rule)",
+            '<label class="calc-field">Weight <input type="number" id="c-f421-w" min="2" max="60" step="0.1" inputmode="decimal"> <span class="calc-unit">kg</span></label>',
+            "Enter a weight between 2 and 60 kg.",
+            [("First 10 kg at 4 mL/kg/h", ""), ("Second 10 kg at 2 mL/kg/h", ""),
+             ("Each kg above 20 at 1 mL/kg/h", ""), ("Maintenance rate", "total"),
+             ("24-hour maintenance volume", "")],
+            "Estimates maintenance needs only; it says nothing about deficits, fever or ongoing losses, and it is not a prescription. Fluid composition follows unit policy."),
+    },
+    "ett-size": {
+        "title": "Paediatric endotracheal tube size and depth",
+        "html": calc_box(
+            "ett-size", "Paediatric endotracheal tube size and depth",
+            '<label class="calc-field">Age <input type="number" id="c-ett-a" min="2" max="10" step="1" inputmode="numeric"> <span class="calc-unit">years</span></label>',
+            "Enter an age between 2 and 10 years.",
+            [("Cuffed starting size (age / 4 + 3.5)", ""),
+             ("Uncuffed starting size (Cole: age / 4 + 4)", ""),
+             ("Oral depth estimate (age / 2 + 12)", ""),
+             ("Cross-check: three internal diameters", "")],
+            "Starting sizes, not decisions: confirm fit with a leak test and position with auscultation, end-tidal CO2 and a chest X-ray where used. Keep the adjacent half-size ready. Below age 2 the age formulas are unreliable; size by weight or length. Recent resuscitation guidance favours cuffed tubes with cuff-pressure monitoring."),
+    },
+    "apls-weight": {
+        "title": "Estimated weight by age (APLS)",
+        "html": calc_box(
+            "apls-weight", "Estimated weight by age (APLS)",
+            '<label class="calc-field">Age <input type="number" id="c-apls-a" min="1" max="10" step="0.5" inputmode="decimal"> <span class="calc-unit">years</span></label>',
+            "Enter an age between 1 and 10 years.",
+            [("Estimated weight (3 &times; age + 7)", "total")],
+            "A rough weight for estimating doses and fluid volumes when a child cannot be weighed. Weigh the child as soon as possible; the formula drifts high in older children, and a length-based tape is the alternative."),
+    },
+    "adult-metrics": {
+        "title": "Adult weight metrics (BMI, IBW, adjusted, lean)",
+        "html": calc_box(
+            "adult-metrics", "Adult weight metrics (BMI, IBW, adjusted, lean)",
+            '<span class="calc-field calc-sex"><label><input type="radio" name="c-wm-sex" value="m"> Male</label> <label><input type="radio" name="c-wm-sex" value="f"> Female</label></span> '
+            '<label class="calc-field">Weight <input type="number" id="c-wm-w" min="30" max="250" step="0.1" inputmode="decimal"> <span class="calc-unit">kg</span></label> '
+            '<label class="calc-field">Height <input type="number" id="c-wm-h" min="120" max="220" step="0.1" inputmode="decimal"> <span class="calc-unit">cm</span></label>',
+            "Enter a weight, a height, and pick a sex.",
+            [("BMI (WHO band)", ""), ("Ideal body weight (Devine)", ""),
+             ("Adjusted body weight (IBW + 0.4 &times; excess)", ""),
+             ("Lean body mass (Janmahasatian)", "total")],
+            "The numbers the propofol models disagree about: Marsh scales with total body weight, Schnider with lean body mass. Display only; this is not a dosing instruction."),
+    },
+}
+
+
+def calc_embed(cid):
+    c = CALCULATORS.get(cid)
+    if not c:
+        return "<!-- unknown calculator: %s -->" % esc_text(cid)
+    return c["html"]
+
+
+CALC_JS = """(function () {
+  function fmt(x) {
+    var v = Math.round(x * 10) / 10;
+    return (v % 1 === 0) ? v.toFixed(0) : v.toFixed(1);
+  }
+  function init() {
+    var CALC = {
+      'fluid-421': function (c) {
+        var w = parseFloat(document.getElementById('c-f421-w').value);
+        if (!(w >= 2 && w <= 60)) return null;
+        var a = 4 * Math.min(w, 10);
+        var b = 2 * Math.max(0, Math.min(w - 10, 10));
+        var d = Math.max(0, w - 20);
+        var rate = a + b + d;
+        return [fmt(a) + ' mL/h', fmt(b) + ' mL/h', fmt(d) + ' mL/h',
+                fmt(rate) + ' mL/h', fmt(rate * 24) + ' mL'];
+      },
+      'ett-size': function (c) {
+        var a = parseFloat(document.getElementById('c-ett-a').value);
+        if (!(a >= 2 && a <= 10)) return null;
+        var half = function (x) { return (Math.round(x * 2) / 2).toFixed(1); };
+        var unc = parseFloat(half(a / 4 + 4));
+        var cuf = parseFloat(half(a / 4 + 3.5));
+        return [half(a / 4 + 3.5) + ' mm', half(a / 4 + 4) + ' mm',
+                (a / 2 + 12).toFixed(1) + ' cm at the lips',
+                (3 * unc).toFixed(1) + ' to ' + (3 * cuf).toFixed(1) + ' cm'];
+      },
+      'apls-weight': function (c) {
+        var a = parseFloat(document.getElementById('c-apls-a').value);
+        if (!(a >= 1 && a <= 10)) return null;
+        return [fmt(3 * a + 7) + ' kg'];
+      },
+      'adult-metrics': function (c) {
+        var w = parseFloat(document.getElementById('c-wm-w').value);
+        var h = parseFloat(document.getElementById('c-wm-h').value);
+        var sel = c.querySelector('input[name="c-wm-sex"]:checked');
+        var sex = sel ? sel.value : '';
+        if (!(w >= 30 && w <= 250) || !(h >= 120 && h <= 220) || !sex) return null;
+        var bmi = w / Math.pow(h / 100, 2);
+        var band = bmi < 18.5 ? 'underweight' : (bmi < 25 ? 'healthy range' : (bmi < 30 ? 'overweight' : 'obese range'));
+        var over = Math.max(0, h / 2.54 - 60);
+        var ibw = (sex === 'f') ? 45.5 + 2.3 * over : 50 + 2.3 * over;
+        var adj = ibw + 0.4 * (w - ibw);
+        var lbm = (sex === 'f') ? 9270 * w / (8780 + 244 * bmi) : 9270 * w / (6680 + 216 * bmi);
+        return [bmi.toFixed(1) + ' (' + band + ')', fmt(ibw) + ' kg',
+                fmt(adj) + ' kg', fmt(lbm) + ' kg'];
+      }
+    };
+    function run(c) {
+      var fn = CALC[c.getAttribute('data-calc')];
+      if (!fn) return;
+      var out = c.querySelector('.calc-out');
+      var err = c.querySelector('.calc-err');
+      var rows = fn(c);
+      if (!rows) { if (out) out.hidden = true; if (err) err.hidden = false; return; }
+      if (err) err.hidden = true;
+      if (out) {
+        var dds = out.querySelectorAll('dd');
+        for (var i = 0; i < dds.length; i++) dds[i].textContent = rows[i] !== undefined ? rows[i] : '';
+        out.hidden = false;
+      }
+    }
+    document.querySelectorAll('.calc').forEach(function (c) {
+      c.addEventListener('input', function () { run(c); });
+      c.addEventListener('change', function () { run(c); });
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();"""
+
+
+def calculators_page():
+    path = "/calculators/"
+    intro = ('<p>Quick clinical numbers for study and teaching, worked out in your browser: '
+             'no input leaves the page. Every formula below is a published, widely taught '
+             'estimate with real limits; read the note under each one. Nothing here is a '
+             'dosing instruction.</p>')
+    body = (crumbs(path, "Clinical calculators")
+            + '<article class="prose"><h1>Clinical calculators</h1>' + intro)
+    for cid in ["fluid-421", "ett-size", "apls-weight", "adult-metrics"]:
+        body += CALCULATORS[cid]["html"]
+    body += ('<h2 id="sec-how-these-are-built">How these are built</h2>'
+             '<p>Each calculator is a short offline script inside this page. The formulas are '
+             'the standard taught ones: the Holliday-Segar 4-2-1 rule for maintenance fluids; '
+             'cuffed tube size (age &divide; 4 + 3.5) and uncuffed size (age &divide; 4 + 4) with '
+             'oral depth estimated as age &divide; 2 + 12 cm, cross-checked against three '
+             'internal diameters; the APLS weight estimate (3 &times; age + 7); Devine ideal body '
+             'weight and the Janmahasatian lean-body-mass equations used in modern propofol '
+             'models.</p>'
+             '<p>The depth estimates deserve respect: published comparisons show age-based '
+             'depth formulas are approximations that sometimes misplace the tube tip, so treat '
+             'every number here as a starting point to confirm at the airway, never a target to '
+             'trust blindly.</p>'
+             '<h2 id="sec-sources">Sources</h2>'
+             '<ul>'
+             '<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10423483/">Recommendations for endotracheal tube insertion depths in children</a> (open-access review of depth formula accuracy)</li>'
+             '<li>Holliday MA, Segar WE. The maintenance need for water in parenteral fluid therapy. <em>Pediatrics</em> 1957 (the 4-2-1 basis).</li>'
+             '<li>Khine HH et al. <em>Anesthesiology</em> 1997, and Duracher C et al. <em>Paediatr Anaesth</em> 2006 (cuffed and uncuffed size formulas).</li>'
+             '<li>Janmahasatian S et al. Quantification of lean body weight. <em>Clin Pharmacokinet</em> 2005; Devine BJ (1974) for ideal body weight.</li>'
+             '<li>Advanced Paediatric Life Support (APLS), current edition, weight formula.</li>'
+             '</ul>')
+    body += ('<p class="endmatter">Educational use only, not clinical advice. '
+             '<a href="%s">Read the full disclaimer</a>.</p>' % link("/disclaimer/", path))
+    body += '<script>' + CALC_JS + '</script></article>'
+    return shell(path, "Clinical calculators | " + SITE_NAME,
+                 "Free clinical calculators for anaesthesia trainees: 4-2-1 maintenance fluids, paediatric endotracheal tube size and depth, APLS weight, and adult weight metrics. Runs offline in your browser.",
+                 body)
 
 
 def stub_page(new_url):
@@ -1779,6 +1968,9 @@ def main():
         active = "/" + path.strip("/").split("/")[0] + "/" if path.count("/") > 2 else path
         write(path, shell(path, p["title"] + " | " + SITE_NAME, p.get("excerpt", DESCRIPTION), body, active=active, demo=p.get("demo") == "true"))
 
+    # clinical calculators
+    write("/calculators/", calculators_page())
+
     # opportunity board (OpportunityBoard v0)
     opps = load_opportunities()
     write(OPP_BOARD_PATH, opportunities_board(OPP_BOARD_PATH, opps))
@@ -1792,6 +1984,7 @@ def main():
     idx_entries += [{"title": n["title"], "url": n["path"].lstrip("/"), "category": "Clinical note", "excerpt": n.get("excerpt", "")} for n in notes]
     idx_entries += [{"title": n["title"], "url": n["path"].lstrip("/"), "category": "News", "excerpt": n.get("excerpt", "")} for n in news]
     idx_entries += [{"title": p["title"], "url": p["path"].lstrip("/"), "category": "Page", "excerpt": p.get("excerpt", "")} for p in pages if p["path"] != "/"]
+    idx_entries.append({"title": "Clinical calculators", "url": "calculators/", "category": "Page", "excerpt": "4-2-1 maintenance fluids, paediatric tube size and depth, APLS weight estimates, and adult body-size metrics."})
     write("/search-index.json", json.dumps(idx_entries))
     write("/search/", shell("/search/", "Search | " + SITE_NAME, "Search anaesthesia.ng.", search_page(link("/search-index.json", "/search/"), (link("/", "/search/") or "") + ("" if link("/", "/search/").endswith("/") else "/")), active="/"))
 

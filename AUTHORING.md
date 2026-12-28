@@ -72,3 +72,19 @@ Rules: two to five options; the answer may sit at any letter; make distractors
 plausible; ground the question and explanation in the article's own content; no
 patient-identifiable details. A malformed quiz block falls back to a pull quote,
 so check the built page.
+
+## Calculators
+
+A line of the form `[[calc:id]]` embeds a live calculator, rendered from the
+CALCULATORS registry in build.py. Available ids:
+
+- fluid-421 - paediatric maintenance fluids, 4-2-1 rule
+- ett-size - paediatric ETT starting size and oral-depth estimates
+- apls-weight - APLS estimated weight by age
+- adult-metrics - BMI, Devine IBW, adjusted body weight, Janmahasatian lean mass
+
+Rules: place the embed after the paragraph that motivates it; calculators work in
+articles, clinical notes and news posts (the engine injects their script there
+automatically); the /calculators/ page lists every calculator with its sources;
+a new calculator needs the formula, its source named in the note, and range
+validation before it ships.

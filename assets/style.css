@@ -748,3 +748,22 @@ details.toc li { margin-block: 2px; }
 .quiz-feedback { margin: var(--space-2) 0 0; }
 .quiz-verdict { font-weight: 700; margin: 0 0 var(--space-1); }
 .quiz-why { margin: 0; }
+
+/* ---- Clinical calculators ---- */
+.calc { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; background: var(--bg-soft, #f6f8f8); }
+.calc h3 { margin: 0 0 var(--space-2); }
+.calc-fields { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin-bottom: var(--space-2); }
+.calc-field { display: inline-flex; align-items: center; gap: 6px; }
+.calc-field input[type="number"] { width: 7em; padding: 8px 10px; border: 1px solid var(--border-input, var(--border)); border-radius: var(--radius); font: inherit; }
+.calc-unit { color: var(--text-muted, #5a6b6a); }
+.calc-sex { gap: var(--space-3); }
+.calc-sex label { display: inline-flex; align-items: center; gap: 4px; }
+.calc-err { color: #a63d3d; margin: 0 0 var(--space-2); }
+.calc-out { margin: 0 0 var(--space-2); border-top: 1px solid var(--border); padding-top: var(--space-2); }
+.calc-out[hidden] { display: none; }
+.calc-row { display: flex; justify-content: space-between; gap: var(--space-3); padding: 5px 0; border-bottom: 1px dashed var(--border); }
+.calc-row dt { margin: 0; }
+.calc-row dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.calc-row.total dt, .calc-row.total dd { font-weight: 700; }
+.calc-row:last-child { border-bottom: 0; }
+.calc-note { color: var(--text-muted, #5a6b6a); font-size: 0.85em; margin: 0; }
