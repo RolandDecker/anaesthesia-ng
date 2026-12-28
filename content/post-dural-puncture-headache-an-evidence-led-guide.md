@@ -39,6 +39,9 @@ One habit protects more than any drug: consent and briefing before the block. A 
 
 ## Conservative management: what to actually do
 
+> Myth: A bag of fluids and a few days of strict bed rest after the puncture will prevent or settle the headache.
+> Fact: Neither helps. Prevention is needle engineering: small gauge, pencil-point tip, careful bevel orientation, stylet reinsertion. Fluids and bed rest are not prophylaxis.
+
 Conservative care is not nothing; it is a structured bundle, and the recent obstetric guidance summarises it well:
 
 * **Analgesia.** Regular multimodal analgesia rather than a single agent: paracetamol, a non-steroidal anti-inflammatory, and a mild opioid as required.

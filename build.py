@@ -109,9 +109,77 @@ def _inline(s):
     return s
 
 
+CALLOUT_LABELS = {
+    "pearl": ("Clinical pearl", "pearl"),
+    "clinical pearl": ("Clinical pearl", "pearl"),
+    "did you know": ("Did you know?", "dyk"),
+    "warning": ("Warning", "warning"),
+    "caution": ("Warning", "warning"),
+    "mistake": ("Common mistake", "mistake"),
+    "common mistake": ("Common mistake", "mistake"),
+    "myth": ("Myth", "myth"),
+    "fact": ("Fact", "fact"),
+    "exam tip": ("Exam tip", "tip"),
+    "tip": ("Tip", "tip"),
+    "mnemonic": ("Mnemonic", "mnemonic"),
+    "case": ("Case vignette", "case"),
+    "note": ("Note", "note"),
+}
+
+
+def render_callouts(lines):
+    """Turn '> Label: text' blockquote lines into styled callout boxes."""
+    parts, i = [], 0
+    while i < len(lines):
+        key, _, rest = lines[i].partition(":")
+        k = key.strip().lower()
+        if k in CALLOUT_LABELS and rest.strip():
+            label, cls = CALLOUT_LABELS[k]
+            if k == "myth":
+                fact = None
+                j = i + 1
+                if j < len(lines):
+                    fk, _, frest = lines[j].partition(":")
+                    if fk.strip().lower() == "fact" and frest.strip():
+                        fact = frest.strip()
+                if fact:
+                    parts.append('<div class="callout mythfact"><p class="myth"><span class="co-label">Myth</span> %s</p>'
+                                 '<p class="fact"><span class="co-label">Fact</span> %s</p></div>'
+                                 % (_inline(rest.strip()), _inline(fact)))
+                    i = j + 1
+                    continue
+            parts.append('<div class="callout %s"><span class="co-label">%s</span><p>%s</p></div>'
+                         % (cls, label, _inline(rest.strip())))
+            i += 1
+            continue
+        block = []
+        while i < len(lines):
+            block.append(lines[i])
+            i += 1
+        parts.append("<blockquote><p>%s</p></blockquote>" % _inline(" ".join(block)))
+    return "".join(parts)
+
+
+def render_table(rows):
+    """Minimal pipe-table support: | a | b | rows with a |---| separator."""
+    def cells(r):
+        return [c.strip() for c in r.strip().strip("|").split("|")]
+
+    body_rows = []
+    for r in rows[1:]:
+        if re.match(r"^[\s|:\-]+$", r):
+            continue
+        body_rows.append(cells(r))
+    thead = "<thead><tr>" + "".join("<th>%s</th>" % _inline(c) for c in cells(rows[0])) + "</tr></thead>"
+    tbody = "<tbody>" + "".join("<tr>" + "".join("<td>%s</td>" % _inline(c) for c in cr) + "</tr>" for cr in body_rows) + "</tbody>"
+    return '<div class="table-wrap"><table>%s%s</table></div>' % (thead, tbody)
+
+
 def md(text):
-    out, para, items = [], [], None
+    out, para, items, quote, table = [], [], None, [], []
     section = [None]
+    refs = [False]
+    used_ids = set()
 
     def flush_p():
         if para:
@@ -127,14 +195,56 @@ def md(text):
             out.append("<" + tag + ">" + "".join("<li>" + _inline(i) + "</li>" for i in arr) + "</" + tag + ">")
             items = None
 
+    def flush_q():
+        if quote:
+            out.append(render_callouts(quote))
+            del quote[:]
+
+    def flush_t():
+        if table:
+            out.append(render_table(table))
+            del table[:]
+
+    def flush_all():
+        flush_p(); flush_l(); flush_q(); flush_t()
+
+    def close_refs():
+        if refs[0]:
+            out.append("</div></details>")
+            refs[0] = False
+
     for line in text.strip().split("\n"):
         s = line.strip()
         if not s:
-            flush_p(); flush_l(); continue
+            flush_all(); continue
+        if s.startswith("|"):
+            flush_p(); flush_l(); flush_q()
+            table.append(s); continue
+        flush_t()
+        if s.startswith("> "):
+            flush_p(); flush_l()
+            quote.append(s[2:].strip()); continue
+        flush_q()
         if s.startswith("### "):
-            flush_p(); flush_l(); out.append("<h3>" + _inline(s[4:]) + "</h3>"); continue
+            flush_all(); out.append("<h3>" + _inline(s[4:]) + "</h3>"); continue
         if s.startswith("## "):
-            flush_p(); flush_l(); section[0] = s[3:]; out.append("<h2>" + _inline(s[3:]) + "</h2>"); continue
+            flush_all()
+            heading = s[3:].strip()
+            if heading.lower().startswith("reference"):
+                close_refs()
+                refs[0] = True
+                section[0] = heading
+                out.append('<details class="refs"><summary>References</summary><div class="refs-body">')
+                continue
+            close_refs()
+            section[0] = heading
+            sid = "sec-" + slugify(heading)
+            base_sid, n = sid, 2
+            while sid in used_ids:
+                sid = "%s-%d" % (base_sid, n); n += 1
+            used_ids.add(sid)
+            out.append('<h2 id="%s">%s</h2>' % (sid, _inline(heading)))
+            continue
         if s.startswith("- ") or s.startswith("* "):
             flush_p()
             if items is None or items[0] != "ul":
@@ -149,7 +259,8 @@ def md(text):
                 items = ["ol", []]
             items[1].append(m_num.group(2)); continue
         para.append(s)
-    flush_p(); flush_l()
+    flush_all()
+    close_refs()
     return "\n".join(out)
 
 
@@ -201,7 +312,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     demo_html = ('<div class="demo-banner" role="note"><strong>Demonstration content.</strong> '
                  + esc_text(DEMO_NOTE) + "</div>") if demo else ""
     favicon = link("/assets/favicon.svg", path)
-    css_link = link("/assets/style.css", path) + "?v=6"
+    css_link = link("/assets/style.css", path) + "?v=7"
     tokens_link = link("/assets/tokens.css", path) + "?v=1"
     base_link = link("/assets/base.css", path) + "?v=1"
     analytics_link = link("/assets/analytics.js", path)
@@ -357,20 +468,33 @@ def article_page(item, all_items, base_label):
         tag_href = link("/library/?topic=%s" % slugify(cat), path)
     else:
         tag_href = link("/library/?type=%s" % TYPE_PARAM[item["type"]], path)
+    plain = re.sub(r"<[^>]+>", " ", item["body_html"])
+    mins = max(1, round(len(plain.split()) / 200.0))
+    toc_items = re.findall(r'<h2 id="(sec-[^"]+)">(.*?)</h2>', item["body_html"])
+    toc_html = ""
+    if len(toc_items) >= 3:
+        toc_html = ('<details class="toc"><summary>On this page</summary><ol>'
+                    + "".join('<li><a href="#%s">%s</a></li>'
+                              % (sid, re.sub(r"<[^>]+>", "", t)) for sid, t in toc_items)
+                    + "</ol></details>")
     byline = ('<div class="byline"><span class="byline-item">%s</span>'
               '<span class="byline-item">Published %s</span>'
               '<span class="byline-item">Last reviewed %s</span>'
+              '<span class="byline-item">%d min read</span>'
               '<a class="tag" href="%s">%s</a></div>') % (
         esc_text(item.get("author", "Editorial team")), esc_text(item.get("date", TODAY)),
-        esc_text(item.get("reviewed", item.get("date", TODAY))),
+        esc_text(item.get("reviewed", item.get("date", TODAY))), mins,
         tag_href, esc_text(cat or base_label))
     body = (crumbs(path, item["title"]) + '<article class="prose" data-slug="'
             + item["path"].strip("/").split("/")[-1] + '"><h1>'
-            + esc_text(item["title"]) + "</h1>" + byline + item["body_html"])
+            + esc_text(item["title"]) + "</h1>" + byline + toc_html + item["body_html"])
     if item["type"] in ("article", "clinical-note"):
         body += ('<p class="endmatter">Educational use only, not clinical advice. '
                  '<a href="%s">Read the full disclaimer</a>.</p>' % link("/disclaimer/", path))
     body += "</article>" + related_html
+    body += ('<div class="readbar" id="readbar" aria-hidden="true"></div>'
+             '<button class="to-top" id="totop" type="button" hidden>Back to top</button>'
+             "<script>" + ARTICLE_JS + "</script>")
     return shell(path, item["title"] + " | " + SITE_NAME, item.get("excerpt", DESCRIPTION),
                  body, active="/library/", demo=item.get("demo") == "true", extra_head=ld)
 
@@ -386,6 +510,34 @@ def stub_page(new_url):
             '<p>This page has moved. <a href="%s">Continue</a>.</p>\n'
             "</body>\n</html>\n") % (SITE_NAME, e, e, e)
 
+
+
+ARTICLE_JS = """
+(function () {
+  var bar = document.getElementById('readbar');
+  var top = document.getElementById('totop');
+  var art = document.querySelector('article.prose');
+  var toc = document.querySelector('details.toc');
+  if (toc && window.matchMedia('(min-width: 1200px)').matches) {
+    toc.open = true;
+    toc.classList.add('toc-fixed');
+  }
+  function update() {
+    if (!art || !bar) return;
+    var r = art.getBoundingClientRect();
+    var total = r.height - window.innerHeight;
+    var done = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+    bar.style.transform = 'scaleX(' + done + ')';
+    if (top) top.hidden = window.scrollY < 600;
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  if (top) top.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  update();
+})();
+"""
 
 LIBRARY_JS = """
 (function () {
