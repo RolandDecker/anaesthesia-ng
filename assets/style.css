@@ -767,3 +767,15 @@ details.toc li { margin-block: 2px; }
 .calc-row.total dt, .calc-row.total dd { font-weight: 700; }
 .calc-row:last-child { border-bottom: 0; }
 .calc-note { color: var(--text-muted, #5a6b6a); font-size: 0.85em; margin: 0; }
+
+/* ---- Learn box, deep dives, remember ---- */
+.learnbox { border: 1px solid var(--border); border-left: 3px solid var(--action, #0b7a75); border-radius: var(--radius); background: var(--bg-soft, #f6f8f8); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; }
+.learn-title { font-weight: 700; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.04em; color: var(--action, #0b7a75); margin: 0 0 var(--space-1); }
+.learnbox ul { margin: 0; padding-left: 1.2em; }
+.learnbox li { margin: 3px 0; }
+details.deep { border: 1px solid var(--border); border-radius: var(--radius); margin: var(--space-4) 0; background: var(--bg); }
+details.deep summary { cursor: pointer; padding: 10px 14px; font-weight: 600; }
+details.deep[open] summary { border-bottom: 1px solid var(--border); }
+.deep-body { padding: var(--space-2) var(--space-4) var(--space-3); }
+.deep-body p { margin: var(--space-2) 0; }
+.callout.remember { border-left-color: #b98a2e; background: #fdf8ee; }

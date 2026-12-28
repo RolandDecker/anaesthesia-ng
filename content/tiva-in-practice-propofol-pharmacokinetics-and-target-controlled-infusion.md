@@ -9,9 +9,19 @@ reviewed: 2026-12-28
 ---
 Total intravenous anaesthesia (TIVA) is the maintenance of general anaesthesia entirely with intravenous agents, and in practice that means propofol with an opioid, run either by a target-controlled infusion (TCI) pump or by a manually titrated infusion. The technique has real advantages: no volatile agent, less pollution of the theatre air, less postoperative nausea and vomiting, and a recovery profile that suits procedures where waking fast matters. The challenge is equally real: unlike a vaporiser, an intravenous anaesthetic has no end-tidal concentration to read, so you are flying a drug whose concentration you can only estimate from a model. This deep dive walks the physiology the pump relies on, explains what Marsh and Schnider actually disagree about, and closes with how to run propofol safely when no TCI pump exists, which is the situation in most of our operating theatres. For how the intravenous route fits into the wider choice between techniques, see [how the caesarean anaesthetic decision is framed](/library/choosing-an-anaesthetic-technique-for-caesarean-delivery-how-the-decision-is-framed/), and for the patient factors that decide whether this plan suits the person in front of you, see [the pre-anaesthetic assessment structure](/library/the-pre-anaesthetic-assessment-a-structure-to-present-in-vivas/).
 
+> Learn:
+> - How propofol behaves in a model simple enough for a pump to solve in real time
+> - What a target-controlled infusion is actually doing when you set a target
+> - Where Marsh and Schnider disagree, and when each is the kinder choice
+> - Why effect-site targeting and depth-of-anaesthesia monitoring belong together
+
 ## Why propofol behaves well enough to model
 
 Propofol is a highly lipid-soluble sedative-hypnotic given in a lipid emulsion. It distributes into a large volume, redistributes into fat and muscle as the plasma level falls, and is cleared by metabolism to metabolites of little clinical activity. Its kinetics fit a three-compartment model well enough that the model can be solved continuously by a microprocessor: a central compartment (the plasma and rapidly equilibrating organs, including the brain), a shallow peripheral compartment, and a deep peripheral compartment, with a first-order elimination rate constant from the centre. That predictability is what makes pump-driven anaesthesia possible at all.
+
+> Deep: What the three compartments represent
+> The compartments are not physical spaces with fixed borders. The central compartment is the plasma plus the organs that equilibrate with it within seconds, the shallow peripheral compartment behaves like well-perfused muscle, and the deep one behaves like fat, taking up propofol slowly and releasing it slowly too.
+> The model assigns each compartment a volume and a clearance so the mathematics can track where the drug is at any moment. That bookkeeping is all a TCI pump does, which is why different published models can describe the same patient with different numbers: each is a different set of fitted constants, not a different truth.
 
 The second kinetic property that makes TIVA work is the context-sensitive half-time (CSHT): the time the plasma concentration takes to halve after an infusion stops, with the context being the duration of the infusion. For most drugs the CSHT grows as peripheral compartments fill, which is why infusions of some agents leave patients sleeping for hours. Propofol and remifentanil are the exceptions: their CSHT stays short even after long infusions, so recovery after hours of TIVA is measured in minutes, not hours. This property is the pharmacological core of the technique, and it is the reason a well-run propofol anaesthesia wakes up cleanly after a long case.
 

@@ -88,3 +88,33 @@ articles, clinical notes and news posts (the engine injects their script there
 automatically); the /calculators/ page lists every calculator with its sources;
 a new calculator needs the formula, its source named in the note, and range
 validation before it ships.
+
+## Learn and Deep blocks
+
+Two more quote-block conventions.
+
+`> Learn:` opens the objectives box that sits after the intro of every article.
+First line is `Learn:` alone (or `Learn: <first objective>`), then one objective
+per line, dashes optional. Three to five objectives, each a capability the reader
+walks away with, not a table of contents.
+
+`> Deep: <summary>` opens an expandable deep-dive. The line after the summary
+starts the body; each further quote line is one paragraph. Use at most one per
+article, inside the section it explains, for the mechanism or derivation a subset
+of readers wants but most can skip. The summary must read like a promise ("Why the
+leak can take hours to announce itself"), not a label ("More detail").
+
+`> Remember:` renders a Worth-remembering callout for a one-sentence micro-summary
+at the end of a major section.
+
+## Writer's craft
+
+- Open with a hook, not a definition: a short clinical scenario, a question or a
+  paradox. Name the clinical stakes in the first two sentences.
+- Carry a case through the article where one exists: introduce it early, return to
+  it in later sections, and use the `> Case:` callout for it. Never
+  patient-identifiable details.
+- Mark evidence strength in words: "well shown in trials", "widely taught but
+  weakly studied", "expert consensus". Never dress opinion as evidence.
+- End each major section with a one-sentence micro-summary; use
+  `> Remember:` when it deserves a box.

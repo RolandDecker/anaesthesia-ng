@@ -124,7 +124,42 @@ CALLOUT_LABELS = {
     "mnemonic": ("Mnemonic", "mnemonic"),
     "case": ("Case vignette", "case"),
     "note": ("Note", "note"),
+    "remember": ("Worth remembering", "remember"),
 }
+
+
+def parse_learn(lines):
+    """Parse a '> Learn:' block into a what-you-will-learn box; None if it is not one."""
+    if not lines or not lines[0].lower().startswith("learn:"):
+        return None
+    rest = lines[0][6:].strip()
+    items = []
+    for ln in lines[1:]:
+        t = re.sub(r"^[-*]\s+", "", ln).strip()
+        if t:
+            items.append(t)
+    if not items and rest:
+        items = [rest]
+    if not items:
+        return None
+    lis = "".join("<li>%s</li>" % _inline(i) for i in items)
+    return ('<div class="learnbox"><p class="learn-title">What you will learn</p>'
+            '<ul>%s</ul></div>' % lis)
+
+
+def parse_deep(lines):
+    """Parse a '> Deep:' block into an expandable deep-dive; None if it is not one."""
+    if not lines or not lines[0].lower().startswith("deep:"):
+        return None
+    summary = lines[0][5:].strip()
+    if not summary:
+        return None
+    paras = [ln.strip() for ln in lines[1:] if ln.strip()]
+    if not paras:
+        return None
+    body = "".join("<p>%s</p>" % _inline(p) for p in paras)
+    return ('<details class="deep"><summary>Go deeper: %s</summary>'
+            '<div class="deep-body">%s</div></details>' % (_inline(summary), body))
 
 
 def parse_quiz(lines):
@@ -238,14 +273,15 @@ def md(text):
 
     def flush_q():
         if quote:
-            if quote[0].lower().startswith("quiz:"):
-                qhtml = parse_quiz(quote)
-                if qhtml:
-                    out.append(qhtml)
-                else:
-                    out.append(render_callouts(quote))
-            else:
-                out.append(render_callouts(quote))
+            first = quote[0].lower()
+            handled = None
+            if first.startswith("quiz:"):
+                handled = parse_quiz(quote)
+            elif first.startswith("deep:"):
+                handled = parse_deep(quote)
+            elif first.startswith("learn:"):
+                handled = parse_learn(quote)
+            out.append(handled if handled else render_callouts(quote))
             del quote[:]
 
     def flush_t():
@@ -365,7 +401,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     demo_html = ('<div class="demo-banner" role="note"><strong>Demonstration content.</strong> '
                  + esc_text(DEMO_NOTE) + "</div>") if demo else ""
     favicon = link("/assets/favicon.svg", path)
-    css_link = link("/assets/style.css", path) + "?v=8"
+    css_link = link("/assets/style.css", path) + "?v=9"
     tokens_link = link("/assets/tokens.css", path) + "?v=1"
     base_link = link("/assets/base.css", path) + "?v=1"
     analytics_link = link("/assets/analytics.js", path)

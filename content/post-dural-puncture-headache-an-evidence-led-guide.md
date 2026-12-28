@@ -9,17 +9,28 @@ reviewed: 2026-12-27
 ---
 Post-dural puncture headache (PDPH) is the most recognisable complication of a dural puncture: a headache that behaves in a particular way, follows a puncture in time, and improves when the patient lies down. Across Nigerian hospitals, spinal anaesthesia remains the technique of choice for caesarean section, with published local series reporting that over 85% of caesarean sections in some centres were performed under spinal anaesthesia, so a trainee here will meet PDPH more often than a trainee in a setting dominated by general anaesthesia. This guide works through the topic in the order the clinic actually presents it: what the mechanism is, how the diagnosis is made, how often it happens, what genuinely prevents it, what to offer the patient tonight, and when the epidural blood patch earns its place.
 
+> Learn:
+> - What makes a PDPH more or less likely after a dural puncture
+> - The needle features that genuinely prevent it
+> - How the postural pattern makes the diagnosis, and what it must be distinguished from
+> - What to offer the patient tonight, and when the epidural blood patch earns its place
+
 ## What it is, and why it hurts where and when it does
 
 The mechanism starts with cerebrospinal fluid. A puncture through the dura and arachnoid leaves a small leak through which CSF escapes faster than it is replaced. The result is low intracranial pressure, and the brain and its pain-sensitive supporting structures, no longer buoyed by fluid, sag toward the base of the skull. Traction on meninges and the vessels that attach the brain to its coverings, together with compensatory vasodilation of the intracranial circulation, produces the characteristic pain. The headache is therefore orthostatic: it appears or worsens when the patient sits or stands and settles when they lie flat, because lying restores intracranial pressure toward normal and reduces traction.
 
 That mechanism also explains the companions that travel with it. Neck stiffness, nausea, tinnitus and reduced hearing occur because the traction and pressure change involve structures around the base of the skull and inner ear, and photophobia follows meningeal irritation. A PDPH with hearing loss is not a contradiction; it is the mechanism doing what it does.
 
+> Deep: Why the leak can take hours to announce itself
+> Cerebrospinal fluid is made continuously, roughly half a litre a day, and the leak competes with that production. Symptoms appear when loss outpaces replacement, which is why the headache typically builds over hours rather than with the puncture itself, and why lying flat can temporarily blunt a developing headache without doing anything about the hole.
+
 ## Diagnosis: the pattern is the test
 
 There is no laboratory test for PDPH. The diagnosis is made on the pattern, and the International Classification of Headache Disorders, 3rd edition (ICHD-3), gives it formal criteria: a headache attributed to low CSF pressure after a documented dural puncture, developing within five days of the puncture, with the postural character above and typical accompanying features such as neck stiffness, tinnitus, hypacusia, photophobia or nausea. The full text is available from the [International Headache Society](https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf) and is worth reading once rather than paraphrasing from memory.
 
 Two practical points sharpen the diagnosis. First, timing: most PDPH presents within the first five days after the puncture, and the postpartum period especially overflows with headache that is not PDPH. Second, direction of fit: a headache that never varies with posture, or that starts days later with fever, focal neurology or a rising blood pressure, is asking a different question. Recent narrative guidance on obstetric dural puncture emphasises screening for warning features and alternative diagnoses before assuming PDPH, and that discipline is the single most protective habit here. The differentials that matter in a postpartum patient, pre-eclampsia, intracranial venous sinus thrombosis, subdural haematoma and meningitis, are each more dangerous than PDPH.
+
+> Remember: A headache that never varies with posture, or that arrives with fever, focal neurology or a rising blood pressure, is not PDPH until the dangerous differentials have been actively excluded.
 
 ## How often it happens, and what the needle has to do with it
 
