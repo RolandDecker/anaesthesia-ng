@@ -10,7 +10,7 @@ anaesthesia.ng publishes educational material for anaesthesia trainees, practiti
 
 - Clinical articles are read by a practising anaesthetist before they go live.
 - Every article shows its author, publication date and last-reviewed date.
-- Demonstration entries are clearly labelled and are replaced after editorial review.
+- Every entry carries a publication date and a review date, and content is updated after editorial review.
 
 ## Sources and dates
 

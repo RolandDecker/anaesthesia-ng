@@ -3,22 +3,66 @@ title: How to build a study plan for the WACS primary examination
 type: article
 category: Research and Evidence-Based Practice
 date: 2026-11-01
-excerpt: A planning framework for trainees facing the primary examination: mapping the syllabus, spacing revision and using past performance honestly.
-author: Demonstration author (replace after review)
+excerpt: A planning framework for trainees facing the WACS primary examination: mapping the syllabus, spacing revision, building active recall and using past performance honestly.
+author: anaesthesia.ng editorial
+reviewed: 2026-12-28
 ---
-This page is demonstration content. It shows how an examination-oriented study article is structured on this site.
+The primary examination has a way of turning study into anxiety theatre: six textbooks open, a colour-coded timetable nobody follows, and a rising sense that everyone else is further along. The fix is structural, not motivational. A plan that maps the actual syllabus, spreads the work over the months you have, and tests you weekly will outperform any intensity of unstructured reading, and the evidence for that is not opinion; it is one of the most consistent findings in educational psychology.
 
-## Why a written plan matters
+> Learn:
+> - What the WACS anaesthesia primary actually examines, from the curriculum rather than rumour
+> - Why spaced practice and self-testing are the two techniques with the strongest evidence
+> - How to build the plan backwards from the examination date
+> - How to use mock results and past performance without letting them demoralise you
 
-Preparation for a postgraduate primary examination is a months-long project. A written plan converts an intimidating syllabus into a weekly routine, and it gives you an honest record of what you have actually covered.
+## Map the syllabus before the calendar
 
-## The framework
+Start with the college's own curriculum, not a colleague's memory of it. For the Faculty of Anaesthesia, the primary examination covers the basic and applied medical sciences, drugs in anaesthetic practice, the physics relevant to anaesthesia, and the principles and practice of anaesthesia, examined by a single multiple-choice paper in the written component [1]. That scope is broader than most trainees assume and narrower than their panic suggests: the physics content, in particular, rewards a month of focused work far more than people expect, and the anatomy is the anatomy of an anaesthetist, airway, neuraxial landmarks and vascular access, not the anatomy of a surgical exam.
 
-- List every syllabus domain and score your current confidence honestly, from 1 to 5.
-- Allocate weekly sessions so that weak domains get roughly twice the time of strong ones.
-- Plan two full revision passes before the examination date, and protect the final three weeks for recall practice rather than new reading.
-- Track sessions in a simple log. If a week slips, reschedule rather than abandon the plan.
+Turn the syllabus into a topic list, then weight it three ways: by how much of the paper it plausibly occupies, by how weak you are in it now, and by how much carries forward into Part I and clinical practice. Respiratory physiology and cardiovascular physiology sit high on all three counts for an anaesthetist; a topic that is examinable but low on the third count gets its honest, smaller share of your hours.
 
-## A caution
+## Space the work; the evidence is one-sided
 
-Examination structure, eligibility and dates change. Always verify current requirements against the official college publications linked from the examination pages on this site, and check the last-verified date shown there.
+The largest systematic review of learning techniques found that two of the ten strategies it examined earned a high-utility rating across learners and subjects: practice testing and distributed practice [2]. Everything students instinctively do, rereading, highlighting, summarising into prettier notes, rated far lower. The implication for a primary-candidate's timetable is direct: many short sessions across many weeks beat blocks of heroic cramming, and every session should end with the candidate answering questions rather than admiring notes.
+
+> Myth: Long cramming days are how the primary gets passed.
+> Fact: Distributed practice and self-testing carry the strongest evidence in the learning literature; cramming produces familiarity that fades by examination morning. A daily two-hour block with a weekly test day beats a fortnight of twelve-hour reading, and it is the only version of the plan that survives a night on call [2].
+
+## Build the plan backwards from the date
+
+Take the examination date, mark the non-negotiable events between now and then (call rotations, family, the revision courses), and allocate the syllabus into monthly blocks with the hardest, highest-weight topics earliest rather than last. Within each month, run a weekly cycle that is boring on purpose: new material early in the week, self-testing on it before the week ends, and one full review pass of everything covered in the previous month, because the material you covered six weeks ago is the material the spacing effect says you are about to lose. Reserve the final weeks for full mock papers under timed conditions and viva practice out loud, not for first-time reading.
+
+## Active recall is the engine
+
+Every revision session should generate questions and answer them: single-best-answer questions written or drawn from the topic, flashcards for the unforgivable details (doses, equations, nerve roots), and short viva-style prompts answered aloud to a colleague or to a mirror. The candidates who struggle in the oral are almost always candidates who never practised speaking anatomy and physiology in complete sentences; the viva is a spoken examination and it rehearses only in speech.
+
+## Use past performance honestly
+
+Mock results and past question performance are for routing, not for identity. Keep an error log with three columns: the topic, the nature of the error (knowledge gap, misread question, carelessness), and what fixes it. A question bank used three months apart is also a measurement instrument; watch the topics where your accuracy fails to improve and move your hours there. What past performance must never do is decide your worth, the registrar who fails a mock in February and passes the primary is a cliché precisely because the mock's job was to reveal the gap in time.
+
+> Pearl: The single highest-yield hour in any study plan is the hour spent writing tomorrow's questions today. Ten self-written single-best-answer questions on today's topic, answered from memory tomorrow morning, convert a passive reading day into a spaced, tested one at almost no cost.
+
+> Quiz: Eight months out from the written paper, a trainee's mock score in respiratory physiology sits at 45% while cardiovascular physiology sits at 70%. Where do the next month's extra hours go?
+> A. Cardiovascular physiology, to push the strong topic toward 90%
+> B. Respiratory physiology, because the weak high-weight topic is where an extra hour buys the most marks
+> C. Split evenly regardless of either score
+> D. Neither; mocks at this stage are discouraging and should stop
+> Answer: B
+> Why: The error log routes hours to the gap between weight and current performance. A strong topic needs maintenance, not investment, and stopping mock testing removes the only honest measurement the plan has.
+
+## Five takeaways
+
+- Read the college curriculum before building anything; the scope is defined, not folkloric [1].
+- Distributed practice and self-testing are the two techniques the evidence ranks highest [2].
+- Build backwards from the date, hardest and highest-weight topics first, review built into every week.
+- Rehearse the viva out loud; the oral is a spoken examination.
+- Mocks and past questions are instruments for routing hours, not verdicts on you.
+
+> Deep: Why a written plan beats a remembered intention
+> A written plan does three things a good intention cannot. It forces the syllabus to become a finite list, which converts anxiety into arithmetic; it makes slippage visible, so a lost week is a scheduling problem rather than a moral failing; and it lets you measure coverage honestly, because "I've basically covered physiology" is a feeling while "18 of 22 respiratory topics tested above 70%" is a fact. The plan is not a contract you must obey; it is the instrument that tells you where you actually stand.
+
+## References
+
+* West African College of Surgeons, Faculty of Anaesthesia. Curriculum for the Fellowship in Anaesthesia. https://www.wacscoac.org/downloads/ANAESTHESIA%20CURRICULUM%202014.pdf
+* Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest 2013; 14: 4-58. https://pubmed.ncbi.nlm.nih.gov/26173288/
+* Viva voce in postgraduate surgical examinations in Anglophone West Africa. https://www.researchgate.net/publication/269181921_Viva_Voce_in_Postgraduate_Surgical_Examinations_in_Anglophone_West_Africa
