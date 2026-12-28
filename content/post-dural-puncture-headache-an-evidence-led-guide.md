@@ -42,6 +42,14 @@ One habit protects more than any drug: consent and briefing before the block. A 
 > Myth: A bag of fluids and a few days of strict bed rest after the puncture will prevent or settle the headache.
 > Fact: Neither helps. Prevention is needle engineering: small gauge, pencil-point tip, careful bevel orientation, stylet reinsertion. Fluids and bed rest are not prophylaxis.
 
+> Quiz: The day before an elective spinal, a colleague suggests a litre of crystalloid and 48 hours of strict bed rest afterwards to prevent post-dural puncture headache. What does the evidence say?
+> A. Both are effective and routinely recommended
+> B. Fluids help, bed rest does not
+> C. Neither fluids nor prophylactic bed rest prevents PDPH; the levers are needle-related
+> D. Bed rest helps, fluids do not
+> Answer: C
+> Why: Supplemental fluids and prophylactic bed rest have clear negative evidence in PDPH prevention. The interventions that work are all needle-related: small gauge, pencil-point tip, careful bevel orientation, and reinserting the stylet.
+
 Conservative care is not nothing; it is a structured bundle, and the recent obstetric guidance summarises it well:
 
 * **Analgesia.** Regular multimodal analgesia rather than a single agent: paracetamol, a non-steroidal anti-inflammatory, and a mild opioid as required.

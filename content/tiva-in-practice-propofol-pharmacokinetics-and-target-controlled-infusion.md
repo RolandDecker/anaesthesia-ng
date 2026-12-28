@@ -29,6 +29,14 @@ Two adult models dominate commercial pumps, and understanding their difference i
 
 **Schnider** uses a fixed small central volume (about 4.27 litres for an 85 kg patient, against roughly 19.4 litres for Marsh at the same weight), so the same target produces a smaller, faster peak in calculated plasma concentration, and it adjusts elimination with age and lean body mass rather than raw weight. That is kinder to the frail elderly patient, and systematic reviews comparing the models find Schnider better controlled in older patients. It also brings two traps. First, because the central volume is small, Schnider should be used in effect-site targeting mode: used in plasma mode it induces too slowly. Second, its lean-body-mass calculation behaves paradoxically at extremes of obesity, inflating the elimination rate and driving large infusion rates, which is why pumps cap its use in the morbidly obese and why the 2019 TIVA guidelines warn that predicted concentrations are least trustworthy precisely in the obese. Marsh, which scales everything with total body weight, carries its own obesity risk of overdose if actual rather than ideal weight is entered, and its pumps accept a maximum body weight of about 150 kg.
 
+> Quiz: Two pumps are set to the same target of 6 mcg/ml, one on Marsh, one on Schnider. The Marsh pump typically delivers the larger induction dose. Why?
+> A. Its central compartment scales with total body weight, so the calculated bolus to reach the target is larger
+> B. It eliminates propofol more slowly
+> C. It ignores the weight you enter
+> D. Its lean-body-mass calculation inflates the infusion rate
+> Answer: A
+> Why: Marsh's central compartment is proportional to body weight, so chasing a given target produces a generous initial bolus and more total drug than Schnider, whose central volume is small and fixed at about 4.27 litres for an 85 kg patient.
+
 > Pearl: Schnider is the kinder model for the frail elderly, but it must be run in effect-site targeting mode; used in plasma mode it induces too slowly.
 
 The honest summary, which the comparative literature supports: there is no single best model. Choose the model that matches your pump and your patient population, know its traps, and titrate to effect.

@@ -732,3 +732,19 @@ details.toc li { margin-block: 2px; }
   details.refs { display: block; }
   details.refs .refs-body { display: block; }
 }
+
+/* ---- Interactive MCQs ---- */
+.quiz { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; background: var(--bg-soft, #f6f8f8); }
+.quiz-q { font-weight: 600; margin-bottom: var(--space-2); }
+.quiz-opts { display: grid; gap: var(--space-2); }
+.quiz-opt { display: block; width: 100%; text-align: left; border: 1px solid var(--border-input, var(--border)); background: var(--bg); border-radius: var(--radius); padding: 10px 12px; font: inherit; cursor: pointer; }
+.quiz-opt:hover { border-color: var(--action); }
+.quiz-key { display: inline-block; font-weight: 700; margin-right: 8px; color: var(--action); }
+.quiz.answered .quiz-opt { cursor: default; }
+.quiz.answered .quiz-opt:hover { border-color: var(--border-input, var(--border)); }
+.quiz-opt.correct { border-color: #2e6e4e; background: #eef7f1; }
+.quiz.answered .quiz-opt.correct { border-color: #2e6e4e; }
+.quiz-opt.wrong { border-color: #a63d3d; background: #fbf1f1; }
+.quiz-feedback { margin: var(--space-2) 0 0; }
+.quiz-verdict { font-weight: 700; margin: 0 0 var(--space-1); }
+.quiz-why { margin: 0; }

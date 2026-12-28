@@ -51,3 +51,24 @@ Standard pipe tables render as styled comparison tables:
 - Numbered references with DOI or landing-page links.
 - No personal identifiers anywhere.
 - Every clinical claim must be one the editorial policy can stand behind.
+
+## Interactive questions
+
+A `> Quiz:` block renders as a clickable multiple-choice question with instant
+feedback. Format, each on its own blockquote line:
+
+```
+> Quiz: The question, phrased so the answer is not given away.
+> A. First option
+> B. Second option
+> C. Third option
+> D. Fourth option
+> Answer: C
+> Why: One or two sentences on why C is right (and, where useful, why the
+distractors are wrong).
+```
+
+Rules: two to five options; the answer may sit at any letter; make distractors
+plausible; ground the question and explanation in the article's own content; no
+patient-identifiable details. A malformed quiz block falls back to a pull quote,
+so check the built page.

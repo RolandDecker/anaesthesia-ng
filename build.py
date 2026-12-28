@@ -127,6 +127,47 @@ CALLOUT_LABELS = {
 }
 
 
+def parse_quiz(lines):
+    """Parse a '> Quiz:' block into an interactive MCQ; returns None if it is not one."""
+    if not lines or not lines[0].lower().startswith("quiz:"):
+        return None
+    qtext = lines[0][5:].strip()
+    if not qtext:
+        return None
+    opts, answer, why = [], None, None
+    for ln in lines[1:]:
+        m = re.match(r"^([A-Da-d])[.\)]\s+(.+)$", ln)
+        if m and len(opts) < 6:
+            opts.append((m.group(1).upper(), m.group(2).strip()))
+            continue
+        low = ln.lower()
+        if low.startswith("answer:"):
+            answer = ln[7:].strip().rstrip(".").strip().upper()
+            continue
+        if low.startswith("why:"):
+            why = ln[4:].strip()
+            continue
+        if why is not None and answer and not m:
+            why = why + " " + ln
+            continue
+        return None
+    keys = [k for k, _ in opts]
+    if len(opts) < 2 or not answer or answer not in keys:
+        return None
+    parts = ['<div class="quiz" data-answer="%s">' % answer,
+             '<p class="quiz-q">%s</p>' % _inline(qtext),
+             '<div class="quiz-opts">']
+    for k, t in opts:
+        parts.append('<button type="button" class="quiz-opt" data-key="%s"><span class="quiz-key">%s</span>%s</button>'
+                     % (k, k, _inline(t)))
+    parts.append('</div>')
+    parts.append('<div class="quiz-feedback" hidden><p class="quiz-verdict"></p>')
+    if why:
+        parts.append('<p class="quiz-why">%s</p>' % _inline(why))
+    parts.append('</div></div>')
+    return "".join(parts)
+
+
 def render_callouts(lines):
     """Turn '> Label: text' blockquote lines into styled callout boxes."""
     parts, i = [], 0
@@ -197,7 +238,14 @@ def md(text):
 
     def flush_q():
         if quote:
-            out.append(render_callouts(quote))
+            if quote[0].lower().startswith("quiz:"):
+                qhtml = parse_quiz(quote)
+                if qhtml:
+                    out.append(qhtml)
+                else:
+                    out.append(render_callouts(quote))
+            else:
+                out.append(render_callouts(quote))
             del quote[:]
 
     def flush_t():
@@ -536,6 +584,30 @@ ARTICLE_JS = """
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
   update();
+})();
+
+(function () {
+  document.querySelectorAll('.quiz').forEach(function (q) {
+    var answer = (q.getAttribute('data-answer') || '').trim().toUpperCase();
+    var fb = q.querySelector('.quiz-feedback');
+    var verdict = q.querySelector('.quiz-verdict');
+    if (!answer || !fb) return;
+    q.querySelectorAll('.quiz-opt').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (q.classList.contains('answered')) return;
+        q.classList.add('answered');
+        var key = (btn.getAttribute('data-key') || '').toUpperCase();
+        var ok = key === answer;
+        btn.classList.add(ok ? 'correct' : 'wrong');
+        if (!ok) {
+          var right = q.querySelector('.quiz-opt[data-key="' + answer + '"]');
+          if (right) right.classList.add('correct');
+        }
+        if (verdict) verdict.textContent = ok ? 'Correct.' : 'Not quite. The answer is ' + answer + '.';
+        fb.hidden = false;
+      });
+    });
+  });
 })();
 """
 
