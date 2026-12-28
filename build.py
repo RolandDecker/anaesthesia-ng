@@ -105,12 +105,13 @@ def _inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
-    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)", r'<a href="\2">\1</a>', s)
     return s
 
 
 def md(text):
     out, para, items = [], [], None
+    section = [None]
 
     def flush_p():
         if para:
@@ -120,7 +121,10 @@ def md(text):
     def flush_l():
         nonlocal items
         if items is not None:
-            out.append("<ul>" + "".join("<li>" + _inline(i) + "</li>" for i in items) + "</ul>")
+            tag, arr = items
+            if tag == "ul" and section[0] and section[0].lower().startswith("reference"):
+                tag = "ol"
+            out.append("<" + tag + ">" + "".join("<li>" + _inline(i) + "</li>" for i in arr) + "</" + tag + ">")
             items = None
 
     for line in text.strip().split("\n"):
@@ -130,12 +134,20 @@ def md(text):
         if s.startswith("### "):
             flush_p(); flush_l(); out.append("<h3>" + _inline(s[4:]) + "</h3>"); continue
         if s.startswith("## "):
-            flush_p(); flush_l(); out.append("<h2>" + _inline(s[3:]) + "</h2>"); continue
-        if s.startswith("- "):
+            flush_p(); flush_l(); section[0] = s[3:]; out.append("<h2>" + _inline(s[3:]) + "</h2>"); continue
+        if s.startswith("- ") or s.startswith("* "):
             flush_p()
-            if items is None:
-                items = []
-            items.append(s[2:]); continue
+            if items is None or items[0] != "ul":
+                flush_l()
+                items = ["ul", []]
+            items[1].append(s[2:]); continue
+        m_num = re.match(r"^(\d+)\.\s+(.*)$", s)
+        if m_num:
+            flush_p()
+            if items is None or items[0] != "ol":
+                flush_l()
+                items = ["ol", []]
+            items[1].append(m_num.group(2)); continue
         para.append(s)
     flush_p(); flush_l()
     return "\n".join(out)
