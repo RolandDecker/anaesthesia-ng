@@ -728,7 +728,7 @@ CALC_JS = """var LP_DATA = [
         var lbm = (sex === 'f') ? 9270 * w / (8780 + 244 * bmi) : 9270 * w / (6680 + 216 * bmi);
         return [bmi.toFixed(1) + ' (' + band + ')', fmt(ibw) + ' kg',
                 fmt(adj) + ' kg', fmt(lbm) + ' kg'];
-      }
+      },
       'logbook-pace': function (c) {
         var sel = document.getElementById('c-lp-p');
         var m = parseInt(document.getElementById('c-lp-m').value, 10);
