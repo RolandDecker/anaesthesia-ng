@@ -17,7 +17,7 @@ The primary examination has a way of turning study into anxiety theatre: six tex
 
 ## Map the syllabus before the calendar
 
-Start with the college's own curriculum, not a colleague's memory of it. For the Faculty of Anaesthesia, the primary examination covers the basic and applied medical sciences, drugs in anaesthetic practice, the physics relevant to anaesthesia, and the principles and practice of anaesthesia, examined by a single multiple-choice paper in the written component [1]. That scope is broader than most trainees assume and narrower than their panic suggests: the physics content, in particular, rewards a month of focused work far more than people expect, and the anatomy is the anatomy of an anaesthetist, airway, neuraxial landmarks and vascular access, not the anatomy of a surgical exam.
+Start with the college's own curriculum, not a colleague's memory of it. For the Faculty of Anaesthesia, the primary examination covers the basic and applied medical sciences, drugs in anaesthetic practice, the physics relevant to anaesthesia, and the principles and practice of anaesthesia, examined by a single computer-based multiple-choice paper: 150 single-best-answer questions in 180 minutes, with a pass mark of 50% [1]. No orals, no clinicals, no viva; the oral and clinical components belong to the Membership examination, not the primary. That scope is broader than most trainees assume and narrower than their panic suggests: the physics content, in particular, rewards a month of focused work far more than people expect, and the anatomy is the anatomy of an anaesthetist, airway, neuraxial landmarks and vascular access, not the anatomy of a surgical exam.
 
 Turn the syllabus into a topic list, then weight it three ways: by how much of the paper it plausibly occupies, by how weak you are in it now, and by how much carries forward into Part I and clinical practice. Respiratory physiology and cardiovascular physiology sit high on all three counts for an anaesthetist; a topic that is examinable but low on the third count gets its honest, smaller share of your hours.
 
@@ -30,11 +30,11 @@ The largest systematic review of learning techniques found that two of the ten s
 
 ## Build the plan backwards from the date
 
-Take the examination date, mark the non-negotiable events between now and then (call rotations, family, the revision courses), and allocate the syllabus into monthly blocks with the hardest, highest-weight topics earliest rather than last. Within each month, run a weekly cycle that is boring on purpose: new material early in the week, self-testing on it before the week ends, and one full review pass of everything covered in the previous month, because the material you covered six weeks ago is the material the spacing effect says you are about to lose. Reserve the final weeks for full mock papers under timed conditions and viva practice out loud, not for first-time reading.
+Take the examination date, mark the non-negotiable events between now and then (call rotations, family, the revision courses), and allocate the syllabus into monthly blocks with the hardest, highest-weight topics earliest rather than last. Within each month, run a weekly cycle that is boring on purpose: new material early in the week, self-testing on it before the week ends, and one full review pass of everything covered in the previous month, because the material you covered six weeks ago is the material the spacing effect says you are about to lose. Reserve the final weeks for full 150-question mocks under timed conditions, roughly 72 seconds a question on the clock, not for first-time reading.
 
 ## Active recall is the engine
 
-Every revision session should generate questions and answer them: single-best-answer questions written or drawn from the topic, flashcards for the unforgivable details (doses, equations, nerve roots), and short viva-style prompts answered aloud to a colleague or to a mirror. The candidates who struggle in the oral are almost always candidates who never practised speaking anatomy and physiology in complete sentences; the viva is a spoken examination and it rehearses only in speech.
+Every revision session should generate questions and answer them: single-best-answer questions written or drawn from the topic, and flashcards for the unforgivable details (doses, equations, nerve roots). The format itself rewards a specific skill. Single best answer asks for the most correct option, not merely a true one, so practising elimination, reading every option before committing, and logging why the wrong options were tempting is studying the subject, not exam trickery.
 
 ## Use past performance honestly
 
@@ -55,7 +55,7 @@ Mock results and past question performance are for routing, not for identity. Ke
 - Read the college curriculum before building anything; the scope is defined, not folkloric [1].
 - Distributed practice and self-testing are the two techniques the evidence ranks highest [2].
 - Build backwards from the date, hardest and highest-weight topics first, review built into every week.
-- Rehearse the viva out loud; the oral is a spoken examination.
+- Sit full timed mocks on a screen; the primary is 150 single-best-answer questions in 180 minutes, computer-based, with no oral component [1].
 - Mocks and past questions are instruments for routing hours, not verdicts on you.
 
 > Deep: Why a written plan beats a remembered intention
@@ -65,4 +65,3 @@ Mock results and past question performance are for routing, not for identity. Ke
 
 * West African College of Surgeons, Faculty of Anaesthesia. Curriculum for the Fellowship in Anaesthesia. https://www.wacscoac.org/downloads/ANAESTHESIA%20CURRICULUM%202014.pdf
 * Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest 2013; 14: 4-58. https://pubmed.ncbi.nlm.nih.gov/26173288/
-* Viva voce in postgraduate surgical examinations in Anglophone West Africa. https://www.researchgate.net/publication/269181921_Viva_Voce_in_Postgraduate_Surgical_Examinations_in_Anglophone_West_Africa
