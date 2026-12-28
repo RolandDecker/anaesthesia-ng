@@ -649,7 +649,24 @@ CALCULATORS = {
              ("Lean body mass (Janmahasatian)", "total")],
             "The numbers the propofol models disagree about: Marsh scales with total body weight, Schnider with lean body mass. Display only; this is not a dosing instruction."),
     },
+    "logbook-pace": {
+        "title": "WACS logbook pace planner",
+        "html": calc_box(
+            "logbook-pace", "WACS logbook pace planner",
+            '<label class="calc-field">Programme <select id="c-lp-p">'
+            '<option>Membership (1,000 cases)</option>'
+            '<option>Diploma (curriculum breakdown)</option>'
+            '<option>Diploma (faculty web page)</option>'
+            '<option>Fellowship (faculty web page)</option>'
+            '</select></label> '
+            '<label class="calc-field">Months left <input type="number" id="c-lp-m" min="1" max="60" step="1" inputmode="numeric"></label>'
+            '<div class="c-lp-cats" id="c-lp-cats"></div>',
+            "Pick a programme and the months you have left.",
+            [("Counted towards the targets", ""), ("Still to do", "total"), ("Pace needed", "")],
+            "Targets come from the WACS Faculty of Anaesthesia curriculum (Revised August 2019) and the faculty's logbook page; where the two Diploma breakdowns differ, both are offered. A planning aid, not an official logbook: enter case counts only, no patient details, and your figures stay in this browser."),
+    },
 }
+
 
 
 def calc_embed(cid):
@@ -659,7 +676,13 @@ def calc_embed(cid):
     return c["html"]
 
 
-CALC_JS = """(function () {
+CALC_JS = """var LP_DATA = [
+  [["General Surgery",300],["Obstetrics",230],["Orthopaedics and Trauma",100],["Paediatric Surgery",60],["Urology",50],["Gynaecology",50],["Otorhinolaryngology",50],["Ophthalmology",50],["Plastics and Dental",50],["Neuroanaesthesia",20],["Cardiothoracic",20],["Intensive Care",20]],
+  [["General Surgery / Urology",60],["Gynaecology",60],["Obstetrics",100],["Emergency surgery",100],["Ophthalmology",20],["ENT, Plastics / Dental",20],["Paediatric surgery (not neonates)",40]],
+  [["Emergency surgery (not obstetrics)",100],["Obstetrics",100],["General surgery",50],["Gynaecology",40],["Urology",20],["Orthopaedics and trauma",20],["Ophthalmology",20],["ENT",20],["Paediatric surgery (not neonates)",20],["Dental",10]],
+  [["General surgery (major and complex)",50],["Major orthopaedics",40],["Obstetric anaesthesia",30],["Gynaecology",30],["Urology",30],["General paediatrics",30],["Otorhinolaryngology",30],["Post-surgical follow-up of complex neuro and cardiothoracic cases",30],["Complex neurosurgery",20],["Complex cardiothoracic",20],["Plastics, maxillofacial and dental",20],["Neonatal anaesthesia",20],["Ophthalmology",20],["Starting and weaning mechanical ventilation",20],["Obstetric analgesia",10],["Nerve blocks",10],["Difficult airway",10],["Arterial lines",5],["Central venous lines",5],["Subspecialty of interest",70]]
+];
+(function () {
   function fmt(x) {
     var v = Math.round(x * 10) / 10;
     return (v % 1 === 0) ? v.toFixed(0) : v.toFixed(1);
@@ -706,7 +729,24 @@ CALC_JS = """(function () {
         return [bmi.toFixed(1) + ' (' + band + ')', fmt(ibw) + ' kg',
                 fmt(adj) + ' kg', fmt(lbm) + ' kg'];
       }
+      'logbook-pace': function (c) {
+        var sel = document.getElementById('c-lp-p');
+        var m = parseInt(document.getElementById('c-lp-m').value, 10);
+        if (!sel || !(m >= 1 && m <= 60)) return null;
+        var data = LP_DATA[sel.selectedIndex];
+        var st = lpRead();
+        var done = 0, left = 0;
+        for (var k = 0; k < data.length; k++) {
+          var v = (st[sel.selectedIndex] || [])[k] || 0;
+          done += Math.min(v, data[k][1]);
+          left += Math.max(0, data[k][1] - v);
+        }
+        return [lpInt(done) + ' cases', lpInt(left) + ' cases',
+                lpInt(Math.ceil(left / m)) + ' a month'];
+      },
     };
+    function lpInt(x) { return Math.round(x).toLocaleString('en'); }
+    function lpRead() { try { return JSON.parse(localStorage.getItem('an-ng-lp-v1')) || {}; } catch (e) { return {}; } }
     function run(c) {
       var fn = CALC[c.getAttribute('data-calc')];
       if (!fn) return;
@@ -731,6 +771,43 @@ CALC_JS = """(function () {
   } else {
     init();
   }
+})();
+
+(function () {
+  function init() {
+    var box = document.querySelector('.calc[data-calc="logbook-pace"]');
+    if (!box || !window.LP_DATA) return;
+    var sel = document.getElementById('c-lp-p');
+    var cats = document.getElementById('c-lp-cats');
+    if (!sel || !cats) return;
+    var KEY = 'an-ng-lp-v1';
+    function state() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+    function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+    function draw() {
+      var i = sel.selectedIndex, data = LP_DATA[i], s = state();
+      if (!s[i]) s[i] = [];
+      cats.innerHTML = '';
+      data.forEach(function (d, k) {
+        var l = document.createElement('label');
+        l.className = 'calc-field';
+        l.appendChild(document.createTextNode(d[0] + ' (of ' + d[1] + ') '));
+        var inp = document.createElement('input');
+        inp.type = 'number'; inp.min = '0'; inp.max = String(d[1]); inp.step = '1';
+        inp.inputMode = 'numeric'; inp.placeholder = '0';
+        inp.value = s[i][k] || '';
+        inp.addEventListener('input', function () {
+          var st = state(); if (!st[i]) st[i] = [];
+          st[i][k] = Math.max(0, parseInt(inp.value, 10) || 0);
+          save(st);
+        });
+        l.appendChild(inp);
+        cats.appendChild(l);
+      });
+    }
+    sel.addEventListener('change', draw);
+    draw();
+  }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
 })();"""
 
 
@@ -742,7 +819,7 @@ def calculators_page():
              'dosing instruction.</p>')
     body = (crumbs(path, "Clinical calculators")
             + '<article class="prose"><h1>Clinical calculators</h1>' + intro)
-    for cid in ["fluid-421", "ett-size", "apls-weight", "adult-metrics"]:
+    for cid in ["fluid-421", "ett-size", "apls-weight", "adult-metrics", "logbook-pace"]:
         body += CALCULATORS[cid]["html"]
     body += ('<h2 id="sec-how-these-are-built">How these are built</h2>'
              '<p>Each calculator is a short offline script inside this page. The formulas are '
@@ -752,6 +829,10 @@ def calculators_page():
              'internal diameters; the APLS weight estimate (3 &times; age + 7); Devine ideal body '
              'weight and the Janmahasatian lean-body-mass equations used in modern propofol '
              'models.</p>'
+             '<p>The logbook pace planner takes its targets from the WACS Faculty of '
+             'Anaesthesia curriculum (Revised August 2019) and the faculty logbook page; '
+             'where the two published Diploma breakdowns differ, both are offered, and the '
+             'programme choice decides which set you plan against.</p>'
              '<p>The depth estimates deserve respect: published comparisons show age-based '
              'depth formulas are approximations that sometimes misplace the tube tip, so treat '
              'every number here as a starting point to confirm at the airway, never a target to '
@@ -763,12 +844,13 @@ def calculators_page():
              '<li>Khine HH et al. <em>Anesthesiology</em> 1997, and Duracher C et al. <em>Paediatr Anaesth</em> 2006 (cuffed and uncuffed size formulas).</li>'
              '<li>Janmahasatian S et al. Quantification of lean body weight. <em>Clin Pharmacokinet</em> 2005; Devine BJ (1974) for ideal body weight.</li>'
              '<li>Advanced Paediatric Life Support (APLS), current edition, weight formula.</li>'
+             '<li>WACS Faculty of Anaesthesia, Curriculum for Postgraduate Training in Anaesthesia, Revised August 2019, and the faculty logbook page (logbook targets).</li>'
              '</ul>')
     body += ('<p class="endmatter">Educational use only, not clinical advice. '
              '<a href="%s">Read the full disclaimer</a>.</p>' % link("/disclaimer/", path))
     body += '<script>' + CALC_JS + '</script></article>'
     return shell(path, "Clinical calculators | " + SITE_NAME,
-                 "Free clinical calculators for anaesthesia trainees: 4-2-1 maintenance fluids, paediatric endotracheal tube size and depth, APLS weight, and adult weight metrics. Runs offline in your browser.",
+                 "Free clinical calculators for anaesthesia trainees: 4-2-1 maintenance fluids, paediatric endotracheal tube size and depth, APLS weight, adult weight metrics, and a WACS logbook pace planner. Runs offline in your browser.",
                  body)
 
 
