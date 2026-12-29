@@ -19,14 +19,15 @@ specialty good, does the centre matter, and what is the way out.
 
 > Learn: weigh anaesthesia's real advantages and costs as a Nigerian career, without romance
 > Explain why no accreditor ranks training centres by "value abroad", and what assessors actually read
-> Use five questions to compare two Nigerian residency programmes on the things that matter
+> Use six questions to compare two Nigerian residency programmes on the things that matter
 > Name the UK, Australian, American and Gulf routes open to a Nigerian-trained anaesthetist, and the catch each one carries
 > Start building the file that every route needs, from the first year of residency
 
 ## The specialty, straight
 
-Anaesthesia is the only specialty where you manage the entire patient, every
-minute, through the most dangerous window of their hospital admission. The
+Anaesthesia is the specialty where you manage the entire patient, every
+minute, through the most dangerous window of their hospital admission, and no
+other specialty holds the whole patient quite that way. The
 surgeon manages the wound. You manage the brain, the lungs, the heart, the
 fluids, the temperature, and the pain, simultaneously, in real time. For a
 person who enjoys physiology actually mattering, hour by hour, nothing else in
@@ -36,9 +37,9 @@ The honest advantages in the Nigerian context:
 
 | Advantage | What it actually means |
 | --- | --- |
-| Chronic demand | The country has trained too few anaesthetists for decades. Every teaching hospital is short. A competent consultant is never idle. |
+| Chronic demand | The country has trained too few anaesthetists for decades. Nearly every teaching hospital is short of them, and a competent consultant is rarely idle; how short varies by town and hospital. |
 | Procedural + cognitive mix | Airway, lines, blocks and echo sit beside real-time physiological reasoning. Hands and head, both. |
-| Negotiating power | Scarcity is leverage. Consultant anaesthetists command locum rates and private theatre work that keep options open. |
+| Negotiating power | Scarcity is leverage, unevenly spread. Consultant anaesthetists command good locum rates, and private theatre work exists where surgeons operate and patients can pay; it follows the theatre list, not the title. |
 | Portable skills | The core of the specialty travels. Airway, haemodynamics and crisis management read the same in Lagos and Leeds. |
 
 And the honest costs:
@@ -80,7 +81,7 @@ is on the site too. The later exams add the clinical and oral components, which
 is where the real preparation, the logbook and the case discussions, either pays
 off or does not.
 
-Count on at least five years from entry to fellowship, longer where exam sittings are missed. Both colleges' certificates are legitimate postgraduate
+Count on at least five years from entry to fellowship, longer where exam sittings are missed. Treat the figure as a planning estimate; the college regulations set the exact shape. Both colleges' certificates are legitimate postgraduate
 qualifications. Which one you register with matters for style, timing and
 where your examiners come from. What it does not determine, and this is the
 next section, is your value abroad.
@@ -110,18 +111,23 @@ score.
 The practical answer: also no, and yes. Centres differ enormously, just not in
 the way the rumour mill claims. The differences that compound over four years:
 
-1. **Case volume and case mix.** How many cases per resident per week, and how
+1. **Accreditation, current and real.** Is the centre accredited by the
+   college for the programme you would actually sit, and is that accreditation
+   full or provisional? Clinical exposure inside a centre whose accreditation
+   has lapsed or is restricted does not count the way you hope. Confirm with
+   the college, not the hospital's website.
+2. **Case volume and case mix.** How many cases per resident per week, and how
    many are obstetric, paediatric, emergency laparotomy, neuro, cardiac?
    A logbook with depth beats a logbook with padding, and depth comes from
    the theatre list, not the city.
-2. **Consultants in the building.** A unit with consultants physically present
+3. **Consultants in the building.** A unit with consultants physically present
    in theatres teaches judgement. A unit with consultants in committee
    meetings teaches improvisation, and not the good kind.
-3. **Exam culture.** How did the last three sets do at primary and fellowship?
+4. **Exam culture.** How did the last three sets do at primary and fellowship?
    Residents know this number. Ask them, not the prospectus.
-4. **Academic pulse.** Does the department audit, publish, present? Even one
+5. **Academic pulse.** Does the department audit, publish, present? Even one
    case report or audit cycle changes what your file looks like from outside.
-5. **The referees.** Who signs your logbook and your reference letters, and
+6. **The referees.** Who signs your logbook and your reference letters, and
    will that person still answer an email from a foreign regulator three years
    after you left? Choose a supervisor who answers mail.
 
@@ -132,8 +138,8 @@ the way the rumour mill claims. The differences that compound over four years:
 > that gives you real cases and present consultants beats a famous one that
 > parks you on monitoring lists only.
 
-When you weigh two specific centres, do not ask which is bigger. Take the five
-questions above to residents currently in each programme and ask all five.
+When you weigh two specific centres, do not ask which is bigger. Take the six
+questions above to residents currently in each programme and ask all six.
 The answers decide the choice, and they will take one afternoon to collect.
 
 > Quiz: A foreign specialist assessor reviewing a Nigerian-trained anaesthetist's file mostly reads
@@ -146,7 +152,7 @@ The answers decide the choice, and they will take one afternoon to collect.
 
 > Remember: no accreditor ranks centres by value abroad.
 
-> Quiz: Which single document in a Nigerian-trained anaesthetist's file do foreign assessors treat as most trustworthy?
+> Quiz: Which document in a Nigerian-trained anaesthetist's file is built entirely by the doctor, and weighs most with foreign assessors??
 > A. The hospital's prospectus page
 > B. A recruitment agent's assessment report
 > C. The certified logbook, kept live and signed through residency
@@ -176,8 +182,7 @@ College of Anaesthetists no longer offers recognition or equivalency for
 overseas qualifications.
 
 The practical consequence: a Nigerian-trained anaesthetist reaches full GMC
-registration the way most international graduates do, through PLAB (after
-IELTS or OET), or through a sponsored programme, or by holding a qualification
+registration the way most international graduates do, through PLAB (after IELTS or OET; one route among several, but the common one), or through a sponsored programme, or by holding a qualification
 that is on the list. The specialist register is a separate and harder door:
 a UK CCT, or the portfolio route (CESR) built on evidence gathered while
 working in the NHS. The honest shape of the common path is: PLAB, arrive,
@@ -188,10 +193,11 @@ sorts the routes by your own situation.
 One more rule belongs in your arithmetic. The Medical Training
 (Prioritisation) Act 2026, in force since March, requires UK and Irish medical
 graduates to be prioritised for specialty training places, alongside doctors
-who have completed UK foundation training. An international graduate arriving
-on full registration now competes for training posts from behind that line,
-which is one more reason the trust-grade-then-CESR shape is the realistic
-one.
+who have completed UK foundation training. In 2026 that priority governs
+offers of places; from January 2027, when the detailed priority regulations
+come into force, it also decides who is interviewed. An international graduate
+on full registration now competes from behind that line at both gates, which
+is one more reason the trust-grade-then-CESR shape is the realistic one.
 
 > Warning: Do not pay an agent before you have read the regulator's own page
 > for your route. Every detail in this section is checkable on gmc-uk.org for
@@ -215,6 +221,10 @@ Understand the word "assess". It is an evaluation of a real file, not an
 automatic conversion, and it expects the same things every assessor expects:
 verified quals, a deep logbook, current competence and references.
 
+There is no formula inside the assessment: the outcome depends on the
+individual file, and ANZCA decides which gaps it wants closed and how. Treat
+Australia as a live evaluation, not a predictable conversion.
+
 A newer fast track, the Expedited Specialist pathway, lets specialists
 whose qualification sits on the Medical Board's accepted list apply directly
 for specialist registration, with six months of supervised practice attached.
@@ -234,8 +244,13 @@ residency. The ceiling is the highest in the world and the reset is total:
 five or more years, visas, and an exam ladder that starts again from zero.
 It is not the only door to American certification, though: the American
 Board of Anesthesiology's Alternate Entry Path lets internationally trained,
-board-certified anaesthesiologists who are already practising in US academic
-departments enter its exam system without repeating residency. Read the
+board-certified anaesthesiologists who are already practising in the United
+States enter its exam system without repeating residency. The ABA runs it
+through three selective sub-routes: a clinician-educator route for faculty,
+an exceptional-clinician route for proven clinical excellence, and a
+research-and-fellowship route that asks four years of an ACGME-accredited
+anaesthesiology department. None of the three is a shortcut for a doctor
+starting out. Read the
 "already practising in the United States" carefully: that path presumes the
 visa and licensing work is done first, so for a doctor still in Nigeria the
 reset arithmetic stands. For a young doctor early in the decision, it is
@@ -245,7 +260,8 @@ sometimes worth it. For someone mid-fellowship, it usually is not.
 
 Saudi Arabia, the UAE and Qatar run licensing exams (SCFHS, DHA and
 equivalents) that Nigerian specialists and senior registrars clear every year,
-with timelines generally counted in months rather than years. One detail
+with timelines generally counted in months rather than years. A classification
+or licence is eligibility to work, not a job offer; the post still has to exist. One detail
 worth getting right: DHA is Dubai's authority specifically; Abu Dhabi's is
 the Department of Health, and each emirate's route differs. The Gulf route is a career in itself for many, and for others it is a staging post that builds income and international experience while a longer route matures. South Africa and Canada exist as options with
 country-specific regulator processes; treat both as research projects with
@@ -261,6 +277,24 @@ their own websites, not as rumours passed around a resident's room.
 
 > Remember: no Nigerian anaesthesia qualification currently sits on the GMC's acceptable list. Plan around PLAB or sponsorship, and treat the specialist register as its own long project.
 
+One distinction worth carrying whole: your skills travel; your certificate
+does not, by itself. Airway management, pharmacology and crisis behaviour are
+international, and they are why a well-trained Nigerian anaesthetist is
+employable anywhere. What each regulator decides is narrower: whether your
+particular certificate, from your particular college, counts for registration
+in their country. Hold both facts together and the routes above stop being
+disappointing.
+
+| Route | What gets you in | What gets you recognised | The catch |
+| --- | --- | --- | --- |
+| UK | Full GMC registration, usually via PLAB | A UK CCT, or CESR built from NHS evidence | No Nigerian qualification on the GMC's acceptable list; the prioritisation queue |
+| Australia | The standard IMG registration routes | ANZCA's SIMG assessment; the expedited pathway only for listed qualifications | No Nigerian qualification on the accepted list, and the assessment is individual |
+| United States | ECFMG certification and USMLE, then the Match | ABA certification after residency, or the selective Alternate Entry Path routes | A full residency redo, or years inside a US department first |
+| Gulf | SCFHS, DHA or DoH classification | Employer recognition of your fellowship | A licence is eligibility, not an offer |
+
+Orientation points, not guarantees: the regulator's own page is the authority
+for each row, and the reference list below links them.
+
 ## What moves a file, anywhere
 
 Whichever door you aim at, the same five things move it, and every one of them
@@ -271,7 +305,7 @@ takes time to build:
    can be slow to obtain. Request them the year you finish, not the month you
    apply.
 2. **A certified logbook with depth.** The logbook you kept properly in
-   residency is the single document assessors trust. Keep it live, keep it
+   residency is the document assessors read most closely. Keep it live, keep it
    signed, keep the numbers real.
 3. **Language score.** IELTS or OET, at the level your destination demands.
    Book it when your English is test-ready, and bank the validity window.
@@ -332,3 +366,4 @@ the next person asking can find it. That is what this site is for.
 11. British Medical Association. What we know about the law on UK graduate prioritisation. 2026. Available at: https://www.bma.org.uk/advice-and-support/career-progression/training/what-the-new-law-means-for-uk-graduate-prioritisation
 12. The American Board of Anesthesiology. Alternate Entry Path. Available at: https://www.theaba.org/training-programs/alternate-entry-pathway/
 13. Medical Board of Australia. Expedited Specialist pathway. Available at: https://www.medicalboard.gov.au/Registration/International-Medical-Graduates/Expedited-specialist-pathway.aspx
+14. The Medical Training (Prioritisation for Specialty Training Programmes) Regulations 2026, S.I. 2026/1019. Available at: https://www.legislation.gov.uk/uksi/2026/1019/made
