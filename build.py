@@ -106,6 +106,10 @@ def _inline(s):
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
     s = re.sub(r"\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)", r'<a href="\2">\1</a>', s)
+    # autolink bare URLs that are not already inside an href attribute or a link
+    s = re.sub(r"(?<![\w\"'=/(])(https?://[^\s<>\"]+?)(?=[\s.,;:)]|$)",
+               r'<a href="\1">\1</a>', s)
+    s = re.sub(r'<a href="(https?://[^"]*)"><a ', r'<a href="\1">', s)  # safety
     return s
 
 
@@ -204,34 +208,50 @@ def parse_quiz(lines):
 
 
 def render_callouts(lines):
-    """Turn '> Label: text' blockquote lines into styled callout boxes."""
-    parts, i = [], 0
-    while i < len(lines):
-        key, _, rest = lines[i].partition(":")
-        k = key.strip().lower()
-        if k in CALLOUT_LABELS and rest.strip():
-            label, cls = CALLOUT_LABELS[k]
-            if k == "myth":
+    """Turn '> Label: text' blockquote lines into styled callout boxes.
+
+    Wrapped continuation lines (no label) join the box of the label above
+    them, so a callout may wrap across source lines without splitting.
+    """
+    def is_label(line):
+        key, _, rest = line.partition(":")
+        return key.strip().lower() in CALLOUT_LABELS and bool(rest.strip())
+
+    parts, i, n = [], 0, len(lines)
+    while i < n:
+        if is_label(lines[i]):
+            k0 = lines[i].partition(":")[0].strip().lower()
+            label, cls = CALLOUT_LABELS[k0]
+            if k0 == "myth":
+                myth_parts = [lines[i].partition(":")[2].strip()]
+                i += 1
+                while i < n and not is_label(lines[i]):
+                    myth_parts.append(lines[i]); i += 1
                 fact = None
-                j = i + 1
-                if j < len(lines):
-                    fk, _, frest = lines[j].partition(":")
-                    if fk.strip().lower() == "fact" and frest.strip():
-                        fact = frest.strip()
+                if i < n and lines[i].partition(":")[0].strip().lower() == "fact":
+                    fact_parts = [lines[i].partition(":")[2].strip()]
+                    i += 1
+                    while i < n and not is_label(lines[i]):
+                        fact_parts.append(lines[i]); i += 1
+                    fact = " ".join(fact_parts)
                 if fact:
                     parts.append('<div class="callout mythfact"><p class="myth"><span class="co-label">Myth</span> %s</p>'
                                  '<p class="fact"><span class="co-label">Fact</span> %s</p></div>'
-                                 % (_inline(rest.strip()), _inline(fact)))
-                    i = j + 1
-                    continue
-            parts.append('<div class="callout %s"><span class="co-label">%s</span><p>%s</p></div>'
-                         % (cls, label, _inline(rest.strip())))
+                                 % (_inline(" ".join(myth_parts)), _inline(fact)))
+                else:
+                    parts.append('<div class="callout %s"><span class="co-label">%s</span><p>%s</p></div>'
+                                 % (cls, label, _inline(" ".join(myth_parts))))
+                continue
+            tparts = [lines[i].partition(":")[2].strip()]
             i += 1
+            while i < n and not is_label(lines[i]):
+                tparts.append(lines[i]); i += 1
+            parts.append('<div class="callout %s"><span class="co-label">%s</span><p>%s</p></div>'
+                         % (cls, label, _inline(" ".join(tparts))))
             continue
         block = []
-        while i < len(lines):
-            block.append(lines[i])
-            i += 1
+        while i < n and not is_label(lines[i]):
+            block.append(lines[i]); i += 1
         parts.append("<blockquote><p>%s</p></blockquote>" % _inline(" ".join(block)))
     return "".join(parts)
 
@@ -347,6 +367,9 @@ def md(text):
                 flush_l()
                 items = ["ol", []]
             items[1].append(m_num.group(2)); continue
+        if items is not None and items[1] and line[:1] in (" ", "\t"):
+            items[1][-1] = (items[1][-1] + " " + s).strip()
+            continue
         para.append(s)
     flush_all()
     close_refs()

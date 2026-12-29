@@ -39,7 +39,7 @@ The honest advantages in the Nigerian context:
 | Chronic demand | The country has trained too few anaesthetists for decades. Every teaching hospital is short. A competent consultant is never idle. |
 | Procedural + cognitive mix | Airway, lines, blocks and echo sit beside real-time physiological reasoning. Hands and head, both. |
 | Negotiating power | Scarcity is leverage. Consultant anaesthetists command locum rates and private theatre work that keep options open. |
-| Portable skills | The core of the specialty travels. Airway, haemodynamics and crisis management read the same in Lagos, Leeds and Lagos Island, as it were. |
+| Portable skills | The core of the specialty travels. Airway, haemodynamics and crisis management read the same in Lagos and Leeds. |
 
 And the honest costs:
 
@@ -274,7 +274,7 @@ takes time to build:
    residency is the single document assessors trust. Keep it live, keep it
    signed, keep the numbers real.
 3. **Language score.** IELTS or OET, at the level your destination demands.
-   Book it when your English is tested-ready, and bank the validity window.
+   Book it when your English is test-ready, and bank the validity window.
 4. **Evidence of thinking.** An audit, a case report, a presentation. The
    [site's structure for a first case report](https://anaesthesia.ng/library/writing-your-first-case-report-a-structure-that-works/)
    is a weekend's work that ages well in any file.
