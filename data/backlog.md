@@ -18,7 +18,7 @@ place if unused.
 - [ ] Fri systems and career: Locum economics: how Nigerian anaesthetists price and find work
 - [ ] Mon clinical deep dive: TIVA in practice: propofol pharmacokinetics and target-controlled infusion
 - [ ] Mon clinical deep dive: Obstetric haemorrhage: the anaesthetist's deep dive
-- [ ] Tue exam craft: The NPMCN fellowship: structure, strategy and the viva
+- [x] Tue exam craft: The NPMCN fellowship: structure, strategy and the viva <- PUBLISHED Tue 29 Dec 2026
 - [ ] Tue exam craft: SBA technique: how to answer anaesthesia multiple-choice questions
 - [ ] Wed research and publication: Choosing a journal: where African anaesthesia work fits
 - [ ] Wed research and publication: The audit cycle: turning a department problem into a publishable audit
