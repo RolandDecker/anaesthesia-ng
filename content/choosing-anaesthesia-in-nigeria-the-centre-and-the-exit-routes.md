@@ -152,7 +152,7 @@ The answers decide the choice, and they will take one afternoon to collect.
 
 > Remember: no accreditor ranks centres by value abroad.
 
-> Quiz: Which document in a Nigerian-trained anaesthetist's file is built entirely by the doctor, and weighs most with foreign assessors??
+> Quiz: Which document in a Nigerian-trained anaesthetist's file is built entirely by the doctor, and weighs most with foreign assessors?
 > A. The hospital's prospectus page
 > B. A recruitment agent's assessment report
 > C. The certified logbook, kept live and signed through residency
