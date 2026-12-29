@@ -107,9 +107,17 @@ def _inline(s):
     s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
     s = re.sub(r"\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)", r'<a href="\2">\1</a>', s)
     # autolink bare URLs that are not already inside an href attribute or a link
-    s = re.sub(r"(?<![\w\"'=/(])(https?://[^\s<>\"]+?)(?=[\s.,;:)]|$)",
-               r'<a href="\1">\1</a>', s)
-    s = re.sub(r'<a href="(https?://[^"]*)"><a ', r'<a href="\1">', s)  # safety
+    def _autolink(m):
+        url = m.group(0)
+        trail = ""
+        while url and url[-1] in ".,;:!?)\"'":
+            trail = url[-1] + trail
+            url = url[:-1]
+        if url.count("(") < url.count(")"):
+            trail = ")" + trail
+            url = url[:-1]
+        return '<a href="%s">%s</a>%s' % (url, url, trail)
+    s = re.sub(r'(?<![\w\'"=/(])(https?://[^\s<>"]+)', _autolink, s)
     return s
 
 
