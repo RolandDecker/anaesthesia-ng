@@ -80,8 +80,7 @@ is on the site too. The later exams add the clinical and oral components, which
 is where the real preparation, the logbook and the case discussions, either pays
 off or does not.
 
-Count on roughly four to six years from entry to fellowship, longer where exam
-sittings are missed. Both colleges' certificates are legitimate postgraduate
+Count on at least five years from entry to fellowship, longer where exam sittings are missed. Both colleges' certificates are legitimate postgraduate
 qualifications. Which one you register with matters for style, timing and
 where your examiners come from. What it does not determine, and this is the
 next section, is your value abroad.
@@ -186,16 +185,25 @@ work and gather evidence for years, then CESR. [The GMC's application
 finder](https://www.gmc-uk.org/registration-and-licensing/join-our-registers/registration-applications/application-registration)
 sorts the routes by your own situation.
 
+One more rule belongs in your arithmetic. The Medical Training
+(Prioritisation) Act 2026, in force since March, requires UK and Irish medical
+graduates to be prioritised for specialty training places, alongside doctors
+who have completed UK foundation training. An international graduate arriving
+on full registration now competes for training posts from behind that line,
+which is one more reason the trust-grade-then-CESR shape is the realistic
+one.
+
 > Warning: Do not pay an agent before you have read the regulator's own page
 > for your route. Every detail in this section is checkable on gmc-uk.org for
 > free, and the agents charging for "GMC registration with FWACS" are selling
 > what the list says is not for sale.
 
-One sponsored route worth knowing exists: the UK's Medical Training Initiative
-places postgraduate-qualified doctors into two-year NHS training posts.
-It is competitive, criteria change, and it is worth reading the current rules
-on the Academy of Medical Royal Colleges site rather than trusting a summary,
-including this one.
+One route that used to soften the landing has shut: the UK's Medical
+Training Initiative, the sponsored two-year NHS placement for
+postgraduate-qualified doctors, closed to new applicants at noon on 31 March
+2026, when NHS England declined to renew the Academy of Medical Royal
+Colleges' contract. Doctors already on the scheme complete their placements;
+new applicants need one of the other doors above.
 
 ### Australia and New Zealand
 
@@ -207,11 +215,14 @@ Understand the word "assess". It is an evaluation of a real file, not an
 automatic conversion, and it expects the same things every assessor expects:
 verified quals, a deep logbook, current competence and references.
 
-A recent fast-track expansion of Australia's specialist pathway covers UK and
-Irish anaesthesia qualifications, which tells you where Nigeria stands: the
-direct route is the standard SIMG assessment, and the honest reading is that a
-Nigerian fellowship often travels further after picking up a UK or Irish
-qualification first. The [Medical Board of Australia's IMG pages](https://www.medicalboard.gov.au/Registration/International-Medical-Graduates.aspx)
+A newer fast track, the Expedited Specialist pathway, lets specialists
+whose qualification sits on the Medical Board's accepted list apply directly
+for specialist registration, with six months of supervised practice attached.
+Its accepted list carries UK and Irish anaesthesia qualifications, and no
+Nigerian qualification. That tells you where Nigeria stands: the direct route
+is the standard SIMG assessment, and the honest reading is that a Nigerian
+fellowship often travels further after picking up a UK or Irish qualification
+first. The [Medical Board of Australia's IMG pages](https://www.medicalboard.gov.au/Registration/International-Medical-Graduates.aspx)
 list the pathways and their checklists.
 
 ### The United States
@@ -221,17 +232,22 @@ certification, USMLE Step 1 and Step 2, then a fresh anaesthesia residency
 through the Match, with Step 3 and board certification after. You redo
 residency. The ceiling is the highest in the world and the reset is total:
 five or more years, visas, and an exam ladder that starts again from zero.
-For a young doctor early in the decision, that arithmetic is sometimes
-worth it. For someone mid-fellowship, it usually is not.
+It is not the only door to American certification, though: the American
+Board of Anesthesiology's Alternate Entry Path lets internationally trained,
+board-certified anaesthesiologists who are already practising in US academic
+departments enter its exam system without repeating residency. Read the
+"already practising in the United States" carefully: that path presumes the
+visa and licensing work is done first, so for a doctor still in Nigeria the
+reset arithmetic stands. For a young doctor early in the decision, it is
+sometimes worth it. For someone mid-fellowship, it usually is not.
 
 ### The Gulf, and the rest
 
-Saudi Arabia, the UAE and Qatar run licensing routes (SCFHS, DHA and
+Saudi Arabia, the UAE and Qatar run licensing exams (SCFHS, DHA and
 equivalents) that Nigerian specialists and senior registrars clear every year,
-with pay that makes the UK look modest and timelines measured in months, not
-years. The Gulf route is a career in itself for many, and for others it is a
-staging post that builds disposable income and international experience while
-a longer route matures. South Africa and Canada exist as options with
+with timelines generally counted in months rather than years. One detail
+worth getting right: DHA is Dubai's authority specifically; Abu Dhabi's is
+the Department of Health, and each emirate's route differs. The Gulf route is a career in itself for many, and for others it is a staging post that builds income and international experience while a longer route matures. South Africa and Canada exist as options with
 country-specific regulator processes; treat both as research projects with
 their own websites, not as rumours passed around a resident's room.
 
@@ -311,3 +327,8 @@ the next person asking can find it. That is what this site is for.
 6. Australian and New Zealand College of Anaesthetists. Specialist international medical graduates (SIMGs). Available at: https://www.anzca.edu.au/education-and-training/specialist-international-medical-graduates
 7. Medical Board of Australia. International medical graduates (IMGs). Available at: https://www.medicalboard.gov.au/Registration/International-Medical-Graduates.aspx
 8. anaesthesia.ng editorial. How to build a study plan for the WACS primary examination. 2026. Available at: https://anaesthesia.ng/library/how-to-build-a-study-plan-for-the-wacs-primary-examination/
+9. Academy of Medical Royal Colleges. Medical Training Initiative: scheme closure, questions and answers. Available at: https://mti.aomrc.org.uk/scheme-closure-questions-and-answers/
+10. Medical Training (Prioritisation) Act 2026, c. 7. Available at: https://www.legislation.gov.uk/ukpga/2026/7
+11. British Medical Association. What we know about the law on UK graduate prioritisation. 2026. Available at: https://www.bma.org.uk/advice-and-support/career-progression/training/what-the-new-law-means-for-uk-graduate-prioritisation
+12. The American Board of Anesthesiology. Alternate Entry Path. Available at: https://www.theaba.org/training-programs/alternate-entry-pathway/
+13. Medical Board of Australia. Expedited Specialist pathway. Available at: https://www.medicalboard.gov.au/Registration/International-Medical-Graduates/Expedited-specialist-pathway.aspx
