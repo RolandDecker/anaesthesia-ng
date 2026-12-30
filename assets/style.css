@@ -737,7 +737,7 @@ details.toc li { margin-block: 2px; }
 .quiz { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-3) var(--space-4); margin: var(--space-4) 0; background: var(--bg-soft, #f6f8f8); }
 .quiz-q { font-weight: 600; margin-bottom: var(--space-2); }
 .quiz-opts { display: grid; gap: var(--space-2); }
-.quiz-opt { display: block; width: 100%; text-align: left; border: 1px solid var(--border-input, var(--border)); background: var(--bg); border-radius: var(--radius); padding: 10px 12px; font: inherit; cursor: pointer; }
+.quiz-opt { display: block; width: 100%; text-align: left; border: 1px solid var(--border-input, var(--border)); background: var(--bg); color: var(--text); border-radius: var(--radius); padding: 10px 12px; font: inherit; cursor: pointer; }
 .quiz-opt:hover { border-color: var(--action); }
 .quiz-key { display: inline-block; font-weight: 700; margin-right: 8px; color: var(--action); }
 .quiz.answered .quiz-opt { cursor: default; }
