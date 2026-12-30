@@ -63,5 +63,5 @@ Mock results and past question performance are for routing, not for identity. Ke
 
 ## References
 
-* West African College of Surgeons, Faculty of Anaesthesia. Curriculum for Postgraduate Training in Anaesthesia, Revised August 2019. https://www.wacscoac.org/downloads/ANAESTHESIA%20CURRICULUM%202014.pdf
+* West African College of Surgeons, Faculty of Anaesthesia. Curriculum for Postgraduate Training in Anaesthesia, Revised August 2019. https://www.wacscoac.org/downloads/REVISED%20ANAESTHESIA%20ANAESTHESIA%20CURRICULUM%20August%202019.doc
 * Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students' Learning With Effective Learning Techniques. Psychological Science in the Public Interest 2013; 14: 4-58. https://pubmed.ncbi.nlm.nih.gov/26173288/
