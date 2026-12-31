@@ -432,7 +432,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     demo_html = ('<div class="demo-banner" role="note"><strong>Demonstration content.</strong> '
                  + esc_text(DEMO_NOTE) + "</div>") if demo else ""
     favicon = link("/assets/favicon.svg", path)
-    css_link = link("/assets/style.css", path) + "?v=10"
+    css_link = link("/assets/style.css", path) + "?v=11"
     tokens_link = link("/assets/tokens.css", path) + "?v=1"
     base_link = link("/assets/base.css", path) + "?v=1"
     analytics_link = link("/assets/analytics.js", path)
@@ -471,8 +471,14 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
       <input id="site-search" type="search" name="q" placeholder="Search topics, past questions, syllabus" autocomplete="off" enterkeyhint="search">
       <button type="submit">Search</button>
     </form>
+    <button class="nav-menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">Menu</button>
 
-    <nav class="site-nav" aria-label="Primary">
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <form class="search search-in-menu" role="search" action="{search_link}" method="get">
+        <label class="sr-only" for="site-search-menu">Search anaesthesia.ng</label>
+        <input id="site-search-menu" type="search" name="q" placeholder="Search topics, past questions, syllabus" autocomplete="off" enterkeyhint="search">
+        <button type="submit">Search</button>
+      </form>
       <ul>
         <li class="nav-search"><a href="{search_link}"{mark("/search/")}>Search</a></li>
         <li><a href="{link("/resources/", path)}"{mark("/resources/")}>Resources</a></li>
@@ -480,6 +486,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <li><a href="{link("/research/", path)}"{mark("/research/")}>Research</a></li>
         <li><a href="{link("/opportunities/", path)}"{mark("/opportunities/")}>Opportunities</a></li>
         <li><a href="{link("/about/", path)}"{mark("/about/")}>About</a></li>
+        <li class="nav-contact"><a href="{link("/contact/", path)}"{mark("/contact/")}>Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -512,6 +519,16 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     <p class="footer-note">&copy; 2026 anaesthesiaNG. Independent and not affiliated with WACS or NPMCN.</p>
   </div>
 </footer>
+<script>
+(function(){{
+  var b=document.getElementById('menu-btn'),n=document.getElementById('site-nav');
+  if(!b||!n)return;
+  function set(o){{n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.textContent=o?'Close':'Menu';}}
+  b.addEventListener('click',function(){{set(!n.classList.contains('open'));}});
+  n.addEventListener('click',function(e){{var t=e.target;while(t&&t!==n&&t.tagName!=='A')t=t.parentNode;if(t&&t.tagName==='A')set(false);}});
+  document.addEventListener('keydown',function(e){{if(e.key==='Escape')set(false);}});
+}})();
+</script>
 </body>
 </html>
 """
