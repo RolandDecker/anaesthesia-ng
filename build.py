@@ -464,7 +464,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-grid">
-    <a class="wordmark" href="{home_link}" aria-label="anaesthesia.ng home">anaesthesia<span>.ng</span></a>
+    <a class="wordmark" href="{home_link}" aria-label="anaesthesia.ng home">anaesthesia<span>NG</span></a>
 
     <form class="search" role="search" action="{search_link}" method="get">
       <label class="sr-only" for="site-search">Search anaesthesia.ng</label>
@@ -492,7 +492,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <a class="wordmark" href="{home_link}" aria-label="anaesthesia.ng home">anaesthesia<span>.ng</span></a>
+        <a class="wordmark" href="{home_link}" aria-label="anaesthesia.ng home">anaesthesia<span>NG</span></a>
         <p class="footer-about">An independent academic knowledge hub for anaesthesia in Nigeria and West Africa.</p>
       </div>
 
