@@ -2118,6 +2118,8 @@ def main():
     for cat in CATEGORIES:
         stub("/articles/category/%s/" % slugify(cat),
              SITE_URL + "/library/?topic=%s" % slugify(cat))
+    stub("/library/writing-your-first-case-report-a-structure-that-works/",
+         SITE_URL + "/library/how-to-write-and-publish-an-anaesthesia-case-report-a-working-guide-for-trainees-in-nigeria-and-west-africa/")
     for it in articles + notes + news:
         write(it["old_path"], stub_page(SITE_URL + it["path"]))
 

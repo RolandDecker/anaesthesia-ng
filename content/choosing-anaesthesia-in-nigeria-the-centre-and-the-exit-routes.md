@@ -310,7 +310,7 @@ takes time to build:
 3. **Language score.** IELTS or OET, at the level your destination demands.
    Book it when your English is test-ready, and bank the validity window.
 4. **Evidence of thinking.** An audit, a case report, a presentation. The
-   [site's structure for a first case report](https://anaesthesia.ng/library/writing-your-first-case-report-a-structure-that-works/)
+   [working guide to writing and publishing a case report](https://anaesthesia.ng/library/how-to-write-and-publish-an-anaesthesia-case-report-a-working-guide-for-trainees-in-nigeria-and-west-africa/)
    is a weekend's work that ages well in any file.
 5. **Referees who answer.** A consultant who will still verify your training
    to a foreign body in three years is worth more than a famous name who
