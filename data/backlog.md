@@ -13,10 +13,10 @@ place if unused.
 ## Backlog (oldest first)
 
 - [x] Thu reference builds: WHO-WFSA standards for safe anaesthesia: a working summary  <- PUBLISHED Thu 24 Dec 2026
-- [ ] Thu reference builds: Anaesthesia drug doses at a glance: a quick reference for common agents
+- [x] Thu reference builds: Anaesthesia drug doses at a glance: a quick reference for common agents. Published Thu 31 Dec 2026.
 - [ ] Fri systems and career: How anaesthesia services are structured in Nigerian hospitals
 - [ ] Fri systems and career: Locum economics: how Nigerian anaesthetists price and find work
-- [ ] Mon clinical deep dive: TIVA in practice: propofol pharmacokinetics and target-controlled infusion
+- [x] Mon clinical deep dive: TIVA in practice: propofol pharmacokinetics and target-controlled infusion  (PUBLISHED Mon 28 Dec 2026)
 - [ ] Mon clinical deep dive: Obstetric haemorrhage: the anaesthetist's deep dive
 - [x] Tue exam craft: The NPMCN fellowship: structure, strategy and the viva <- PUBLISHED Tue 29 Dec 2026
 - [ ] Tue exam craft: SBA technique: how to answer anaesthesia multiple-choice questions
