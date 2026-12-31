@@ -509,7 +509,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
       </nav>
     </div>
 
-    <p class="footer-note">&copy; 2026 anaesthesia.ng. Independent and not affiliated with WACS or NPMCN.</p>
+    <p class="footer-note">&copy; 2026 anaesthesiaNG. Independent and not affiliated with WACS or NPMCN.</p>
   </div>
 </footer>
 </body>
