@@ -505,12 +505,11 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <a href="{link("/calculators/", path)}">Calculators</a>
         <a href="{link("/privacy/", path)}">Privacy</a>
         <a href="{link("/disclaimer/", path)}">Disclaimer</a>
-        <a href="https://github.com/RolandDecker/anaesthesia-ng">Source on GitHub</a>
         <a href="https://whatsapp.com/channel/0029VbEfrqxBPzjZqICMA73c" rel="noopener">WhatsApp channel</a>
       </nav>
     </div>
 
-    <p class="footer-note">&copy; 2026 anaesthesia.ng. Independent and not affiliated with WACS or NPMCN. This site is a static build maintained in a GitHub repository; the repository holds the source and change history.</p>
+    <p class="footer-note">&copy; 2026 anaesthesia.ng. Independent and not affiliated with WACS or NPMCN.</p>
   </div>
 </footer>
 </body>
