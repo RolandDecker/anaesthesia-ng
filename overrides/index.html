@@ -258,7 +258,26 @@
         <p>One short email when new articles, exam frameworks or resources go live. No spam, and you can unsubscribe with one click.</p>
       </div>
       <div class="newsletter-embed">
-        <script async data-uid="09cc83679c" src="https://anaesthesia-ng.kit.com/09cc83679c/index.js"></script>
+        <script>
+        (function () {
+          var KEY = "anaesthesia.ng.analytics_consent", loaded = false;
+          function loadKit() {
+            if (loaded) { return; }
+            loaded = true;
+            var s = document.createElement("script");
+            s.async = true;
+            s.setAttribute("data-uid", "09cc83679c");
+            s.src = "https://anaesthesia-ng.kit.com/09cc83679c/index.js";
+            document.body.appendChild(s);
+          }
+          try {
+            if (window.localStorage.getItem(KEY) === "granted") { loadKit(); }
+          } catch (e) { /* storage blocked: nothing loads, nothing is stored */ }
+          window.addEventListener("ana-consent", function (e) {
+            if (e && e.detail === "granted") { loadKit(); }
+          });
+        })();
+        </script>
       </div>
     </div>
   </section>

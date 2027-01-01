@@ -15,7 +15,7 @@ anaesthesia.ng is free, has no accounts and shows no ads. This page describes th
 
 ## The newsletter and the forms
 
-- The newsletter form on the homepage is provided by Kit. It loads with the page so you can subscribe; Kit receives your email address only when you type it in and submit, and Kit may set its own cookies to remember your subscription. Their handling of your data is described in Kit's own privacy policy.
+- The newsletter form on the homepage is provided by Kit. Like analytics, it only loads after you press Accept on the consent banner; if you decline, nothing from Kit is loaded and you can still follow new material on the WhatsApp channel. Kit receives your email address only when you type it in and submit, and Kit may set its own cookies to remember your subscription. Their handling of your data is described in Kit's own privacy policy.
 - Hospitals posting a vacancy to the Opportunities board submit a name, email and listing details through a form handled by Web3Forms, which forwards the submission to the editorial inbox. It is used only to review and publish the listing and is never added to a marketing list.
 - The editorial contact is by email, published on the Contact page.
 

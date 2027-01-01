@@ -28,6 +28,10 @@
   function writeConsent(v) {
     consented = v;
     try { window.localStorage.setItem(CONSENT_KEY, v); } catch (e) { /* storage blocked: nothing persists, nothing captures */ }
+    if (v === "granted") {
+      try { window.dispatchEvent(new CustomEvent("ana-consent", { detail: "granted" })); }
+      catch (e2) { /* older browser: embeds still load on their next visit */ }
+    }
   }
 
   /* Privacy guard: emails and names never reach event properties. */
