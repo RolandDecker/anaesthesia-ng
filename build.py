@@ -70,6 +70,7 @@ CRUMB_LABELS = {
     "opportunities": "Opportunities", "resources": "Resources",
     "study-resources": "Study Resources", "about": "About", "contact": "Contact",
     "privacy": "Privacy", "disclaimer": "Disclaimer",
+    "terms": "Terms of use", "cookies": "Cookies",
 }
 
 
@@ -512,6 +513,8 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
         <a href="{link("/calculators/", path)}">Calculators</a>
         <a href="{link("/privacy/", path)}">Privacy</a>
         <a href="{link("/disclaimer/", path)}">Disclaimer</a>
+        <a href="{link("/terms/", path)}">Terms</a>
+        <a href="{link("/cookies/", path)}">Cookies</a>
         <a href="https://whatsapp.com/channel/0029VbEfrqxBPzjZqICMA73c" rel="noopener">WhatsApp channel</a>
       </nav>
     </div>
