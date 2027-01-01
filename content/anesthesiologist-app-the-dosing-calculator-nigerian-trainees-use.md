@@ -18,11 +18,11 @@ Ask a Nigerian trainee how they check a weight-based dose between cases and the 
 
 ## The app on the phone
 
-Anesthesiologist is a free calculator that works out adult and paediatric anaesthesia numbers from a patient's weight and age. It has been around since 2011, when a Stanford anaesthesia resident named Vikas O'Reilly-Shah built it as a side project, and it has since passed half a million downloads across Android and iOS, with users in what its author's laboratory describes as nearly every country. That author is no longer a resident: he is a Vanderbilt-trained MD-PhD paediatric anesthesiologist and clinical-informatics academic, a professor at the University of Washington who practices at Seattle Children's Hospital and chairs the American Society of Anesthesiologists' committee on informatics. The app is his laboratory's flagship mobile-health project, and it remains free.
+Anesthesiologist is a free calculator that works out adult and paediatric anaesthesia numbers from a patient's weight and age. It has been around since 2011, when a Stanford anaesthesia resident named Vikas O'Reilly-Shah built it as a side project, and it has since passed half a million downloads across Android and iOS, with users in what its author's laboratory describes as nearly every country. That author is no longer a resident: he is a Vanderbilt-trained MD-PhD paediatric anesthesiologist and clinical-informatics academic, an associate professor at the University of Washington who practices at Seattle Children's Hospital, where he serves as associate chief for perioperative informatics and outcomes. The app is his laboratory's flagship mobile-health project, and it remains free.
 
 Two things follow from that history, and both matter to a trainee in Kano or Ibadan. First, the doses inside it are drawn from published sources rather than invented, and the project has been maintained continuously for fifteen years, which is unusually good for free medical software. Second, the man who built it studies exactly this space for a living, so the app's design choices, like asking you to confirm weight and age before it multiplies anything, are not accidents.
 
-> Did you know: the app has double duty in the research literature. In 2017 its own developers used it as a global survey instrument, collecting responses from 2,770 providers in 119 countries about sugammadex use, and the results were published in the British Journal of Anaesthesia. A calculator that reaches that many anaesthetists is also a laboratory.
+> Did you know: the app has double duty in the research literature. In 2017 its own developers used it as a global survey instrument, collecting responses from 11,863 anaesthesia providers in 183 countries about sugammadex use, and the results were published in the British Journal of Anaesthesia. A calculator that reaches that many anaesthetists is also a laboratory.
 
 ## What it actually calculates
 
@@ -91,7 +91,7 @@ Nigeria runs on Android: roughly 86 percent of the country's mobile browsing, an
 ## Five takeaways
 
 1. The errors that hurt patients in weight-based dosing are mostly arithmetic slips, and the published evidence, a 94 versus 77.7 percent simulation gap and a 2026 randomised trial showing fewer local-anaesthetic overdoses with calculators, says software beats mental math.
-2. Anesthesiologist, free on Android and iPhone since 2011 and maintained by a University of Washington paediatric anaesthesiologist who chairs the ASA's informatics committee, is the calculator most trainees already carry, with 500,000+ downloads.
+2. Anesthesiologist, free on Android and iPhone since 2011 and maintained by a University of Washington paediatric anaesthesiologist, is the calculator most trainees already carry, with 500,000+ downloads.
 3. Its range is wide: adult and paediatric dosing, RSI doses, airway sizes, infusions, obstetric drugs, common antibiotics, a syndromes reference and code timers.
 4. It does the arithmetic, not the judgement: the developer's own rule, and ours, is that every calculation is verified, every dose titrated to the patient, and every vial read against local concentrations.
 5. Free single-maintainer software wobbles, as 2023 showed; keep your core dose ranges memorised so a dead phone is an inconvenience, not an emergency, and pay for an alternative only when it buys something the free one genuinely lacks.
