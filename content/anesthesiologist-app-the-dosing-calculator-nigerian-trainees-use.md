@@ -22,7 +22,7 @@ Anesthesiologist is a free calculator that works out adult and paediatric anaest
 
 Where to get it: [Google Play](https://play.google.com/store/apps/details?id=com.shahlab.anesthesiologist) lists it as Anesthesiologist, and the [App Store](https://apps.apple.com/app/id6451498979) carries it under the plural Anesthesiologists, the quirk we come back to below.
 
-Two things follow from that history, and both matter to a trainee in Kano or Ibadan. First, the doses inside it are drawn from published sources rather than invented, and the project has been maintained continuously for fifteen years, which is unusually good for free medical software. Second, the man who built it studies exactly this space for a living, so the app's design choices, like asking you to confirm weight and age before it multiplies anything, are not accidents.
+Two things follow from that history, and both matter to a trainee in Sokoto or Calabar. First, the doses inside it are drawn from published sources rather than invented, and the project has been maintained continuously for fifteen years, which is unusually good for free medical software. Second, the man who built it studies exactly this space for a living, so the app's design choices, like asking you to confirm weight and age before it multiplies anything, are not accidents.
 
 > Did you know: the app has double duty in the research literature. In 2017 its own developers used it as a global survey instrument, collecting responses from 11,863 anaesthesia providers in 183 countries about sugammadex use, and the results were published in the British Journal of Anaesthesia. A calculator that reaches that many anaesthetists is also a laboratory.
 
