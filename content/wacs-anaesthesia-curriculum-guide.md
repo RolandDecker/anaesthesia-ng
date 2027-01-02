@@ -38,7 +38,9 @@ Which stage are you? If you have finished house job and want core competence, re
 
 ## Diploma in Anaesthesia (DA WACS)
 
-The Diploma is built to produce a doctor who can give safe, high-quality anaesthetic care, often where specialists are scarce. You need a medical qualification registrable in your country and a completed one-year rotating house job that includes Internal Medicine and Surgery. You may train in centres that already run the Fellowship programme, or in accredited specialist hospitals with Fellows and consultants holding Membership in Anaesthesia.
+The Diploma is built to produce a doctor who can give safe, high-quality anaesthetic care, often where specialists are scarce.
+
+You need a medical qualification registrable in your country and a completed one-year rotating house job that includes Internal Medicine and Surgery. You may train in centres that already run the Fellowship programme, or in accredited specialist hospitals with Fellows and consultants holding Membership in Anaesthesia.
 
 ### The Diploma syllabus
 
@@ -164,11 +166,15 @@ Expect general surgery, orthopaedics, obstetrics, ophthalmology, burns and plast
 - **Interpretation:** arterial blood gases, the 12-lead ECG for arrhythmias and ischaemia, chest X-ray and imaging, blood count, electrolytes, renal, lung and liver function
 - **Pain:** acute pain, patient-, epidural- and nurse-controlled analgesia, chronic and cancer pain
 
-The conditions list is long and worth reading once in full: head injury and raised intracranial pressure; ischaemic and valvular heart disease, hypertension and arrhythmias; obstructive and restrictive lung disease; anaemia, sickle cell disease and other haemoglobinopathies; diabetes, endocrine disease and morbid obesity; acute and chronic kidney failure and liver disease; genetic and congenital syndromes; arthritis and orthopaedic disease; hypovolaemic, cardiogenic, septic and anaphylactic shock; psychiatric disorders; pregnancy-related disease; infections and infestations; neurological and neuromuscular disease; hypothermia, malignant hyperpyrexia, poisoning, drowning and near drowning. Clinical measurement and instrumentation get their own section in the syllabus, from medical gas supply and cylinders to oximetry, capnography, blood gas analysis, neuromuscular monitoring, humidity, machine safety, circuits, ventilators, laryngoscopes and neuraxial needles, with in-depth knowledge of the physics behind vaporisers, ventilators and monitors expected.
+The conditions list is long and worth reading once in full: head injury and raised intracranial pressure; ischaemic and valvular heart disease, hypertension and arrhythmias; obstructive and restrictive lung disease; anaemia, sickle cell disease and other haemoglobinopathies; diabetes, endocrine disease and morbid obesity; acute and chronic kidney failure and liver disease; genetic and congenital syndromes; arthritis and orthopaedic disease; hypovolaemic, cardiogenic, septic and anaphylactic shock; psychiatric disorders; pregnancy-related disease; infections and infestations; neurological and neuromuscular disease; hypothermia, malignant hyperpyrexia, poisoning, drowning and near drowning.
+
+Clinical measurement and instrumentation get their own section in the syllabus, from medical gas supply and cylinders to oximetry, capnography, blood gas analysis, neuromuscular monitoring, humidity, machine safety, circuits, ventilators, laryngoscopes and neuraxial needles, with in-depth knowledge of the physics behind vaporisers, ventilators and monitors expected.
 
 ### The rural posting
 
-The rural posting lasts at least **three months** and starts no earlier than **18 months** into the Membership programme. The point is to practise where sophisticated monitoring is missing but where most people live. An accredited rural centre must have a full-time surgeon or general practitioner who operates; a physician anaesthetist, preferably with a Fellowship or Diploma, or otherwise a consultant or senior registrar visiting at least twice a month; facilities for TIVA and regional anaesthesia with basic monitoring including pulse oximetry and blood pressure; and a space for recovery.
+The rural posting lasts at least **three months** and starts no earlier than **18 months** into the Membership programme. The point is to practise where sophisticated monitoring is missing but where most people live.
+
+An accredited rural centre must have a full-time surgeon or general practitioner who operates; a physician anaesthetist, preferably with a Fellowship or Diploma, or otherwise a consultant or senior registrar visiting at least twice a month; facilities for TIVA and regional anaesthesia with basic monitoring including pulse oximetry and blood pressure; and a space for recovery.
 
 > Pearl: Before a rural posting, rehearse your plan for loss of power, an empty oxygen cylinder and a failed spinal. Write it on one page and carry it.
 
@@ -287,7 +293,11 @@ The curriculum gives the total; this breakdown comes from the faculty's logbook 
 
 ### Clinical, slides and oral
 
-The clinical examination takes one of two forms. The long case gives each candidate 20 minutes: adequate history taking, demonstrating physical signs, discussing laboratory reports and investigations to reach a provisional diagnosis, and the anaesthetic implications. The alternative is an OSCE covering history taking, communication, examination, instruments, and laboratory and imaging interpretation; the curriculum notes an expanded OSCE as a possible future format. Projected slides test pictures of instruments and conditions. The oral lasts **30 minutes** and can cover all areas of the curriculum.
+The clinical examination takes one of two forms. The long case gives each candidate 20 minutes: adequate history taking, demonstrating physical signs, discussing laboratory reports and investigations to reach a provisional diagnosis, and the anaesthetic implications.
+
+The alternative is an OSCE covering history taking, communication, examination, instruments, and laboratory and imaging interpretation; the curriculum notes an expanded OSCE as a possible future format.
+
+Projected slides test pictures of instruments and conditions. The oral lasts **30 minutes** and can cover all areas of the curriculum.
 
 ### Passing
 
@@ -305,7 +315,9 @@ You need at least **50% overall** and at least **50% in the clinical examination
 
 ## Part III: Fellowship
 
-Fellowship turns a capable anaesthetist into a specialist with a subspecialty interest. You need Membership in Anaesthesia of the College and full registration with your national Medical and Dental Council. It lasts **24 months** in accredited institutions, and up to 12 months may be spent in other approved institutions inside or outside West Africa. You take further courses in health management, ethics and research methods.
+Fellowship turns a capable anaesthetist into a specialist with a subspecialty interest.
+
+You need Membership in Anaesthesia of the College and full registration with your national Medical and Dental Council. It lasts **24 months** in accredited institutions, and up to 12 months may be spent in other approved institutions inside or outside West Africa. You take further courses in health management, ethics and research methods.
 
 | Rotation | Duration |
 | --- | --- |
@@ -320,7 +332,9 @@ Fellowship turns a capable anaesthetist into a specialist with a subspecialty in
 
 ### The dissertation
 
-Within the first **six months** of Fellowship training, you must submit a proposal on the topic of a dissertation in your area of interest. The dissertation tests whether you can find a researchable problem, design a feasible study, carry it out, analyse the data and discuss the findings; whether you can review the literature and use it to interpret your own results; and whether you performed the methods you claim, or give proper credit to those who helped. Before choosing a topic, look at the [approved dissertation topics the faculty publishes](https://www.wacscoac.org/downloads/dissertation/Anaesthesia_Approved_Disseratation_Topics.xlsx).
+Within the first **six months** of Fellowship training, you must submit a proposal on the topic of a dissertation in your area of interest.
+
+The dissertation tests whether you can find a researchable problem, design a feasible study, carry it out, analyse the data and discuss the findings; whether you can review the literature and use it to interpret your own results; and whether you performed the methods you claim, or give proper credit to those who helped. Before choosing a topic, look at the [approved dissertation topics the faculty publishes](https://www.wacscoac.org/downloads/dissertation/Anaesthesia_Approved_Disseratation_Topics.xlsx).
 
 > Myth: I can think about the dissertation in my second year.
 > Fact: The proposal is due within the first six months of the programme.
@@ -377,7 +391,9 @@ Also listed: ASA refresher course lectures, Update in Anaesthesia, local college
 
 Accreditation must cover four domains: clinical anaesthesia, resuscitation, intensive care and pain management. Useful for heads of department, and for trainees choosing where to train.
 
-A department must have: specialist-led anaesthesia with at least two Fellows supported by residents as the basic teaching unit; a broad range of surgical specialties including neurosurgery and cardiothoracic units; an equipped accident and emergency unit and an ICU with invasive monitoring; laboratories, a blood bank and a departmental research laboratory; enough theatres, each with an anaesthetic room, full equipment and a recovery area of two to four beds minimum; X-ray, CT, MRI, mobile X-ray and ultrasound; a current library and Medicine, Paediatrics, Surgery, Obstetrics and Gynaecology and Psychiatry departments; adequate anaesthetic and monitoring equipment; and teaching and research aids, manikins and internet access. The visitation checklist in the curriculum's appendix adds the ward-level detail: emergency rooms, outpatient theatres, surgical, gynaecological and obstetric wards, the labour theatre and SCBU, chemical pathology, microbiology, haematology, the blood bank, ICU and HDU, records, pharmacy, radiology, theatres and recovery, resuscitation equipment in all wards and theatres, and meetings with consultants, residents and the head of hospital.
+A department must have: specialist-led anaesthesia with at least two Fellows supported by residents as the basic teaching unit; a broad range of surgical specialties including neurosurgery and cardiothoracic units; an equipped accident and emergency unit and an ICU with invasive monitoring; laboratories, a blood bank and a departmental research laboratory; enough theatres, each with an anaesthetic room, full equipment and a recovery area of two to four beds minimum; X-ray, CT, MRI, mobile X-ray and ultrasound; a current library and Medicine, Paediatrics, Surgery, Obstetrics and Gynaecology and Psychiatry departments; adequate anaesthetic and monitoring equipment; and teaching and research aids, manikins and internet access.
+
+The visitation checklist in the curriculum's appendix adds the ward-level detail: emergency rooms, outpatient theatres, surgical, gynaecological and obstetric wards, the labour theatre and SCBU, chemical pathology, microbiology, haematology, the blood bank, ICU and HDU, records, pharmacy, radiology, theatres and recovery, resuscitation equipment in all wards and theatres, and meetings with consultants, residents and the head of hospital.
 
 Beds, workload and consultant numbers set the maximum number of trainees a centre may hold, and the stated objective is at least **500 general and regional anaesthetics per resident each year**.
 

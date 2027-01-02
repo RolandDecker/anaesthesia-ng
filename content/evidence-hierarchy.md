@@ -7,7 +7,9 @@ excerpt: What the levels of evidence actually rank, why the ranking describes st
 author: anaesthesia.ng editorial
 reviewed: 2026-12-28
 ---
-Every journal club eventually meets the pyramid: systematic reviews at the top, expert opinion somewhere near the floor. The pyramid is useful and also widely misused, because the ranking it draws is a ranking of study designs by their resistance to bias, not a ranking of truth by study. A meticulous cohort study can say more about a question than a sloppy randomised trial, and the skill the hierarchy is meant to train is knowing which design can answer which question, and when to override the shape of the pyramid with your own judgement of the study in front of you.
+Every journal club eventually meets the pyramid: systematic reviews at the top, expert opinion somewhere near the floor. The pyramid is useful and also widely misused, because the ranking it draws is a ranking of study designs by their resistance to bias, not a ranking of truth by study.
+
+A meticulous cohort study can say more about a question than a sloppy randomised trial, and the skill the hierarchy is meant to train is knowing which design can answer which question, and when to override the shape of the pyramid with your own judgement of the study in front of you.
 
 > Learn:
 > - What each level of the hierarchy measures: resistance to bias, not closeness to truth
@@ -17,7 +19,9 @@ Every journal club eventually meets the pyramid: systematic reviews at the top, 
 
 ## The ladder and its limits
 
-The Oxford Centre for Evidence-Based Medicine levels rank designs by how well each can answer a question of therapy, diagnosis or prognosis: systematic reviews of randomised trials and single trials sit high, cohort and case-control studies in the middle, and case reports and expert opinion at the base [1]. The logic is purely about bias. Randomisation balances the known and unknown confounders across groups, so a well-run trial is harder to fool than a comparison the investigators chose themselves. That is a statement about the machinery of the design, and it says nothing about how well any particular trial was actually executed.
+The Oxford Centre for Evidence-Based Medicine levels rank designs by how well each can answer a question of therapy, diagnosis or prognosis: systematic reviews of randomised trials and single trials sit high, cohort and case-control studies in the middle, and case reports and expert opinion at the base [1].
+
+The logic is purely about bias. Randomisation balances the known and unknown confounders across groups, so a well-run trial is harder to fool than a comparison the investigators chose themselves. That is a statement about the machinery of the design, and it says nothing about how well any particular trial was actually executed.
 
 | Rung | Typical designs | What it protects against |
 | 5 | Expert opinion, mechanistic reasoning | Nothing but the author's honesty |
@@ -31,13 +35,17 @@ The Oxford Centre for Evidence-Based Medicine levels rank designs by how well ea
 
 ## Grading an individual result
 
-The Oxford scheme builds the overrides directly into the table: a level may be graded down because of study quality, imprecision, or indirectness, the study's population, intervention or outcome not matching the question you actually have, and graded up where the effect size is very large [1]. Two examples make the mechanics visible. A single-centre randomised trial of forty patients has the design of level 2 but the imprecision of a coin toss, and deserves to be read downwards. A large cohort study showing an effect so large that confounding cannot plausibly explain it all, the classic example being smoking and lung cancer, earns its place despite never being randomised.
+The Oxford scheme builds the overrides directly into the table: a level may be graded down because of study quality, imprecision, or indirectness, the study's population, intervention or outcome not matching the question you actually have, and graded up where the effect size is very large [1].
+
+Two examples make the mechanics visible. A single-centre randomised trial of forty patients has the design of level 2 but the imprecision of a coin toss, and deserves to be read downwards. A large cohort study showing an effect so large that confounding cannot plausibly explain it all, the classic example being smoking and lung cancer, earns its place despite never being randomised.
 
 GRADE approaches the same problem from the guideline end: it rates the quality of a body of evidence and the strength of a recommendation, and it assumes a systematic review exists to grade, which is why it is the machinery of guideline panels rather than of the clinician with a ten-minute question [1]. Knowing both systems, the Oxford levels as the fast triage and GRADE as the slow appraisal, tells you which one the document you are reading is using.
 
 ## What the bottom rungs are still for
 
-The bottom of the pyramid is not a bin. Case reports are where a drug's unexpected harm first announces itself, where a rare presentation of a common disease gets named, and where a new technique documents its first safe run. A case report cannot support an inference about a population, but it generates the hypothesis the next twenty years of studies chase. Expert opinion, the lowest rung, is how every guideline closes its evidence gaps; the honest form is named consensus in a published guideline, where its provenance is visible, rather than the unnamed "senior colleague" quoted in a discussion. For the craft of writing one of those bottom-rung papers properly, see [how to write and publish an anaesthesia case report](/library/how-to-write-and-publish-an-anaesthesia-case-report-a-working-guide-for-trainees-in-nigeria-and-west-africa/).
+The bottom of the pyramid is not a bin. Case reports are where a drug's unexpected harm first announces itself, where a rare presentation of a common disease gets named, and where a new technique documents its first safe run. A case report cannot support an inference about a population, but it generates the hypothesis the next twenty years of studies chase.
+
+Expert opinion, the lowest rung, is how every guideline closes its evidence gaps; the honest form is named consensus in a published guideline, where its provenance is visible, rather than the unnamed "senior colleague" quoted in a discussion. For the craft of writing one of those bottom-rung papers properly, see [how to write and publish an anaesthesia case report](/library/how-to-write-and-publish-an-anaesthesia-case-report-a-working-guide-for-trainees-in-nigeria-and-west-africa/).
 
 > Quiz: A colleague dismisses a cohort study finding because "randomised evidence is higher on the hierarchy". What is the strongest objection to that dismissal?
 > A. Cohort studies are level 1 evidence in the Oxford scheme

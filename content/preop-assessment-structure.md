@@ -21,13 +21,19 @@ Start with what the surgery will do to the patient, because every later decision
 
 ## Part two: the patient
 
-Take the history with the anaesthetic lens on: comorbidities and how controlled they actually are, medications and doses with the ones that change management highlighted (anticoagulants and antiplatelets, insulin, ACE inhibitors, beta-blockers), allergies, previous anaesthetic problems with any difficult airway, family history relevant to anaesthesia, smoking, alcohol, and fasting status. Then two focused examinations the viva expects: exercise tolerance in functional terms, climbing a flight of stairs, walking to the market, and the airway assessment, mouth opening, jaw protrusion, neck movement, dentition, beard, and the Mallampati view. Record an ASA physical status grade and say why it is that grade; the grade is a communication tool, not a diagnosis.
+Take the history with the anaesthetic lens on: comorbidities and how controlled they actually are, medications and doses with the ones that change management highlighted (anticoagulants and antiplatelets, insulin, ACE inhibitors, beta-blockers), allergies, previous anaesthetic problems with any difficult airway, family history relevant to anaesthesia, smoking, alcohol, and fasting status.
+
+Then two focused examinations the viva expects: exercise tolerance in functional terms, climbing a flight of stairs, walking to the market, and the airway assessment, mouth opening, jaw protrusion, neck movement, dentition, beard, and the Mallampati view. Record an ASA physical status grade and say why it is that grade; the grade is a communication tool, not a diagnosis.
 
 > Pearl: Exercise tolerance is the single most information-dense question in the history. A patient who walks uphill two kilometres without stopping has told you more about perioperative cardiac risk than any single investigation, and a patient who cannot climb one flight has told you where to point the work-up.
 
 ## Part three: investigations the history justifies
 
-Investigations follow the history, not the list. In a healthy adult for minor surgery the history justifies almost nothing, and national guidance is explicit that routine preoperative testing for elective surgery adds cost and delay without adding safety [2]. What each finding justifies is the viva question: a controlled hypertensive patient on a thiazide gets electrolytes and a urea and creatinine; a diabetic gets HbA1c and a glucose; a patient with cardiac symptoms or poor exercise tolerance gets an ECG and, if the symptoms are progressive, an echo and a senior opinion; a patient on diuretics or with renal disease gets a potassium. Chest X-rays are not routine, echocardiography is not routine, and the same logic applies to coagulation screens ordered without a bleeding history or anticoagulation [2]. The skill being examined is the willingness to say "this patient needs no tests".
+Investigations follow the history, not the list. In a healthy adult for minor surgery the history justifies almost nothing, and national guidance is explicit that routine preoperative testing for elective surgery adds cost and delay without adding safety [2].
+
+What each finding justifies is the viva question: a controlled hypertensive patient on a thiazide gets electrolytes and a urea and creatinine; a diabetic gets HbA1c and a glucose; a patient with cardiac symptoms or poor exercise tolerance gets an ECG and, if the symptoms are progressive, an echo and a senior opinion; a patient on diuretics or with renal disease gets a potassium.
+
+Chest X-rays are not routine, echocardiography is not routine, and the same logic applies to coagulation screens ordered without a bleeding history or anticoagulation [2]. The skill being examined is the willingness to say "this patient needs no tests".
 
 | Finding in the history | What it justifies |
 | Controlled hypertension, on diuretics | Electrolytes, urea and creatinine |
@@ -38,7 +44,9 @@ Investigations follow the history, not the list. In a healthy adult for minor su
 
 ## Part four: the anaesthetic plan and its risks
 
-Close with the plan you would actually deliver, not a menu. State the technique or techniques under consideration and the reason, the airway plan, the monitoring standard, analgesia, antiemesis, fluid plan, and the specific risks this patient faces with this plan, discussed in plain language and recorded. The AAGBI guidance frames this as the anaesthetist's personal responsibility, covering pre-operative preparation, identification of high perioperative risk, and a discussion of the choices of anaesthetic technique, pain relief and risk in a calm setting, ideally in a pre-assessment clinic rather than on the trolley [1]. Name the risks in order of what is likely and what would matter: airway, hypotension, postoperative nausea and vomiting, pain, the specific complication this surgery adds.
+Close with the plan you would actually deliver, not a menu. State the technique or techniques under consideration and the reason, the airway plan, the monitoring standard, analgesia, antiemesis, fluid plan, and the specific risks this patient faces with this plan, discussed in plain language and recorded.
+
+The AAGBI guidance frames this as the anaesthetist's personal responsibility, covering pre-operative preparation, identification of high perioperative risk, and a discussion of the choices of anaesthetic technique, pain relief and risk in a calm setting, ideally in a pre-assessment clinic rather than on the trolley [1]. Name the risks in order of what is likely and what would matter: airway, hypotension, postoperative nausea and vomiting, pain, the specific complication this surgery adds.
 
 > Quiz: An examiner asks you to assess a 68-year-old woman for an elective total knee replacement. She walks to the market daily without stopping, takes amlodipine for controlled hypertension, and has never had anaesthesia. Which investigations does her history justify?
 > A. Full blood count, urea and electrolytes, ECG, chest X-ray and coagulation screen

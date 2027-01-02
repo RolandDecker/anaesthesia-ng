@@ -7,7 +7,9 @@ excerpt: From the oxygen cascade to the apnoea clock: the pulmonary physiology t
 author: anaesthesia.ng editorial
 reviewed: 2026-12-26
 ---
-Pulmonary physiology is the part of the basic sciences that anaesthesia uses daily and examines hardest. Every pre-oxygenation decision, every capnograph trace, every refractory desaturation is applied lung physiology. This long read walks the whole chain in order: how oxygen gets from room air to mitochondria, what fraction of each breath actually ventilates the alveoli, how perfusion is distributed, what happens when ventilation and perfusion stop matching, how haemoglobin trades oxygen for carbon dioxide, and why a patient's oxygen store decides how long you have when the airway goes quiet.
+Pulmonary physiology is the part of the basic sciences that anaesthesia uses daily and examines hardest. Every pre-oxygenation decision, every capnograph trace, every refractory desaturation is applied lung physiology.
+
+This long read walks the whole chain in order: how oxygen gets from room air to mitochondria, what fraction of each breath actually ventilates the alveoli, how perfusion is distributed, what happens when ventilation and perfusion stop matching, how haemoglobin trades oxygen for carbon dioxide, and why a patient's oxygen store decides how long you have when the airway goes quiet.
 
 ## The oxygen cascade, end to end
 
@@ -29,7 +31,9 @@ That is why minute ventilation and alveolar ventilation are different things. Al
 
 PaCO2 ∝ VCO2 / VA
 
-Doubling alveolar ventilation halves PaCO2; halving it doubles PaCO2. Two clinical consequences follow. First, when tidal volume falls, minute ventilation must rise to hold PaCO2 steady, which is the arithmetic behind permissive hypercapnia decisions and behind the ventilated patient whose circuit dead space quietly eats their tidal volume. Second, in a patient breathing spontaneously under regional or sedation techniques, a pattern of small, frequent breaths can look like adequate minute ventilation on the monitor while alveolar ventilation collapses; end-tidal CO2, which you should be watching on every anaesthetised patient as part of the machine check routine, is the monitor that sees it.
+Doubling alveolar ventilation halves PaCO2; halving it doubles PaCO2. Two clinical consequences follow. First, when tidal volume falls, minute ventilation must rise to hold PaCO2 steady, which is the arithmetic behind permissive hypercapnia decisions and behind the ventilated patient whose circuit dead space quietly eats their tidal volume.
+
+Second, in a patient breathing spontaneously under regional or sedation techniques, a pattern of small, frequent breaths can look like adequate minute ventilation on the monitor while alveolar ventilation collapses; end-tidal CO2, which you should be watching on every anaesthetised patient as part of the machine check routine, is the monitor that sees it.
 
 In disease the dead-space fraction is a severity signal. In acute respiratory distress syndrome the physiological dead-space fraction rises as perfused-alveoli are lost, and the fraction tracks injury severity, so a rising EtCO2 gap between arterial and end-tidal CO2 on a ventilated patient is information, not noise.
 
@@ -47,13 +51,19 @@ The two extremes bracket everything between. At one end, perfusion without venti
 
 The clinically decisive fact is that these two behave differently when you give 100% oxygen. Low V/Q units improve, sometimes dramatically, because raising alveolar oxygen raises the oxygen content of the blood leaving them. True shunt does not: shunted blood never meets the alveolus, so no inspired concentration can oxygenate it, and hypoxaemia from shunt is refractory to increasing FiO2 while V/Q-mismatch hypoxaemia is not. That single test, the response to a high inspired oxygen concentration, separates the two at the bedside and is why we summarised the WHO-WFSA standards' insistence on reliable oxygen delivery as a facility-level standard rather than a nicety.
 
-Two refinements complete the picture. Hypoxic pulmonary vasoconstriction is the lung's own V/Q correction: alveolar hypoxia constricts the local arteriole, diverting blood toward better-ventilated units, which keeps physiological shunt small in health. Volatile anaesthetics, vasodilators and hypercapnia blunt it, which is one reason single-lung ventilation and pneumonia behave worse under general anaesthesia. Second, shunt hypoxaemia worsens when mixed venous oxygen falls, so a low cardiac output state deepens the desaturation of a given shunt fraction; improving output is part of fixing oxygenation, not a separate problem.
+Two refinements complete the picture. Hypoxic pulmonary vasoconstriction is the lung's own V/Q correction: alveolar hypoxia constricts the local arteriole, diverting blood toward better-ventilated units, which keeps physiological shunt small in health. Volatile anaesthetics, vasodilators and hypercapnia blunt it, which is one reason single-lung ventilation and pneumonia behave worse under general anaesthesia.
+
+Second, shunt hypoxaemia worsens when mixed venous oxygen falls, so a low cardiac output state deepens the desaturation of a given shunt fraction; improving output is part of fixing oxygenation, not a separate problem.
 
 ## The oxyhaemoglobin curve: a shape worth knowing cold
 
 The oxyhaemoglobin dissociation curve is sigmoid because haemoglobin's four binding sites cooperate, and each region of the curve does a different job. The flat plateau from roughly 90 to 100 mmHg is the loading margin: a large fall in PaO2 barely moves SpO2, which is why a patient at altitude or under anaesthesia can lose a meaningful amount of alveolar oxygen with the pulse oximeter still reading comfortably. The steep segment below about 60 mmHg is the unloading zone and your alarm system: small falls in PaO2 produce large falls in saturation, which is why desaturation on the monitor accelerates once it starts.
 
-The P50, the PaO2 at which haemoglobin is half saturated, is about 26 to 27 mmHg at normal pH and temperature. The curve shifts right (higher P50, oxygen unloaded more readily) with rising CO2, falling pH, rising temperature and rising 2,3-diphosphoglycerate, which is the Bohr effect doing its job in metabolically active tissue. It shifts left (oxygen held more tightly) with the opposite conditions: alkalosis, hypothermia, low 2,3-DPG in stored blood, and fetal haemoglobin. A left-shifted curve loads fine and unloads poorly, so the transfused, hypothermic, alkalotic patient can have a normal saturation and still under-deliver oxygen at the tissue level. And carbon monoxide, whose affinity for haemoglobin is over 200 times that of oxygen, produces a drastic left shift and a pulse oximeter that reads reassuringly normal while the blood carries almost nothing useful: the saturation of a smoke-inhalation patient is a number you must not trust.
+The P50, the PaO2 at which haemoglobin is half saturated, is about 26 to 27 mmHg at normal pH and temperature. The curve shifts right (higher P50, oxygen unloaded more readily) with rising CO2, falling pH, rising temperature and rising 2,3-diphosphoglycerate, which is the Bohr effect doing its job in metabolically active tissue.
+
+It shifts left (oxygen held more tightly) with the opposite conditions: alkalosis, hypothermia, low 2,3-DPG in stored blood, and fetal haemoglobin. A left-shifted curve loads fine and unloads poorly, so the transfused, hypothermic, alkalotic patient can have a normal saturation and still under-deliver oxygen at the tissue level.
+
+And carbon monoxide, whose affinity for haemoglobin is over 200 times that of oxygen, produces a drastic left shift and a pulse oximeter that reads reassuringly normal while the blood carries almost nothing useful: the saturation of a smoke-inhalation patient is a number you must not trust.
 
 ## Oxygen stores and the apnoea clock
 
@@ -63,13 +73,19 @@ The functional residual capacity of a healthy adult is about 2,100 mL. Breathing
 
 Pre-oxygenation is denitrogenation: washing nitrogen out of the FRC with high-concentration oxygen. The washout is exponential, with a time constant equal to FRC divided by alveolar ventilation, and after four time constants the process is about 98% complete. With an alveolar ventilation of a few litres per minute in the anaesthetised patient, three minutes of tidal breathing of 100% oxygen, or eight vital-capacity breaths, gets close. The accepted endpoint is an end-tidal oxygen concentration of about 90%, at which point the alveoli hold around two litres of oxygen, several minutes of consumption instead of one. Meaningful prolongation of safe apnoea time does not occur until end-tidal oxygen reaches that level, which is why an end-tidal oxygen monitor, where available, is the honest measure of a completed pre-oxygenation.
 
-The clock then runs differently by patient. Reduced FRC states, obesity, late pregnancy, the laparoscopic pneumoperitoneum, kyphoscoliosis, neonates and lung disease, start with a smaller store and reach critical desaturation far faster. And apnoea itself changes the mechanics: an obstructed airway generates strongly negative intrathoracic pressure, collapsing FRC and accelerating desaturation. With an open airway and a continuous supply of 100% oxygen, apnoeic mass-movement oxygenation lets oxygen diffuse down its gradient into the alveoli without any breath at all, sustaining oxygenation far longer than the store alone would predict, demonstrated for extended periods in animal and simulated-human studies. That mechanism, plus a fully denitrogenated FRC, is exactly what our [pre-oxygenation article](/library/pre-oxygenation-before-induction-the-core-idea/) turns into a practical routine.
+The clock then runs differently by patient. Reduced FRC states, obesity, late pregnancy, the laparoscopic pneumoperitoneum, kyphoscoliosis, neonates and lung disease, start with a smaller store and reach critical desaturation far faster.
+
+And apnoea itself changes the mechanics: an obstructed airway generates strongly negative intrathoracic pressure, collapsing FRC and accelerating desaturation. With an open airway and a continuous supply of 100% oxygen, apnoeic mass-movement oxygenation lets oxygen diffuse down its gradient into the alveoli without any breath at all, sustaining oxygenation far longer than the store alone would predict, demonstrated for extended periods in animal and simulated-human studies.
+
+That mechanism, plus a fully denitrogenated FRC, is exactly what our [pre-oxygenation article](/library/pre-oxygenation-before-induction-the-core-idea/) turns into a practical routine.
 
 ## Carbon dioxide: slow to rise, easy to miss
 
 CO2 behaves almost as the mirror image of oxygen, and the asymmetry is worth knowing. It is transported mostly as bicarbonate: carbonic anhydrase converts CO2 and water to carbonic acid, which dissociates to bicarbonate and hydrogen ions, with the rest carried bound to haemoglobin as carbamino compounds and a small fraction dissolved. In the tissues, the Bohr effect's partner, the Haldane effect, makes deoxygenated haemoglobin carry more CO2, and oxygenation in the lungs releases it, increasing the amount of CO2 the blood can give up per unit time.
 
-Clinically, the important asymmetry is the shape of the two reservoirs. Oxygen has a small alveolar store and a steep alarm segment on its curve, so hypoxaemia announces itself quickly once started. CO2 has a large body store in blood and tissues and buffers everywhere, so PaCO2 rises slowly and hypercapnia is easy to miss without a capnograph or a gas sample. The inverse relationship of the alveolar ventilation equation means the ventilated patient whose breathing quietly halves will double PaCO2 over minutes, not seconds; the capnograph on the circuit, checked as part of the daily [machine check](/library/the-anaesthesia-machine-check-a-structure-for-the-daily-check/), is what catches it early.
+Clinically, the important asymmetry is the shape of the two reservoirs. Oxygen has a small alveolar store and a steep alarm segment on its curve, so hypoxaemia announces itself quickly once started. CO2 has a large body store in blood and tissues and buffers everywhere, so PaCO2 rises slowly and hypercapnia is easy to miss without a capnograph or a gas sample.
+
+The inverse relationship of the alveolar ventilation equation means the ventilated patient whose breathing quietly halves will double PaCO2 over minutes, not seconds; the capnograph on the circuit, checked as part of the daily [machine check](/library/the-anaesthesia-machine-check-a-structure-for-the-daily-check/), is what catches it early.
 
 ## Five takeaways
 

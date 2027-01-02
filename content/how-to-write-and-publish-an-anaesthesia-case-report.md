@@ -7,7 +7,9 @@ excerpt: From the event in theatre to a submitted manuscript: choosing a case wi
 author: anaesthesia.ng editorial
 reviewed: 2026-12-31
 ---
-A good case report records one clinical event so precisely that a stranger can act on it. It can raise a safety signal, describe an unfamiliar presentation or show how a problem was solved with limited resources. It cannot establish incidence, efficacy or causation, which is exactly where it sits on the [evidence hierarchy](/library/understanding-evidence-hierarchies-from-case-report-to-systematic-review/); the signal is still real, which is why journals keep publishing them.
+A good case report records one clinical event so precisely that a stranger can act on it. It can raise a safety signal, describe an unfamiliar presentation or show how a problem was solved with limited resources.
+
+It cannot establish incidence, efficacy or causation, which is exactly where it sits on the [evidence hierarchy](/library/understanding-evidence-hierarchies-from-case-report-to-systematic-review/); the signal is still real, which is why journals keep publishing them.
 
 This guide takes you from the event in theatre to a submitted manuscript: selection, obligations, structure, a worked example, journal choice and rejection. Journal requirements and fees were checked on 31 December 2026; recheck them before you commit to anything.
 
@@ -50,7 +52,9 @@ Search PubMed and African Journals Online before drafting. Record the databases,
 
 ### Consent
 
-Written consent for publication is separate from consent for anaesthesia or surgery. Use the target journal's form where it has one. Explain that the article may be freely available online and that anonymity cannot be guaranteed. The International Committee of Medical Journal Editors requires that an identifiable patient be shown the manuscript; offering this to every patient is good practice [4].
+Written consent for publication is separate from consent for anaesthesia or surgery. Use the target journal's form where it has one. Explain that the article may be freely available online and that anonymity cannot be guaranteed.
+
+The International Committee of Medical Journal Editors requires that an identifiable patient be shown the manuscript; offering this to every patient is good practice [4].
 
 - **Children and adults lacking capacity:** consent from the parent or legal guardian, with the patient involved as far as possible.
 - **Deceased patients:** consent from the next of kin, following institutional policy.

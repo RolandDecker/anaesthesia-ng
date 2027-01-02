@@ -7,7 +7,9 @@ excerpt: Why the anaesthesia machine check runs in a fixed order, what a full st
 author: anaesthesia.ng editorial
 reviewed: 2026-12-28
 ---
-A machine check performed in a fixed order catches failures the same way every time, which is the entire point of a checklist. Reordering steps from memory defeats the safety design twice over: the step you skip is whatever happens to be inconvenient today, and the failure it was designed to catch is whatever the machine happened to develop overnight. The current national guidance on checking anaesthetic equipment rebuilt its checklist around that insight, with two lists, a full check at the start of every operating session and a short set of checks before each case, and it specifies outcomes to confirm rather than a hand position to assume [1].
+A machine check performed in a fixed order catches failures the same way every time, which is the entire point of a checklist. Reordering steps from memory defeats the safety design twice over: the step you skip is whatever happens to be inconvenient today, and the failure it was designed to catch is whatever the machine happened to develop overnight.
+
+The current national guidance on checking anaesthetic equipment rebuilt its checklist around that insight, with two lists, a full check at the start of every operating session and a short set of checks before each case, and it specifies outcomes to confirm rather than a hand position to assume [1].
 
 > Learn:
 > - Why the check runs in a fixed order and what each stage is protecting
@@ -17,7 +19,11 @@ A machine check performed in a fixed order catches failures the same way every t
 
 ## Who owns the check
 
-The anaesthetist has the primary responsibility to understand the machine's function and to check it before use, and the guidance is blunt that equipment must not be used unless the user has been trained on it [1]. In practice the check is shared with the technician in units that have one, but shared responsibility is not delegated responsibility: the person breathing for the patient today owns the check today. The guidance also expects the check before the operating list starts, between patients, and after any critical incident, and it asks that a record of the check stay with the machine, alongside the engineer's service record, which turns the daily tick-box into an audit trail [1].
+The anaesthetist has the primary responsibility to understand the machine's function and to check it before use, and the guidance is blunt that equipment must not be used unless the user has been trained on it [1].
+
+In practice the check is shared with the technician in units that have one, but shared responsibility is not delegated responsibility: the person breathing for the patient today owns the check today.
+
+The guidance also expects the check before the operating list starts, between patients, and after any critical incident, and it asks that a record of the check stay with the machine, alongside the engineer's service record, which turns the daily tick-box into an audit trail [1].
 
 ## The full session-start check
 
@@ -41,7 +47,11 @@ The full check walks the gas path from supply to patient end, and the order matt
 
 ## What the self-test does not replace
 
-Modern workstations self-test their internal circuits at power-up, and manufacturers' recommendations are to be used alongside the standard checklist, never instead of it [1]. The self-test knows the machine; it knows nothing about the vaporiser someone refilled overnight, the circuit someone reassembled, the soda lime someone changed incorrectly, or the cylinder that is half empty. It also cannot check anything downstream of the machine: the breathing system, the patient end, the monitors' alarms. The habit worth building is to treat the self-test as the machine checking itself and the checklist as you checking the system around it.
+Modern workstations self-test their internal circuits at power-up, and manufacturers' recommendations are to be used alongside the standard checklist, never instead of it [1]. The self-test knows the machine; it knows nothing about the vaporiser someone refilled overnight, the circuit someone reassembled, the soda lime someone changed incorrectly, or the cylinder that is half empty.
+
+It also cannot check anything downstream of the machine: the breathing system, the patient end, the monitors' alarms.
+
+The habit worth building is to treat the self-test as the machine checking itself and the checklist as you checking the system around it.
 
 > Myth: A modern machine runs its own self-test, so the manual check is obsolete.
 > Fact: The self-test covers part of the machine's internal circuitry. The checklist applies to all workstations precisely because vaporisers, breathing systems, absorbent, suction and rescue equipment sit outside what any self-test can judge, and the standard is written to be used together with the manufacturer's own procedure [1].

@@ -7,7 +7,11 @@ excerpt: What post-dural puncture headache is, how often it follows spinal anaes
 author: anaesthesia.ng editorial
 reviewed: 2026-12-27
 ---
-Post-dural puncture headache (PDPH) is the most recognisable complication of a dural puncture: a headache that behaves in a particular way, follows a puncture in time, and improves when the patient lies down. Across Nigerian hospitals, spinal anaesthesia remains the technique of choice for caesarean section, with published local series reporting that over 85% of caesarean sections in some centres were performed under spinal anaesthesia, so a trainee here will meet PDPH more often than a trainee in a setting dominated by general anaesthesia. This guide works through the topic in the order the clinic actually presents it: what the mechanism is, how the diagnosis is made, how often it happens, what genuinely prevents it, what to offer the patient tonight, and when the epidural blood patch earns its place.
+Post-dural puncture headache (PDPH) is the most recognisable complication of a dural puncture: a headache that behaves in a particular way, follows a puncture in time, and improves when the patient lies down.
+
+Across Nigerian hospitals, spinal anaesthesia remains the technique of choice for caesarean section, with published local series reporting that over 85% of caesarean sections in some centres were performed under spinal anaesthesia, so a trainee here will meet PDPH more often than a trainee in a setting dominated by general anaesthesia.
+
+This guide works through the topic in the order the clinic actually presents it: what the mechanism is, how the diagnosis is made, how often it happens, what genuinely prevents it, what to offer the patient tonight, and when the epidural blood patch earns its place.
 
 > Learn:
 > - What makes a PDPH more or less likely after a dural puncture
@@ -28,7 +32,11 @@ That mechanism also explains the companions that travel with it. Neck stiffness,
 
 There is no laboratory test for PDPH. The diagnosis is made on the pattern, and the International Classification of Headache Disorders, 3rd edition (ICHD-3), gives it formal criteria: a headache attributed to low CSF pressure after a documented dural puncture, developing within five days of the puncture, with the postural character above and typical accompanying features such as neck stiffness, tinnitus, hypacusia, photophobia or nausea. The full text is available from the [International Headache Society](https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf) and is worth reading once rather than paraphrasing from memory.
 
-Two practical points sharpen the diagnosis. First, timing: most PDPH presents within the first five days after the puncture, and the postpartum period especially overflows with headache that is not PDPH. Second, direction of fit: a headache that never varies with posture, or that starts days later with fever, focal neurology or a rising blood pressure, is asking a different question. Recent narrative guidance on obstetric dural puncture emphasises screening for warning features and alternative diagnoses before assuming PDPH, and that discipline is the single most protective habit here. The differentials that matter in a postpartum patient, pre-eclampsia, intracranial venous sinus thrombosis, subdural haematoma and meningitis, are each more dangerous than PDPH.
+Two practical points sharpen the diagnosis. First, timing: most PDPH presents within the first five days after the puncture, and the postpartum period especially overflows with headache that is not PDPH.
+
+Second, direction of fit: a headache that never varies with posture, or that starts days later with fever, focal neurology or a rising blood pressure, is asking a different question.
+
+Recent narrative guidance on obstetric dural puncture emphasises screening for warning features and alternative diagnoses before assuming PDPH, and that discipline is the single most protective habit here. The differentials that matter in a postpartum patient, pre-eclampsia, intracranial venous sinus thrombosis, subdural haematoma and meningitis, are each more dangerous than PDPH.
 
 > Remember: A headache that never varies with posture, or that arrives with fever, focal neurology or a rising blood pressure, is not PDPH until the dangerous differentials have been actively excluded.
 
@@ -40,11 +48,15 @@ Reported incidences of PDPH span an enormous range, from well under 1% to a thir
 * **Gauge.** Within any tip design, smaller needles leak less and produce less headache. The trade-off is technical: very fine needles make idio-locating and free-flow confirmation harder, and repeatedly poking a 27G needle that cannot find the space helps nobody.
 * **Technique details that matter more than they look.** Keeping the cutting needle's bevel oriented parallel to the long dural fibres, and reinserting the stylet before withdrawing a pencil-point needle, each reduce leak and headache risk in the trials that tested them.
 
-For obstetric practice specifically, an accidental dural puncture with a large-gauge Tuohy needle during labour epidural placement occurs in roughly 0.5% to 1.5% of placements, and about half to four fifths of those patients develop a PDPH. After a deliberate spinal with an appropriate small pencil-point needle, the risk is far lower, which is part of why the technique dominates caesarean anaesthesia in centres like ours. If you want the broader frame for why the spinal versus general choice is made at all, we covered it in [how the decision is framed](/library/choosing-an-anaesthetic-technique-for-caesarean-delivery-how-the-decision-is-framed/).
+For obstetric practice specifically, an accidental dural puncture with a large-gauge Tuohy needle during labour epidural placement occurs in roughly 0.5% to 1.5% of placements, and about half to four fifths of those patients develop a PDPH.
+
+After a deliberate spinal with an appropriate small pencil-point needle, the risk is far lower, which is part of why the technique dominates caesarean anaesthesia in centres like ours. If you want the broader frame for why the spinal versus general choice is made at all, we covered it in [how the decision is framed](/library/choosing-an-anaesthetic-technique-for-caesarean-delivery-how-the-decision-is-framed/).
 
 ## Prevention that the evidence supports
 
-The interventions with clear evidence are all needle-related: choose a small gauge, choose a pencil-point tip, mind the bevel orientation if you are using a cutting needle, and reinsert the stylet. The interventions with clear negative evidence are just as useful to know. Supplemental fluids and prophylactic bed rest after lumbar puncture do not prevent PDPH and should not be prescribed as if they do. Pharmacological prophylaxis has repeatedly failed to find a convincing drug: aminophylline, corticotropin and others show signal but not settled proof, and current guidance does not support prophylactic medication.
+The interventions with clear evidence are all needle-related: choose a small gauge, choose a pencil-point tip, mind the bevel orientation if you are using a cutting needle, and reinsert the stylet.
+
+The interventions with clear negative evidence are just as useful to know. Supplemental fluids and prophylactic bed rest after lumbar puncture do not prevent PDPH and should not be prescribed as if they do. Pharmacological prophylaxis has repeatedly failed to find a convincing drug: aminophylline, corticotropin and others show signal but not settled proof, and current guidance does not support prophylactic medication.
 
 One habit protects more than any drug: consent and briefing before the block. A patient who knows that a positional headache can occur and knows to report it early is a patient who gets diagnosed on day one rather than day five.
 
@@ -75,13 +87,21 @@ Pharmacological add-ons such as aminophylline, adrenocorticotrophic hormone, tri
 
 The epidural blood patch (EBP) is the definitive intervention: autologous blood injected into the epidural space, first described in 1960, where it compresses the thecal sac, pushes CSF cephalad and clots over the dural defect, sealing the leak. When a PDPH is severe or disabling and has not settled despite a proper conservative trial, an EBP can be transformative, and patients often describe immediate relief while the blood volume itself raises epidural pressure.
 
-The evidence, however, deserves a careful reading rather than a cheer. Early series reported success rates above 90%, and those rates have not been reproduced in more recent prospective studies. Recurrence is common enough that repeat patching is a recognised need, and the obstetric anaesthesia community's own guideline work concluded that there is currently insufficient evidence that an EBP reduces the risk of chronic headache, chronic back pain, subdural haematoma or cerebral venous sinus thrombosis. The practical reading: EBP is the right treatment for a disabling headache that persists despite conservative care, chosen on symptoms and function rather than the calendar alone, and consented with honest numbers rather than the historical ones.
+The evidence, however, deserves a careful reading rather than a cheer. Early series reported success rates above 90%, and those rates have not been reproduced in more recent prospective studies.
 
-Two adjacent points complete the picture. Prophylactic EBP after an accidental dural puncture, patching a patient who does not yet have a headache, is not supported by current evidence. And after an accidental dural puncture during epidural placement, threading an intrathecal catheter or removing and re-attempting the epidural are both reasonable; neither approach is clearly superior and neither reliably prevents PDPH, so the choice is made on the clinical situation rather than on a promise of headache prevention. For the wider patient-safety frame around neuraxial blocks, our [working summary of the WHO-WFSA standards](/library/who-wfsa-standards-for-safe-anaesthesia-a-working-summary/) is the reference to keep close.
+Recurrence is common enough that repeat patching is a recognised need, and the obstetric anaesthesia community's own guideline work concluded that there is currently insufficient evidence that an EBP reduces the risk of chronic headache, chronic back pain, subdural haematoma or cerebral venous sinus thrombosis.
+
+The practical reading: EBP is the right treatment for a disabling headache that persists despite conservative care, chosen on symptoms and function rather than the calendar alone, and consented with honest numbers rather than the historical ones.
+
+Two adjacent points complete the picture. Prophylactic EBP after an accidental dural puncture, patching a patient who does not yet have a headache, is not supported by current evidence.
+
+And after an accidental dural puncture during epidural placement, threading an intrathecal catheter or removing and re-attempting the epidural are both reasonable; neither approach is clearly superior and neither reliably prevents PDPH, so the choice is made on the clinical situation rather than on a promise of headache prevention. For the wider patient-safety frame around neuraxial blocks, our [working summary of the WHO-WFSA standards](/library/who-wfsa-standards-for-safe-anaesthesia-a-working-summary/) is the reference to keep close.
 
 ## Practice notes for West African units
 
-Two local realities shape how this topic plays out here. The first is volume: with spinal anaesthesia carrying the large majority of caesarean sections in Nigerian centres, the absolute number of dural punctures a department sees is set by spinal technique and needle availability, so the needle-choice measures above do more work here than anywhere. Where units still hold cutting needles as standard, the case for small-gauge pencil-point needles is one of the clearest in the specialty, and it is a supply-chain argument worth making to your department.
+Two local realities shape how this topic plays out here. The first is volume: with spinal anaesthesia carrying the large majority of caesarean sections in Nigerian centres, the absolute number of dural punctures a department sees is set by spinal technique and needle availability, so the needle-choice measures above do more work here than anywhere.
+
+Where units still hold cutting needles as standard, the case for small-gauge pencil-point needles is one of the clearest in the specialty, and it is a supply-chain argument worth making to your department.
 
 The second is access: an epidural blood patch requires expertise and imaging-guided or landmark epidural access on demand, which not every unit holds. Where it is not available, conservative management is escalated properly, the diagnosis is re-checked when the pattern changes, and transfer for a patch is discussed early rather than late, because a headache that has kept a postpartum patient bed-bound for a week has usually already crossed the threshold that would justify one.
 

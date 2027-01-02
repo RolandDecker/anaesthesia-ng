@@ -7,7 +7,9 @@ excerpt: How the urgency category, maternal physiology, the airway and coagulati
 author: anaesthesia.ng editorial
 reviewed: 2026-12-28
 ---
-It is 02:40, the labour ward calls a category 1 caesarean for a fetal heart rate that has not recovered, and the anaesthetist now has minutes, not hours, to make a decision that examiners can discuss for twenty minutes. That asymmetry is the whole topic: the technique decision for caesarean delivery is less a contest between spinal and general than a system of constraints, where the urgency grade sets the clock, maternal physiology sets the stakes, and the airway, the coagulation status and the circulation decide what is physically possible. Frame it that way in an examination or on the ward and the rest of the answer falls into place. For the patient-side structure that feeds this decision, see [the pre-anaesthetic assessment structure](/library/the-pre-anaesthetic-assessment-a-structure-to-present-in-vivas/).
+It is 02:40, the labour ward calls a category 1 caesarean for a fetal heart rate that has not recovered, and the anaesthetist now has minutes, not hours, to make a decision that examiners can discuss for twenty minutes.
+
+That asymmetry is the whole topic: the technique decision for caesarean delivery is less a contest between spinal and general than a system of constraints, where the urgency grade sets the clock, maternal physiology sets the stakes, and the airway, the coagulation status and the circulation decide what is physically possible. Frame it that way in an examination or on the ward and the rest of the answer falls into place. For the patient-side structure that feeds this decision, see [the pre-anaesthetic assessment structure](/library/the-pre-anaesthetic-assessment-a-structure-to-present-in-vivas/).
 
 > Learn:
 > - The four urgency categories and what each one permits
@@ -25,7 +27,11 @@ National guidance uses a standardised four-category scheme so that everyone in t
 | 3 | No compromise at present, but delivery is needed early | Deteriorating maternal condition expected, failed induction trajectory |
 | 4 | Delivery timed to suit the woman or staff | Elective list, planned repeat caesarean |
 
-NICE asks teams to perform category 1 and 2 births as quickly as possible after the decision, particularly for category 1, but it deliberately declines to set a single universal minute target [1]. The familiar audit figure, 30 minutes from decision to birth for category 1, descends from national audit practice rather than from evidence of harm below a precise threshold, and audit intervals describe how a unit performs, not a licence to skip preparation steps. The clinical point is simpler: the category buys a window, and the anaesthetist's first job is to know which technique can be delivered safely inside that window for this woman, in this theatre, with this team.
+NICE asks teams to perform category 1 and 2 births as quickly as possible after the decision, particularly for category 1, but it deliberately declines to set a single universal minute target [1].
+
+The familiar audit figure, 30 minutes from decision to birth for category 1, descends from national audit practice rather than from evidence of harm below a precise threshold, and audit intervals describe how a unit performs, not a licence to skip preparation steps.
+
+The clinical point is simpler: the category buys a window, and the anaesthetist's first job is to know which technique can be delivered safely inside that window for this woman, in this theatre, with this team.
 
 > Myth: A category 1 caesarean always means general anaesthesia.
 > Fact: Urgency grades the clock, not the technique. In practised hands a spinal block is established in minutes and remains the default whenever the maternal condition allows; general anaesthesia takes over when time, coagulation, haemodynamics or the airway say otherwise.
@@ -50,7 +56,9 @@ The cost is haemodynamic and it is managed, not endured: tilt, vasopressor, and 
 
 ## When general anaesthesia earns its place
 
-General anaesthesia is the correct choice when neuraxial is contraindicated, when the urgency window outruns the block, or when the mother's condition makes an awake technique unsafe: maternal collapse unresponsive to resuscitation, an irreversibly compromised fetus where no alternative exists, or a mother who cannot lie flat for the block. Modern obstetric general anaesthesia is a rapid sequence induction with antacid prophylaxis, pre-oxygenation and a plan for the failed intubation that national guidance has made deliberately boring: an algorithm, not a crisis [2]. The pre-oxygenation that makes the safe apnoea window possible is its own discipline, covered in [pre-oxygenation before induction: the core idea](/library/pre-oxygenation-before-induction-the-core-idea/) and in the physiology behind it in [the pulmonary physiology tour](/library/pulmonary-physiology-for-the-anaesthetist-a-long-read-tour/).
+General anaesthesia is the correct choice when neuraxial is contraindicated, when the urgency window outruns the block, or when the mother's condition makes an awake technique unsafe: maternal collapse unresponsive to resuscitation, an irreversibly compromised fetus where no alternative exists, or a mother who cannot lie flat for the block.
+
+Modern obstetric general anaesthesia is a rapid sequence induction with antacid prophylaxis, pre-oxygenation and a plan for the failed intubation that national guidance has made deliberately boring: an algorithm, not a crisis [2]. The pre-oxygenation that makes the safe apnoea window possible is its own discipline, covered in [pre-oxygenation before induction: the core idea](/library/pre-oxygenation-before-induction-the-core-idea/) and in the physiology behind it in [the pulmonary physiology tour](/library/pulmonary-physiology-for-the-anaesthetist-a-long-read-tour/).
 
 > Quiz: A category 1 caesarean is called for a fetal bradycardia that has not recovered. The mother has an unremarkable airway, no coagulopathy and stable observations. Which technique is correct?
 > A. General anaesthesia, because category 1 mandates it
@@ -62,7 +70,9 @@ General anaesthesia is the correct choice when neuraxial is contraindicated, whe
 
 ## Practice in our own theatres
 
-Across Nigerian centres, spinal anaesthesia dominates caesarean delivery, with published local series reporting that most caesarean sections are performed under spinal block, a pattern driven by the economics of a single ampoule against a full general setup, the absence of volatile dependence, and the practical speed of the technique [5]. The framing of this article does not change; what changes is the weight of each constraint. Theatre mobilisation at night is the local version of the urgency question: a category 1 decision in a unit where the scrub team must be called in from home competes with any block time, and the honest answer is that the technique decision and the systems decision are the same decision. For that wider picture see [how anaesthesia services are structured in Nigerian hospitals](/library/how-anaesthesia-services-are-structured-in-nigerian-hospitals/) and the safety floor beneath all of it in the [WHO-WFSA standards summary](/library/who-wfsa-standards-for-safe-anaesthesia-a-working-summary/).
+Across Nigerian centres, spinal anaesthesia dominates caesarean delivery, with published local series reporting that most caesarean sections are performed under spinal block, a pattern driven by the economics of a single ampoule against a full general setup, the absence of volatile dependence, and the practical speed of the technique [5].
+
+The framing of this article does not change; what changes is the weight of each constraint. Theatre mobilisation at night is the local version of the urgency question: a category 1 decision in a unit where the scrub team must be called in from home competes with any block time, and the honest answer is that the technique decision and the systems decision are the same decision. For that wider picture see [how anaesthesia services are structured in Nigerian hospitals](/library/how-anaesthesia-services-are-structured-in-nigerian-hospitals/) and the safety floor beneath all of it in the [WHO-WFSA standards summary](/library/who-wfsa-standards-for-safe-anaesthesia-a-working-summary/).
 
 > Pearl: In a pre-eclamptic woman, the airway decision is made before the airway is assessed: laryngeal oedema raises the difficulty of intubation, so neuraxial is doubly preferred as long as the platelet count and coagulation clear the needle.
 

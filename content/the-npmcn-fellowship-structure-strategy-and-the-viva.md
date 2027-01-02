@@ -9,7 +9,9 @@ author: anaesthesia.ng editorial
 
 Two registrars can sit in the same theatre doing the same lists, then face
 completely different exams depending on which college their training is
-registered with. If yours is registered with the National Postgraduate Medical
+registered with.
+
+If yours is registered with the National Postgraduate Medical
 College of Nigeria, the exam that decides when you become a consultant is not a
 single paper. It is a ladder: primary, then Part I, then Part II, with a
 dissertation running underneath the whole thing. Trainees who understand that
@@ -50,7 +52,9 @@ The computer-based stage has also served as a filter. Earlier examination
 notices described the Part I as a two-stage examination, with the multiple-choice
 stage first and the written, clinical and oral components following for
 candidates who cleared it. Recent notices list the components together in one
-sitting. The lesson either way is the same: the multiple-choice paper is not a
+sitting.
+
+The lesson either way is the same: the multiple-choice paper is not a
 warm-up, it is the gate, and the orals begin only for candidates who get past it.
 Check the current notice on the [college's examination page](https://npmcn.edu.ng/)
 for how the components are sequenced this cycle.
@@ -58,7 +62,9 @@ for how the components are sequenced this cycle.
 One more structural fact worth knowing before you sit: across the college's
 curricula, a candidate must pass all sections of an examination to be awarded a
 pass. Failing one section does not fail the whole thing permanently; the failed
-section is what you repeat. That changes how you allocate revision. A section you
+section is what you repeat.
+
+That changes how you allocate revision. A section you
 are merely bad at, but can lift to a pass, is worth more hours than a section you
 are already strong in.
 

@@ -17,7 +17,9 @@ Ask a trainee about regional anaesthesia and you get a list: spinal, epidural, a
 
 ## Why a plan beats a reflex
 
-Reflexes fail in predictable ways. The surgeon asks for an arm block, the reflex reaches for an axillary plexus block, and nobody notices until the tourniquet time is three hours that a single-shot block will not cover. Or the reflex says "regional is safer", a patient with hypertension gets a spinal, and the hypotension afterwards is worse than a careful general anaesthetic would have been. A plan replaces the reflex with four gates, each a question about a different thing.
+Reflexes fail in predictable ways. The surgeon asks for an arm block, the reflex reaches for an axillary plexus block, and nobody notices until the tourniquet time is three hours that a single-shot block will not cover. Or the reflex says "regional is safer", a patient with hypertension gets a spinal, and the hypotension afterwards is worse than a careful general anaesthetic would have been.
+
+A plan replaces the reflex with four gates, each a question about a different thing.
 
 Gate one: what does the surgery demand? Duration, anatomical coverage, position, tourniquet time, and whether the operation needs motor relaxation or merely analgesia.
 
@@ -60,7 +62,11 @@ The table explains most clinical arguments. A single-shot spinal wins where spee
 
 ## The dose budget you carry
 
-Commonly quoted maximum doses for adults, widely reproduced in exam and clinical references, are lidocaine 3 mg/kg plain and 7 mg/kg with adrenaline, bupivacaine 2 mg/kg, levobupivacaine 2 mg/kg and ropivacaine 3 mg/kg. The sources differ slightly and the injection site matters; until your department has a policy, use the lower figure. The patient in front of you sets the real cap: elderly, frail, low-weight, septic and anaemic patients reach toxicity at standard doses.
+Commonly quoted maximum doses for adults, widely reproduced in exam and clinical references, are lidocaine 3 mg/kg plain and 7 mg/kg with adrenaline, bupivacaine 2 mg/kg, levobupivacaine 2 mg/kg and ropivacaine 3 mg/kg.
+
+The sources differ slightly and the injection site matters; until your department has a policy, use the lower figure.
+
+The patient in front of you sets the real cap: elderly, frail, low-weight, septic and anaemic patients reach toxicity at standard doses.
 
 > Myth: Adrenaline in the mixture makes any dose safe.
 > Fact: Adrenaline slows absorption and acts as an intravascular marker, but it does not eliminate systemic toxicity, it changes with the injection site, and it impairs resuscitation in some experimental models. The budget still applies.

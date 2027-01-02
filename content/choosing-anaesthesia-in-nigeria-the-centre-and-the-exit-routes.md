@@ -9,11 +9,15 @@ reviewed: 2026-12-30
 ---
 
 In six weeks, three separate people reached this site with three versions of the
-same worry. A fifth-year medical student wondering whether anaesthesia is worth
+same worry.
+
+A fifth-year medical student wondering whether anaesthesia is worth
 choosing at all. An incoming resident torn between two training centres,
 explicitly because his plan is to take a fellowship and then take it abroad. A
 registrar who had just passed his primary, asking for a mentor and a map of the
-exit routes. Different lives, same three questions. So here are the three
+exit routes. Different lives, same three questions.
+
+So here are the three
 questions, answered in one place, in the order most people meet them: is the
 specialty good, does the centre matter, and what is the way out.
 
@@ -69,7 +73,9 @@ Nigerian anaesthesia residency runs through one of two colleges. Register with
 the West African College of Surgeons and you sit the WACS primary, Membership
 and Fellowship, with an optional Diploma along the way; the [WACS curriculum,
 decoded](https://anaesthesia.ng/library/the-wacs-anaesthesia-curriculum-decoded-from-diploma-to-fellowship/)
-walks that ladder stage by stage. Register with the National Postgraduate
+walks that ladder stage by stage.
+
+Register with the National Postgraduate
 Medical College of Nigeria and the ladder is primary, Part I, Part II, with a
 dissertation running underneath; [the NPMCN post](https://anaesthesia.ng/library/the-npmcn-fellowship-structure-strategy-and-the-viva/)
 covers its structure and viva.
@@ -77,13 +83,17 @@ covers its structure and viva.
 The WACS primary is two multiple-choice papers, one hundred single-best-answer
 questions each, ninety minutes per paper, pass mark fifty percent. No orals at
 that stage. [How to build a study plan for it](https://anaesthesia.ng/library/how-to-build-a-study-plan-for-the-wacs-primary-examination/)
-is on the site too. The later exams add the clinical and oral components, which
+is on the site too.
+
+The later exams add the clinical and oral components, which
 is where the real preparation, the logbook and the case discussions, either pays
 off or does not.
 
 Count on at least five years from entry to fellowship, longer where exam sittings are missed. Treat the figure as a planning estimate; the college regulations set the exact shape. Both colleges' certificates are legitimate postgraduate
 qualifications. Which one you register with matters for style, timing and
-where your examiners come from. What it does not determine, and this is the
+where your examiners come from.
+
+What it does not determine, and this is the
 next section, is your value abroad.
 
 > Pearl: The exam you should be thinking about on day one is not the primary. It is the fellowship viva, because every case you log and every list you run is quietly preparing for it.
@@ -97,7 +107,9 @@ The official answer: no. The college certifies you, not the hospital. Your
 exit qualification reads FWACS or its NPMCN equivalent, with no centre named
 beside it. The WACS and NPMCN exams are set and marked by the colleges. No
 accreditor anywhere publishes a league table of Nigerian training centres by
-"value for leaving". A foreign assessor who picks up your file reads the
+"value for leaving".
+
+A foreign assessor who picks up your file reads the
 qualification, the verified training record, the exams passed, the language
 score and the referees. The hospital's name appears as context, not as a
 score.
@@ -175,7 +187,9 @@ early. The [General Medical Council publishes a list of acceptable overseas
 postgraduate qualifications](https://www.gmc-uk.org/registration-and-licensing/join-our-registers/before-you-apply-guide-for-doctors/acceptable-postgraduate-qualifications)
 for full registration. It includes anaesthesia fellowships from Australia and
 New Zealand, Bangladesh, Ireland, South Africa, Sri Lanka, the United States
-and the West Indies. As of the end of 2026 it does not include any Nigerian
+and the West Indies.
+
+As of the end of 2026 it does not include any Nigerian
 qualification, and the GMC states plainly that if your qualification is not
 listed, it is not accepted for that route. The page also notes that the Royal
 College of Anaesthetists no longer offers recognition or equivalency for
@@ -183,7 +197,9 @@ overseas qualifications.
 
 The practical consequence: a Nigerian-trained anaesthetist reaches full GMC
 registration the way most international graduates do, through PLAB (after IELTS or OET; one route among several, but the common one), or through a sponsored programme, or by holding a qualification
-that is on the list. The specialist register is a separate and harder door:
+that is on the list.
+
+The specialist register is a separate and harder door:
 a UK CCT, or the portfolio route (CESR) built on evidence gathered while
 working in the NHS. The honest shape of the common path is: PLAB, arrive,
 work and gather evidence for years, then CESR. [The GMC's application
@@ -217,6 +233,7 @@ The [Australian and New Zealand College of Anaesthetists runs a specialist
 international medical graduate pathway](https://www.anzca.edu.au/education-and-training/specialist-international-medical-graduates):
 it assesses whether your training and current practice are comparable to an
 ANZCA specialist, and it can lead to fellowship and specialist registration.
+
 Understand the word "assess". It is an evaluation of a real file, not an
 automatic conversion, and it expects the same things every assessor expects:
 verified quals, a deep logbook, current competence and references.
@@ -229,7 +246,9 @@ A newer fast track, the Expedited Specialist pathway, lets specialists
 whose qualification sits on the Medical Board's accepted list apply directly
 for specialist registration, with six months of supervised practice attached.
 Its accepted list carries UK and Irish anaesthesia qualifications, and no
-Nigerian qualification. That tells you where Nigeria stands: the direct route
+Nigerian qualification.
+
+That tells you where Nigeria stands: the direct route
 is the standard SIMG assessment, and the honest reading is that a Nigerian
 fellowship often travels further after picking up a UK or Irish qualification
 first. The [Medical Board of Australia's IMG pages](https://www.medicalboard.gov.au/Registration/International-Medical-Graduates.aspx)
@@ -237,33 +256,48 @@ list the pathways and their checklists.
 
 ### The United States
 
-The American route is the clearest and the most expensive in years. ECFMG
+The American route is the clearest and the most expensive in years.
+
+ECFMG
 certification, USMLE Step 1 and Step 2, then a fresh anaesthesia residency
 through the Match, with Step 3 and board certification after. You redo
-residency. The ceiling is the highest in the world and the reset is total:
+residency.
+
+The ceiling is the highest in the world and the reset is total:
 five or more years, visas, and an exam ladder that starts again from zero.
+
 It is not the only door to American certification, though: the American
 Board of Anesthesiology's Alternate Entry Path lets internationally trained,
 board-certified anaesthesiologists who are already practising in the United
-States enter its exam system without repeating residency. The ABA runs it
+States enter its exam system without repeating residency.
+
+The ABA runs it
 through three selective sub-routes: a clinician-educator route for faculty,
 an exceptional-clinician route for proven clinical excellence, and a
 research-and-fellowship route that asks four years of an ACGME-accredited
 anaesthesiology department. None of the three is a shortcut for a doctor
-starting out. Read the
+starting out.
+
+Read the
 "already practising in the United States" carefully: that path presumes the
 visa and licensing work is done first, so for a doctor still in Nigeria the
-reset arithmetic stands. For a young doctor early in the decision, it is
+reset arithmetic stands.
+
+For a young doctor early in the decision, it is
 sometimes worth it. For someone mid-fellowship, it usually is not.
 
 ### The Gulf, and the rest
 
 Saudi Arabia, the UAE and Qatar run licensing exams (SCFHS, DHA and
 equivalents) that Nigerian specialists and senior registrars clear every year,
-with timelines generally counted in months rather than years. A classification
+with timelines generally counted in months rather than years.
+
+A classification
 or licence is eligibility to work, not a job offer; the post still has to exist. One detail
 worth getting right: DHA is Dubai's authority specifically; Abu Dhabi's is
-the Department of Health, and each emirate's route differs. The Gulf route is a career in itself for many, and for others it is a staging post that builds income and international experience while a longer route matures. South Africa and Canada exist as options with
+the Department of Health, and each emirate's route differs. The Gulf route is a career in itself for many, and for others it is a staging post that builds income and international experience while a longer route matures.
+
+South Africa and Canada exist as options with
 country-specific regulator processes; treat both as research projects with
 their own websites, not as rumours passed around a resident's room.
 
@@ -334,7 +368,9 @@ not as a programme.
 So invert the request. Instead of "please mentor me", ask one specific question
 at a time, and act visibly on the answer. That is the version senior
 colleagues reply to, and it compounds into the relationship people mistake
-for mentorship. The centre's consultants, the college's examiners you meet
+for mentorship.
+
+The centre's consultants, the college's examiners you meet
 after the primary, and the authors of the papers you read are all nearer than
 they look. One specific question, then the next one.
 

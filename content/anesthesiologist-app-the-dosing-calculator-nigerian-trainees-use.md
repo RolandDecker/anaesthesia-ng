@@ -7,7 +7,9 @@ excerpt: The free calculator many Nigerian trainees already carry, what it works
 author: anaesthesia.ng editorial
 reviewed: 2027-01-01
 ---
-Ask a Nigerian trainee how they check a weight-based dose between cases and the answer is usually the same: a phone. The arithmetic of anaesthesia, micrograms per kilogram multiplied by a child's weight at 7 am, is exactly the kind of calculation humans get wrong when hurried, and the case for doing it on a calculator rather than in your head is no longer vibes. In 2026, a randomised trial in 50 anaesthesiologists found that a calculator app produced significantly fewer local-anaesthetic overdose errors than manual calculation. The app most trainees reach for, in Nigeria and far beyond, is a free one called Anesthesiologist, and this article takes it seriously: what it calculates, what the evidence says about calculators like it, the wobble it survived in 2023, the limits no download page will tell you, and the alternatives worth knowing about before anyone pays ninety-nine dollars for a calculator.
+Ask a Nigerian trainee how they check a weight-based dose between cases and the answer is usually the same: a phone. The arithmetic of anaesthesia, micrograms per kilogram multiplied by a child's weight at 7 am, is exactly the kind of calculation humans get wrong when hurried, and the case for doing it on a calculator rather than in your head is no longer vibes.
+
+In 2026, a randomised trial in 50 anaesthesiologists found that a calculator app produced significantly fewer local-anaesthetic overdose errors than manual calculation. The app most trainees reach for, in Nigeria and far beyond, is a free one called Anesthesiologist, and this article takes it seriously: what it calculates, what the evidence says about calculators like it, the wobble it survived in 2023, the limits no download page will tell you, and the alternatives worth knowing about before anyone pays ninety-nine dollars for a calculator.
 
 > Learn:
 > - What the Anesthesiologist app covers, from adult and paediatric dosing to airway sizes and infusions, and why it is free
@@ -18,12 +20,16 @@ Ask a Nigerian trainee how they check a weight-based dose between cases and the 
 
 ## The app on the phone
 
-Anesthesiologist is a free calculator that works out adult and paediatric anaesthesia numbers from a patient's weight and age. It has been around since 2011, when a Stanford anaesthesia resident named Vikas O'Reilly-Shah built it as a side project, and it has since passed half a million downloads across Android and iOS, with users in what its author's laboratory describes as nearly every country. That author is no longer a resident: he is a Vanderbilt-trained MD-PhD paediatric anesthesiologist and clinical-informatics academic, an associate professor at the University of Washington who practices at Seattle Children's Hospital, where he serves as associate chief for perioperative informatics and outcomes. The app is his laboratory's flagship mobile-health project, and it remains free.
+Anesthesiologist is a free calculator that works out adult and paediatric anaesthesia numbers from a patient's weight and age. It has been around since 2011, when a Stanford anaesthesia resident named Vikas O'Reilly-Shah built it as a side project, and it has since passed half a million downloads across Android and iOS, with users in what its author's laboratory describes as nearly every country.
+
+That author is no longer a resident: he is a Vanderbilt-trained MD-PhD paediatric anesthesiologist and clinical-informatics academic, an associate professor at the University of Washington who practices at Seattle Children's Hospital, where he serves as associate chief for perioperative informatics and outcomes. The app is his laboratory's flagship mobile-health project, and it remains free.
 
 Where to get it: [Google Play](https://play.google.com/store/apps/details?id=com.shahlab.anesthesiologist) lists it as Anesthesiologist, and the [App Store](https://apps.apple.com/app/id6451498979) carries it under the plural Anesthesiologists, the quirk we come back to below.
 [[img:anesthesiologist-app-screens.jpg|Five screens from the Android app: the paediatric dosing sheet for a 25 kg ten-year-old, the opioid converter, the syndrome reference, the code-blue timer, and the settings page with its 2026 accessibility options.]]
 
-Two things follow from that history, and both matter to a trainee in Sokoto or Calabar. First, the doses inside it are drawn from published sources rather than invented, and the project has been maintained continuously for fifteen years, which is unusually good for free medical software. Second, the man who built it studies exactly this space for a living, so the app's design choices, like asking you to confirm weight and age before it multiplies anything, are not accidents.
+Two things follow from that history, and both matter to a trainee in Sokoto or Calabar. First, the doses inside it are drawn from published sources rather than invented, and the project has been maintained continuously for fifteen years, which is unusually good for free medical software.
+
+Second, the man who built it studies exactly this space for a living, so the app's design choices, like asking you to confirm weight and age before it multiplies anything, are not accidents.
 
 > Did you know: the app has double duty in the research literature. In 2017 its own developers used it as a global survey instrument, collecting responses from 11,863 anaesthesia providers in 183 countries about sugammadex use, and the results were published in the British Journal of Anaesthesia. A calculator that reaches that many anaesthetists is also a laboratory.
 
@@ -42,7 +48,9 @@ The feature list reads like the contents page of a viva revision guide:
 | Syndromes reference | A re-reviewed quick reference to anaesthesia-relevant syndromes, added in the 2026 rewrite |
 | Code timers | Timers for resuscitation events, refreshed in 2026 |
 
-The paediatric half is where the app earns its keep. (If you would rather keep the adult anchor doses in your head, our [drug doses at a glance](/library/anaesthesia-drug-doses-at-a-glance-a-quick-reference-for-common-agents/) table is the paper companion to this app.) Adults have forgiving dose ranges; a 15 kg toddler does not, and the multiplication of 2 micrograms per kilogram by the wrong weight in your head, or the swap of micrograms for milligrams, is precisely the error the simulation literature catches. The app asks for weight and age and returns the number, which removes the arithmetic step where the errors live, while leaving every clinical judgement where it belongs, with you.
+The paediatric half is where the app earns its keep. (If you would rather keep the adult anchor doses in your head, our [drug doses at a glance](/library/anaesthesia-drug-doses-at-a-glance-a-quick-reference-for-common-agents/) table is the paper companion to this app.)
+
+Adults have forgiving dose ranges; a 15 kg toddler does not, and the multiplication of 2 micrograms per kilogram by the wrong weight in your head, or the swap of micrograms for milligrams, is precisely the error the simulation literature catches. The app asks for weight and age and returns the number, which removes the arithmetic step where the errors live, while leaving every clinical judgement where it belongs, with you.
 
 > Pearl: the paediatric airway sizes are the quiet star of this app. A blade size, tube size and tube depth worked out from age in one screen is worth more than most pocket cards, and it is the feature that makes the app a paediatric tool rather than an adult one with a paediatric appendix.
 
@@ -50,17 +58,29 @@ The paediatric half is where the app earns its keep. (If you would rather keep t
 
 The evidence here is small in study count but consistent in direction, and it is stronger than the evidence behind most things trainees do on faith.
 
-A 2018 simulation study randomised providers to calculate doses with a calculator app or from memory, and found accurate dose administration in 94 percent of app-supported cases against 77.7 percent without. In 2026, a randomised trial in Geneva put 50 anaesthesiologists through local-anaesthetic dose calculations and found significantly lower overdose rates with a calculator app than with manual calculation. Neither study was performed on this specific app, and both are modest in size, so mark them as "early but consistent" rather than settled. Still, the mechanism is not mysterious: the errors that harm patients are arithmetic slips, and arithmetic is what software is reliably better at than a tired human.
+A 2018 simulation study randomised providers to calculate doses with a calculator app or from memory, and found accurate dose administration in 94 percent of app-supported cases against 77.7 percent without.
 
-The reach evidence is sturdier. The 2017 analysis of the app's own usage, published in BMJ Global Health, drew over 31,000 survey respondents from 206 countries and found that users in low-income countries used it more and rated it more important to their practice than users in wealthy ones. That finding lands squarely on our continent: the case for a free, offline-ish dose calculator is strongest exactly where textbooks are old, smartphones are common and formularies are thin.
+In 2026, a randomised trial in Geneva put 50 anaesthesiologists through local-anaesthetic dose calculations and found significantly lower overdose rates with a calculator app than with manual calculation.
+
+Neither study was performed on this specific app, and both are modest in size, so mark them as "early but consistent" rather than settled.
+
+Still, the mechanism is not mysterious: the errors that harm patients are arithmetic slips, and arithmetic is what software is reliably better at than a tired human.
+
+The reach evidence is sturdier. The 2017 analysis of the app's own usage, published in BMJ Global Health, drew over 31,000 survey respondents from 206 countries and found that users in low-income countries used it more and rated it more important to their practice than users in wealthy ones.
+
+That finding lands squarely on our continent: the case for a free, offline-ish dose calculator is strongest exactly where textbooks are old, smartphones are common and formularies are thin.
 
 > Warning: every one of these studies tested whether a calculator reduces arithmetic errors. None of them tested whether an app makes you a safer anaesthetist overall, and none replaces the checks the profession already built: a second person confirming the dose, the vial read out loud, and the patient's response watched as the drug goes in.
 
 ## The 2023 wobble, and what it teaches
 
-Free single-maintainer software has a failure mode, and this app demonstrated it in public. In mid-2023 a run of rapid updates produced crash-on-launch reviews from long-time users, and the app briefly vanished from the Play Store entirely, with Reddit users passing unsigned APKs around while nobody, including the developer, published a reason. The old hands on the review page date their grudge precisely: "Ever since Emory took over this app, it has not been the same", a reference to the period when the developer's then institution, Emory University, supported the app, which shipped an ad-free version in 2022 before the maintenance arrangement changed again.
+Free single-maintainer software has a failure mode, and this app demonstrated it in public. In mid-2023 a run of rapid updates produced crash-on-launch reviews from long-time users, and the app briefly vanished from the Play Store entirely, with Reddit users passing unsigned APKs around while nobody, including the developer, published a reason.
 
-The recovery is the useful part. The app returned to the Play Store, stability returned with version 6.4, and in June 2026 the author shipped version 7.0, a ground-up rewrite with faster startup, a light theme, an accessibility section, a list-density picker and the reinstatement of the calculate-everything list view that earlier versions had buried behind a button. Two practical notes from that update: saved favourites and settings did not carry over, so long-time users had to re-pick them once, and the Android version now shows ads, which the 2022 ad-free era had briefly removed.
+The old hands on the review page date their grudge precisely: "Ever since Emory took over this app, it has not been the same", a reference to the period when the developer's then institution, Emory University, supported the app, which shipped an ad-free version in 2022 before the maintenance arrangement changed again.
+
+The recovery is the useful part. The app returned to the Play Store, stability returned with version 6.4, and in June 2026 the author shipped version 7.0, a ground-up rewrite with faster startup, a light theme, an accessibility section, a list-density picker and the reinstatement of the calculate-everything list view that earlier versions had buried behind a button.
+
+Two practical notes from that update: saved favourites and settings did not carry over, so long-time users had to re-pick them once, and the Android version now shows ads, which the 2022 ad-free era had briefly removed.
 
 The lesson is not to avoid the app. It is to know what kind of thing you are depending on: free software maintained by one committed person beats a paid app maintained by nobody, but it deserves a backup. Know your suxamethonium and propofol ranges well enough to work without the phone, because the phone will occasionally be dead, ad-walled behind a bad connection or simply gone from the store.
 
@@ -89,7 +109,9 @@ The pick for a Nigerian trainee is unchanged by any of that: the free calculator
 
 ## Why this one matters in Nigeria
 
-Nigeria runs on Android: roughly 86 percent of the country's mobile browsing, and more once tablets are counted, happens on it, against about 14 percent on iOS. The Play Store build of this app is therefore the one that matters here, and its shape fits the reality: free, small enough to download on mobile data, and useful with or without a strong connection. The iPhone version quietly exists for the minority of colleagues on iOS, listed under the plural name noted above. A free calculator with half a million downloads is, in this market, not a novelty; it is close to standard equipment.
+Nigeria runs on Android: roughly 86 percent of the country's mobile browsing, and more once tablets are counted, happens on it, against about 14 percent on iOS. The Play Store build of this app is therefore the one that matters here, and its shape fits the reality: free, small enough to download on mobile data, and useful with or without a strong connection.
+
+The iPhone version quietly exists for the minority of colleagues on iOS, listed under the plural name noted above. A free calculator with half a million downloads is, in this market, not a novelty; it is close to standard equipment.
 
 ## Five takeaways
 

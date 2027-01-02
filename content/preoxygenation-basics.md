@@ -7,7 +7,9 @@ excerpt: Why replacing the nitrogen in the functional residual capacity with oxy
 author: anaesthesia.ng editorial
 reviewed: 2026-12-28
 ---
-The three minutes of mask time before induction look like dead routine, the anaesthetist chatting while the monitor hums. They are the most mechanically productive three minutes of the induction: every second of them is displacing nitrogen from a reservoir in the chest that will spend the next several minutes as the patient's only supply of oxygen. Get the technique wrong, a loose mask, five hurried breaths, no thought about what the reservoir holds, and the whole safety margin that laryngoscopy quietly depends on is not there when the apnoea starts.
+The three minutes of mask time before induction look like dead routine, the anaesthetist chatting while the monitor hums. They are the most mechanically productive three minutes of the induction: every second of them is displacing nitrogen from a reservoir in the chest that will spend the next several minutes as the patient's only supply of oxygen.
+
+Get the technique wrong, a loose mask, five hurried breaths, no thought about what the reservoir holds, and the whole safety margin that laryngoscopy quietly depends on is not there when the apnoea starts.
 
 > Learn:
 > - What the functional residual capacity holds before and after proper pre-oxygenation
@@ -17,7 +19,9 @@ The three minutes of mask time before induction look like dead routine, the anae
 
 ## The reservoir you are filling
 
-The functional residual capacity is the resting lung volume, about 30 mL/kg, roughly 2,100 mL in a 70 kg adult [1]. Before pre-oxygenation that volume holds room air, and only about a fifth of it is oxygen: around 440 mL. The body consumes oxygen at roughly 250 mL per minute at rest, so the unprepared lung store is spent in about a minute and a half of apnoea. The classic study from 1984, performed when oximetry was still young, showed exactly that: fit, healthy adults reached hypoxaemia within a minute of induction when pre-oxygenation was omitted [2].
+The functional residual capacity is the resting lung volume, about 30 mL/kg, roughly 2,100 mL in a 70 kg adult [1]. Before pre-oxygenation that volume holds room air, and only about a fifth of it is oxygen: around 440 mL. The body consumes oxygen at roughly 250 mL per minute at rest, so the unprepared lung store is spent in about a minute and a half of apnoea.
+
+The classic study from 1984, performed when oximetry was still young, showed exactly that: fit, healthy adults reached hypoxaemia within a minute of induction when pre-oxygenation was omitted [2].
 
 Fill the same reservoir with 100% oxygen and the arithmetic flips. The store becomes roughly 2,100 mL against the same 250 mL per minute consumption, several minutes of apnoea in a healthy adult before critical desaturation. That difference is not a nicety; it is the entire margin that makes an uneventful laryngoscopy survivable when laryngoscopy does not go to plan.
 
@@ -31,7 +35,11 @@ A tight seal is not a detail. A leaking mask entrains room air, the inspired oxy
 
 Safe apnoea time is the interval from the end of ventilation to critical desaturation, conventionally an SpO2 of 88 to 90% [3]. It is set by the size of the oxygen store against the rate oxygen is consumed, and both move the wrong way in the patients who need induction most.
 
-Obesity compresses the reservoir and raises consumption, and the effect is dramatic: studies of apnoea after optimised pre-oxygenation in obese patients found desaturation to 90% within a few minutes, against the several minutes a lean adult enjoys [2]. Pregnancy shrinks the functional residual capacity further on top of a rising oxygen consumption, which is why caesarean induction tolerates so little delay, and why the pre-oxygenation at every caesarean section is a full three minutes with a sealed mask, not a formality [1]. Sepsis, lung disease, and anything that widens shunt behave the same way. For the physiology of why the clock runs differently by patient, see the [pulmonary physiology tour](/library/pulmonary-physiology-for-the-anaesthetist-a-long-read-tour/).
+Obesity compresses the reservoir and raises consumption, and the effect is dramatic: studies of apnoea after optimised pre-oxygenation in obese patients found desaturation to 90% within a few minutes, against the several minutes a lean adult enjoys [2].
+
+Pregnancy shrinks the functional residual capacity further on top of a rising oxygen consumption, which is why caesarean induction tolerates so little delay, and why the pre-oxygenation at every caesarean section is a full three minutes with a sealed mask, not a formality [1].
+
+Sepsis, lung disease, and anything that widens shunt behave the same way. For the physiology of why the clock runs differently by patient, see the [pulmonary physiology tour](/library/pulmonary-physiology-for-the-anaesthetist-a-long-read-tour/).
 
 Position matters. In severely obese patients, pre-oxygenating at 25 degrees head-up achieves arterial oxygen tensions more than 20% higher than the supine position, and the same position helps protect against reflux [2]. It costs nothing and should be the default.
 
@@ -41,7 +49,11 @@ Apnoea does not stop gas movement. With the airway patent and 100% oxygen flowin
 
 ## Practical technique
 
-With capnography and an oxygen analyser, the endpoint is measured, not timed: an end-tidal oxygen fraction of 85% or more confirms the washout, and the gold standard reading is around 90% [3]. Without end-tidal oxygen monitoring, the fallback is discipline rather than measurement: a sealed mask, tidal breathing for a full three minutes, or eight maximal breaths in an urgent case, with the seal checked by feel and by the reservoir bag moving. Nasal oxygen continued during laryngoscopy extends apnoeic oxygenation into the minute the laryngoscope is in the mouth. High-flow nasal oxygen does the same with higher flows and is a rising standard in difficult airway work, but it needs a working airway to matter, and it does not replace the pre-induction washout in a patient who is not breathing around the mask.
+With capnography and an oxygen analyser, the endpoint is measured, not timed: an end-tidal oxygen fraction of 85% or more confirms the washout, and the gold standard reading is around 90% [3].
+
+Without end-tidal oxygen monitoring, the fallback is discipline rather than measurement: a sealed mask, tidal breathing for a full three minutes, or eight maximal breaths in an urgent case, with the seal checked by feel and by the reservoir bag moving.
+
+Nasal oxygen continued during laryngoscopy extends apnoeic oxygenation into the minute the laryngoscope is in the mouth. High-flow nasal oxygen does the same with higher flows and is a rising standard in difficult airway work, but it needs a working airway to matter, and it does not replace the pre-induction washout in a patient who is not breathing around the mask.
 
 > Myth: Five deep breaths through a normal mask is adequate pre-oxygenation.
 > Fact: Breaths without a sealed mask entrain room air and leave most of the nitrogen in place. Three minutes of tidal breathing or eight deep breaths, both through a checked seal, are the techniques with evidence behind them.

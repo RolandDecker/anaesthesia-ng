@@ -15,7 +15,9 @@ The International Standards for a Safe Practice of Anaesthesia have existed sinc
 
 The authors are explicit that the document is not meant to supersede the established national standards of any country. It is written primarily for countries and facilities that have no national standards of their own, and it sets a minimum that any facility giving anaesthesia can be measured against.
 
-Two things give the document its standing. First, it is deliberately written for every country and every facility, not only well-resourced ones: the authors state plainly that in some settings even the minimum standards are not currently met, and that in those settings anaesthesia should be restricted to procedures essential for the immediate saving of life or limb. Second, World Health Assembly resolution 68.15 of 2015 recognises access to emergency and essential anaesthesia and surgical care as part of universal health coverage, which places this document in health policy, not only professional aspiration.
+Two things give the document its standing. First, it is deliberately written for every country and every facility, not only well-resourced ones: the authors state plainly that in some settings even the minimum standards are not currently met, and that in those settings anaesthesia should be restricted to procedures essential for the immediate saving of life or limb.
+
+Second, World Health Assembly resolution 68.15 of 2015 recognises access to emergency and essential anaesthesia and surgical care as part of universal health coverage, which places this document in health policy, not only professional aspiration.
 
 ## Why it matters in Nigeria
 
