@@ -343,6 +343,17 @@ def md(text):
             flush_all()
             out.append(calc_embed(m_calc.group(1)))
             continue
+        m_img = re.match(r"^\[\[img:([A-Za-z0-9._-]+)(?:\|([^\]]+))?\]\]$", s)
+        if m_img:
+            flush_all()
+            fn, cap = m_img.group(1), m_img.group(2)
+            alt = esc_text(cap or fn.rsplit(".", 1)[0].replace("-", " "))
+            html = ('<figure class="prose-figure"><img src="/assets/%s" alt="%s" '
+                    'loading="lazy">' % (esc_text(fn), alt))
+            if cap:
+                html += '<figcaption>%s</figcaption>' % esc_text(cap)
+            out.append(html + "</figure>")
+            continue
         if s.startswith("### "):
             flush_all(); out.append("<h3>" + _inline(s[4:]) + "</h3>"); continue
         if s.startswith("## "):
@@ -433,7 +444,7 @@ def shell(path, title, desc, body, active=None, demo=False, extra_head=""):
     demo_html = ('<div class="demo-banner" role="note"><strong>Demonstration content.</strong> '
                  + esc_text(DEMO_NOTE) + "</div>") if demo else ""
     favicon = link("/assets/favicon.svg", path)
-    css_link = link("/assets/style.css", path) + "?v=11"
+    css_link = link("/assets/style.css", path) + "?v=12"
     tokens_link = link("/assets/tokens.css", path) + "?v=1"
     base_link = link("/assets/base.css", path) + "?v=1"
     analytics_link = link("/assets/analytics.js", path)
