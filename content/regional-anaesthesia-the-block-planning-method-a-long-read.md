@@ -19,7 +19,13 @@ Ask a trainee about regional anaesthesia and you get a list: spinal, epidural, a
 
 Reflexes fail in predictable ways. The surgeon asks for an arm block, the reflex reaches for an axillary plexus block, and nobody notices until the tourniquet time is three hours that a single-shot block will not cover. Or the reflex says "regional is safer", a patient with hypertension gets a spinal, and the hypotension afterwards is worse than a careful general anaesthetic would have been. A plan replaces the reflex with four gates, each a question about a different thing.
 
-Gate one: what does the surgery demand? Duration, anatomical coverage, position, tourniquet time, and whether the operation needs motor relaxation or merely analgesia. Gate two: what does the patient allow? Coagulation, sepsis at the puncture site, fixed cardiac output, a neurological condition the patient or family will blame on the needle, and the patient's own preference after an honest conversation. Gate three: what can you and your team actually do? A block you have performed twenty times beats one you have read about thirty times. Gate four: what will the room supply? Monitors, an ultrasound machine with a working probe, long needles, the lipid emulsion kit, and the drug stock.
+Gate one: what does the surgery demand? Duration, anatomical coverage, position, tourniquet time, and whether the operation needs motor relaxation or merely analgesia.
+
+Gate two: what does the patient allow? Coagulation, sepsis at the puncture site, fixed cardiac output, a neurological condition the patient or family will blame on the needle, and the patient's own preference after an honest conversation.
+
+Gate three: what can you and your team actually do? A block you have performed twenty times beats one you have read about thirty times.
+
+Gate four: what will the room supply? Monitors, an ultrasound machine with a working probe, long needles, the lipid emulsion kit, and the drug stock.
 
 A plan that passes all four gates is a technique; one that fails any gate is an aspiration.
 
@@ -73,7 +79,11 @@ Ultrasound guidance is the settled part of the story. The Cochrane review of upp
 
 > Did you know: Across 1,807 participants, the Cochrane meta-analysis found ultrasound-guided limb blocks needed supplementation or conversion to general anaesthesia roughly a third as often as blocks done with nerve stimulation or landmarks.
 
-The fascial plane blocks are the unsettled part. The erector spinae plane block, first described in 2016, has spread through every specialty faster than its evidence has matured. For caesarean delivery, a systematic review found reduced opioid consumption without a clear reduction in pain scores, and a 2025 meta-analysis comparing abdominal wall plane blocks with intrathecal morphine found the evidence low certainty across the board, with quadratus lumborum block the most promising candidate rather than the most popular one. A scoping review concluded the evidence is not yet sufficient to support widespread use. The honest reading: these blocks are reasonable adjuncts in a multimodal plan, not replacements for neuraxial analgesia.
+The fascial plane blocks are the unsettled part. The erector spinae plane block, first described in 2016, has spread through every specialty faster than its evidence has matured.
+
+For caesarean delivery, a systematic review found reduced opioid consumption without a clear reduction in pain scores, and a 2025 meta-analysis comparing abdominal wall plane blocks with intrathecal morphine found the evidence low certainty across the board, with quadratus lumborum block the most promising candidate rather than the most popular one.
+
+A scoping review concluded the evidence is not yet sufficient to support widespread use. The honest reading: these blocks are reasonable adjuncts in a multimodal plan, not replacements for neuraxial analgesia.
 
 Regional anaesthesia's place in a resource-constrained theatre rests partly on what it avoids: a volatile agent, a ventilator, muscle relaxation and their costs, one of the arguments behind the [WHO-WFSA safe anaesthesia standards](/library/who-wfsa-standards-for-safe-anaesthesia-a-working-summary/) this site has summarised. It creates its own demands in exchange: equipment, monitoring, a local anaesthetic budget, and a team that can manage a high block or a seizure without theatre stopping.
 
@@ -81,7 +91,9 @@ Regional anaesthesia's place in a resource-constrained theatre rests partly on w
 
 ## Regional practice, Nigerian context
 
-The operating realities here shape the plan as much as the anatomy does. Awake caesarean section under spinal anaesthesia is the local standard, so neuraxial skills get thousands of repetitions while ultrasound-guided peripheral work gets fewer, the wrong gradient for building the second skill. Where an ultrasound machine exists, claim the blocks that carry the most value per attempt: femoral and fascia iliaca for femoral fractures, TAP and rectus sheath for abdominal wall analgesia, forearm and ankle blocks where a general anaesthetic would otherwise be used for a small case.
+The operating realities here shape the plan as much as the anatomy does. Awake caesarean section under spinal anaesthesia is the local standard, so neuraxial skills get thousands of repetitions while ultrasound-guided peripheral work gets fewer, the wrong gradient for building the second skill.
+
+Where an ultrasound machine exists, claim the blocks that carry the most value per attempt: femoral and fascia iliaca for femoral fractures, TAP and rectus sheath for abdominal wall analgesia, forearm and ankle blocks where a general anaesthetic would otherwise be used for a small case.
 
 > Case: A 34-year-old with a femoral shaft fracture is scheduled for intramedullary nailing on a busy list with one ultrasound machine. The plan: fascia iliaca block before the patient leaves the ward, a low-dose spinal after discussing a unilateral technique with the surgeon, sedation by a second trained person, and the general anaesthetic circuit ready if the block under-does the tourniquet.
 
