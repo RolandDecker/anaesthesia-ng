@@ -1,5 +1,5 @@
 ---
-title: "Regional anaesthesia: the block-planning method, a long read"
+title: Regional anaesthesia: the block-planning method, a long read
 type: article
 category: Clinical practice
 date: 2027-01-02
